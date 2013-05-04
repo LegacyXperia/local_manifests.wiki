@@ -3,5 +3,11 @@ Welcome to the CM-10.1 wiki for SEMC 2011 devices!
 ### Info:
 This is an unofficial build of CM10.1. It's an attempt to stay close to official cm10.1 and not make crazy hacks to make things working.
 
-### External features
+### External features:
 This is a pure CM build, only contains official CM features. I will not add any other external feature/app/etc.
+
+### Changelog:
+You can find a changelog for all builds here.
+
+### Bug tracker:
+You can use M66B's bug tracker for this rom's bugs. Bug tracker is here.
