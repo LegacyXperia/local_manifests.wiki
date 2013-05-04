@@ -6,8 +6,11 @@ This is an unofficial build of CM10.1. It's an attempt to stay close to official
 ### External features:
 This is a pure CM build, only contains official CM features. I will not add any other external feature/app/etc.
 
+### Working/not working list:
+A working/not working list is [here.](todo)
+
 ### Changelog:
-You can find a changelog for all builds here.
+You can find a changelog for all builds [here.](todo)
 
 ### Bug tracker:
 You can use M66B's bug tracker for this rom's bugs. Bug tracker is [here.](https://github.com/M66B/cm-xtended/issues?milestone=1&page=1&state=closed)
