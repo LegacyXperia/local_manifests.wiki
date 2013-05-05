@@ -13,4 +13,4 @@ A working/not working list is [here.](wiki/Working-&-Not-working-list)
 You can find a changelog for all builds [here.](wiki/Changelog)
 
 ### Bug tracker:
-You can use M66B's bug tracker for this rom's bugs. Bug tracker is [here.](https://github.com/M66B/cm-xtended/issues?milestone=1&page=1&state=closed)
+You can use M66B's bug tracker for this rom's bugs. Bug tracker is [here.](https://github.com/M66B/cm-xtended/issues)
