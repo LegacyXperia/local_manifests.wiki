@@ -1,3 +1,8 @@
+## _Test_ kernel 20130506
+* Partial bootlogo fix
+* Changes in ondemand & interactive governors (possible fix for stuck max frequency & battery drain)
+* Disabled wifi undervolt (possible fix of drops & random reboots when using wifi)
+
 ## Build 20130502-03
 * Latest cm10.1 features
 * Latest nAa kernel merges
