@@ -1,8 +1,6 @@
 ### Working:
 * Touchscreen
-* Wifi
-* Wifi hotspot
-* Ril 2g & 3g
+* RIL 2G & 3G
 * SMS/MMS
 * Accelerometer
 * Proximity sensor
@@ -10,12 +8,16 @@
 * Audio
 * Headphones
 * Led
-* Hardware Keys
+* Hardware keys
 * USB Connection
 * Mass storage
 * MTP mode
 * GPS
 * Video recording
+
+### Buggy:
+* Wifi
+* Wifi hotspot
 * Camera
 * Bluetooth
 
