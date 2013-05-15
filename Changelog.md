@@ -18,6 +18,7 @@
 * Using newer display repositories by arco with improved 3.4 compatibility
 * Many updates involving display
 * Fix accidental triggering of the buttons while swiping on the touchscreen
+* Fix USB tethering
 
 ## _Test_ kernel 20130506
 * Partial bootlogo fix
