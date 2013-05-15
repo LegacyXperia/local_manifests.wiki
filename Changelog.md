@@ -19,6 +19,7 @@
 * Many updates involving display
 * Fix accidental triggering of the buttons while swiping on the touchscreen
 * Fix USB tethering
+* Fix too high minimum brightness level
 
 ## _Test_ kernel 20130506
 * Partial bootlogo fix
