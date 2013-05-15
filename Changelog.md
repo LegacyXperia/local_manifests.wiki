@@ -1,3 +1,24 @@
+## Build 20130515
+* Latest cm10.1 features
+* Switched to nAa 3.4 kernel
+* msm_fb many fixes for 4.2
+* Fixed banding issue for 4.2
+* ROW IO scheduler by default
+* netfilter bug fixes
+* cpu governors: fixes for ondemand and interactive. Added boostpulse interface
+* cpu governors: added smartassV2 and smartassH3
+* SIO IO scheduler support
+* Fix for coconut camera button
+* Disabled CIFS
+* Faster boot times
+* Many updates & fixes in bluedroid & wpa_supplicant from TI
+* Enabled new FM app
+* Enabled new FM radio kernel implementation (everything works except FM audio routing)
+* New wifi & fm firmware
+* Using newer display repositories by arco with improved 3.4 compatibility
+* Many updates involving display
+* Fix accidental triggering of the buttons while swiping on the touchscreen
+
 ## _Test_ kernel 20130506
 * Partial bootlogo fix
 * Changes in ondemand & interactive governors (possible fix for stuck max frequency & battery drain)
