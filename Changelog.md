@@ -1,3 +1,7 @@
+## Kernel 20130516
+* Fix offline charging & probably all charging problems.
+* Disable wifi undervolt to investigate the wifi drops avoiding possible problems caused by undervolting.
+
 ## Build 20130515
 * Latest cm10.1 features
 * Switched to nAa 3.4 kernel
