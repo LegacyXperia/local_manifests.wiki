@@ -8,6 +8,7 @@ This is a pure CM build, only contains official CM features. I will not add any 
 
 ### Working/not working list:
 A working/not working list is [here.](https://github.com/M66B/cm-xtended/wiki/CM10.1-kernel-3.4-status)
+You can find some useful guides too [here.](https://github.com/M66B/cm-xtended/wiki)
 
 ### Changelog:
 You can find a changelog for all builds [here.](wiki/Changelog)
