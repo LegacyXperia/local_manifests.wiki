@@ -3,7 +3,7 @@
 * Updated leds & proximity sensor kernel drivers from sony blue
 * Updated liblights from sony blue
 * Added ability to customize battery charging led color
-* Custom notification led colors can be set now
+* Soft reboot when testing LED notifications seems to be gone
 * Testing mass storage speed fix
 * ...
 
