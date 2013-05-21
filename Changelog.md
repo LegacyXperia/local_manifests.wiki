@@ -6,6 +6,7 @@
 * -Soft reboot when testing LED notifications seems to be gone
 * -Soft dim of leds
 * Testing mass storage speed fix
+* Fixed boot logo display
 * ...
 
 ## Kernel 20130516
