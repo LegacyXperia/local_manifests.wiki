@@ -1,3 +1,12 @@
+## Build 2013xxxx
+* Based on nAa 3.4.45
+* Updated leds & proximity sensor kernel drivers from sony blue
+* Updated liblights from sony blue
+* Added ability to customize battery charging led color
+* Custom notification led colors can be set now
+* Testing mass storage speed fix
+* ...
+
 ## Kernel 20130516
 * Fix offline charging & probably all charging problems.
 * Disable wifi undervolt to investigate the wifi drops avoiding possible problems caused by undervolting.
