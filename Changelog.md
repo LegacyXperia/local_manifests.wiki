@@ -1,9 +1,10 @@
 ## Build 2013xxxx
 * Based on nAa 3.4.45
 * Updated leds & proximity sensor kernel drivers from sony blue
-* Updated liblights from sony blue
-* Added ability to customize battery charging led color
-* Soft reboot when testing LED notifications seems to be gone
+* Updated liblights from sony blue:
+* -Added ability to customize battery charging led color
+* -Soft reboot when testing LED notifications seems to be gone
+* -Soft dim of leds
 * Testing mass storage speed fix
 * ...
 
