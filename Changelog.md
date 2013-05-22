@@ -5,10 +5,10 @@
 * -Added ability to customize battery charging led color
 * -Soft reboot when testing LED notifications seems to be gone
 * -Soft dim of leds
-* Testing mass storage speed fix
+* Fixed mass storage speed
 * Fixed boot logo display
 * Fixed device serial number display
-* Add support for usb disk host
+* Added support for usb disk host
 * ...
 
 ## Kernel 20130516
