@@ -7,6 +7,7 @@
 * -Soft dim of leds
 * Testing mass storage speed fix
 * Fixed boot logo display
+* Fixed device serial number display
 * ...
 
 ## Kernel 20130516
