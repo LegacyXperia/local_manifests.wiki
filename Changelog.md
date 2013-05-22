@@ -8,6 +8,7 @@
 * Testing mass storage speed fix
 * Fixed boot logo display
 * Fixed device serial number display
+* Add support for usb disk host
 * ...
 
 ## Kernel 20130516
