@@ -1,5 +1,6 @@
 ## Build 2013xxxx
 * Based on nAa 3.4.45
+* Kernel build with android's gcc 4.6
 * Updated leds & proximity sensor kernel drivers from sony blue
 * Updated liblights from sony blue:
 * -Added ability to customize battery charging led color
@@ -9,6 +10,8 @@
 * Fixed boot logo display
 * Fixed device serial number display
 * Added support for usb disk host
+* Many changes in media_profiles & media_codecs
+* Changes in display packages
 * ...
 
 ## Kernel 20130516
