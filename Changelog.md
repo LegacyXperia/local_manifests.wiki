@@ -12,7 +12,7 @@
 * Added support for usb disk host
 * Many changes in media_profiles & media_codecs
 * Changes in display packages
-* Fix bluetooth headset sound while in call
+* Fixed bluetooth headset sound while in call
 * ...
 
 ## Kernel 20130516
