@@ -13,7 +13,7 @@
 * Many changes in media_profiles & media_codecs
 * Changes in display packages
 * Fixed bluetooth headset sound while in call
-* Added wifi direct support
+* Fixed 4.2 camera preview (also removed LegacyCamera)
 * ...
 
 ## Kernel 20130516
