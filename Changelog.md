@@ -14,6 +14,7 @@
 * Changes in display packages
 * Fixed bluetooth headset sound while in call
 * Fixed 4.2 camera preview (also removed LegacyCamera)
+* Fixed adb root & adb sideload
 * ...
 
 ## Kernel 20130516
