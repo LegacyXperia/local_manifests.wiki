@@ -17,6 +17,8 @@
 * Fixed face detection
 * Added all extra supported camera resolutions from our libs (6mp, 4.5mp, 3.7mp, 2mp, WXGA & WQVGA)
 * Fixed adb root & adb sideload
+* Testing increased volume output
+* Testing fix for reboots on usb unplug at 100% charge
 * ...
 
 ## Kernel 20130516
