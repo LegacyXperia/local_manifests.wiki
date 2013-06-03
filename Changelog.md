@@ -1,4 +1,4 @@
-## Build 2013xxxx
+## Build 201306xx
 * Based on nAa 3.4.45
 * Kernel build with android's gcc 4.6
 * Updated leds & proximity sensor kernel drivers from sony blue
@@ -14,6 +14,8 @@
 * Changes in display packages
 * Fixed bluetooth headset sound while in call
 * Fixed 4.2 camera preview (also removed LegacyCamera)
+* Fixed face detection
+* Added all extra supported camera resolutions from our libs (6mp, 4.5mp, 3.7mp, 2mp, WXGA & WQVGA)
 * Fixed adb root & adb sideload
 * ...
 
