@@ -2,7 +2,7 @@
 * Latest cm10.1 features
 * Added red-eye flash mode in camera
 
-## Build 20130604
+## Build 20130604-05
 * Latest cm10.1 features
 * Based on nAa 3.4.45, updated to 3.4.47
 * Kernel built with android's gcc 4.6
@@ -26,6 +26,7 @@
 * Testing increased volume output
 * Testing wifi direct
 * Updated USB IDs (might fix MTP/PTP mode on linux)
+* New boot logo by Steph310
 
 ## Kernel 20130516
 * Fix offline charging & probably all charging problems.
