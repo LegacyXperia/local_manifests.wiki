@@ -11,6 +11,7 @@
 * Fixed boot logo display
 * Fixed device serial number display
 * Added support for usb disk host
+* Added support for usb otg without using a hub for low-power devices
 * Many changes in media_profiles & media_codecs
 * Changes in display packages
 * Fixed bluetooth headset sound while in call
