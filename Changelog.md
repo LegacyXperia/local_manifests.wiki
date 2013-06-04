@@ -19,6 +19,7 @@
 * Fixed adb root & adb sideload
 * Testing increased volume output
 * Testing wifi direct
+* Updated USB IDs (might fix MTP/PTP mode on linux)
 * ...
 
 ## Kernel 20130516
