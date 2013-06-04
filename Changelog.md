@@ -1,4 +1,5 @@
 ## Build 201306xx
+* Latest cm10.1 features
 * Based on nAa 3.4.45, updated to 3.4.47
 * Kernel built with android's gcc 4.6
 * Updated leds & proximity sensor kernel drivers from sony blue
