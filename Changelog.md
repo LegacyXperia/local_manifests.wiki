@@ -17,11 +17,11 @@
 * Fixed 4.2 camera preview (also removed LegacyCamera)
 * Fixed face detection
 * Added all extra supported camera resolutions from our libs (6mp, 4.5mp, 3.7mp, 2mp, WXGA & WQVGA)
+* Added red-eye flash mode in camera
 * Fixed adb root & adb sideload
 * Testing increased volume output
 * Testing wifi direct
 * Updated USB IDs (might fix MTP/PTP mode on linux)
-* ...
 
 ## Kernel 20130516
 * Fix offline charging & probably all charging problems.
