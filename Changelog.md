@@ -1,4 +1,4 @@
-## Build 201306xx
+## Build 20130604
 * Latest cm10.1 features
 * Based on nAa 3.4.45, updated to 3.4.47
 * Kernel built with android's gcc 4.6
