@@ -1,5 +1,5 @@
 ## Build 201306xx
-* Based on nAa 3.4.45
+* Based on nAa 3.4.45, updated to 3.4.47
 * Kernel build with android's gcc 4.6
 * Updated leds & proximity sensor kernel drivers from sony blue
 * Updated liblights from sony blue:
