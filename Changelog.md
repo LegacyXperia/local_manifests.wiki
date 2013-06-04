@@ -1,3 +1,7 @@
+## Build 201306xx
+* Latest cm10.1 features
+* Added red-eye flash mode in camera
+
 ## Build 20130604
 * Latest cm10.1 features
 * Based on nAa 3.4.45, updated to 3.4.47
@@ -18,7 +22,6 @@
 * Fixed 4.2 camera preview (also removed LegacyCamera)
 * Fixed face detection
 * Added all extra supported camera resolutions from our libs (6mp, 4.5mp, 3.7mp, 2mp, WXGA & WQVGA)
-* Added red-eye flash mode in camera
 * Fixed adb root & adb sideload
 * Testing increased volume output
 * Testing wifi direct
