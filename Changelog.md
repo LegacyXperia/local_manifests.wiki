@@ -2,6 +2,7 @@
 * Latest cm10.1 features
 * Added red-eye flash mode in camera
 * Fixed 6MP & 8MP camera (decreased available ram to 366MB on phones with 8MP camera)
+* Fixed urushi torch
 
 ## Build 20130604-05
 * Latest cm10.1 features
