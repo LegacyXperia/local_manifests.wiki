@@ -3,6 +3,8 @@
 * Added red-eye flash mode in camera
 * Fixed 6MP & 8MP camera (decreased available ram to 366MB on phones with 8MP camera)
 * Fixed urushi torch
+* Update kernel to 3.4.48
+* Testing increased PMEM_SF to fix "out of pmem" soft reboots on hdpi devices
 
 ## Build 20130604-05
 * Latest cm10.1 features
