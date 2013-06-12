@@ -6,6 +6,8 @@
 * Update kernel to 3.4.48
 * Testing increased PMEM_SF to fix "out of pmem" soft reboots on hdpi devices
 * Remove GooManager since goo.im support is dropped
+* Disable wifi undervolt
+* New animated boot logo
 
 ## Build 20130604-05
 * Latest cm10.1 features
