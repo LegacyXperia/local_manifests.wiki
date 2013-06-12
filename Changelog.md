@@ -7,7 +7,8 @@
 * Testing increased PMEM_SF to fix "out of pmem" soft reboots on hdpi devices
 * Remove GooManager since goo.im support is dropped
 * Disable wifi undervolt
-* New animated boot logo
+* New animated boot logo by Steph310
+* LZO compressed ramdisk
 
 ## Build 20130604-05
 * Latest cm10.1 features
