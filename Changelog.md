@@ -11,6 +11,7 @@
 * LZO compressed ramdisk
 * New offline charging animation by Steph310
 * Huge cleanup of mogami board
+* Not enough rainbows, 1 star uninstall ;)
 
 ## Build 20130604-05
 * Latest cm10.1 features
