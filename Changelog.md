@@ -9,6 +9,8 @@
 * Disable wifi undervolt
 * New animated boot logo by Steph310
 * LZO compressed ramdisk
+* New offline charging animation by Steph310
+* Huge cleanup of mogami board
 
 ## Build 20130604-05
 * Latest cm10.1 features
