@@ -13,6 +13,7 @@
 * Huge cleanup of mogami board
 * Not enough rainbows, 1 star uninstall ;)
 * Interactive governor updates
+* Added BFQ io scheduler
 
 ## Build 20130604-05
 * Latest cm10.1 features
