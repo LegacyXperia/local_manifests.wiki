@@ -14,6 +14,7 @@
 * Not enough rainbows, 1 star uninstall ;)
 * Interactive governor updates
 * Added BFQ io scheduler
+* Added power off option in CWM
 
 ## Build 20130604-05
 * Latest cm10.1 features
