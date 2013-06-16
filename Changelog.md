@@ -3,7 +3,7 @@
 * Added red-eye flash mode in camera
 * Fixed 6MP & 8MP camera (decreased available ram to 366MB on phones with 8MP camera)
 * Fixed urushi torch
-* Update kernel to 3.4.48
+* Update kernel to 3.4.49
 * Testing increased PMEM_SF to fix "out of pmem" soft reboots on hdpi devices
 * Remove GooManager since goo.im support is dropped
 * Disable wifi undervolt
@@ -12,6 +12,7 @@
 * New offline charging animation by Steph310
 * Huge cleanup of mogami board
 * Not enough rainbows, 1 star uninstall ;)
+* Interactive governor updates
 
 ## Build 20130604-05
 * Latest cm10.1 features
