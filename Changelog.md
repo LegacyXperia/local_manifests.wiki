@@ -1,5 +1,5 @@
 ## Next Build 2013xxxx
-* ...
+* Fixed bootlogo for HDPI devices
 
 ## Build 20130617
 * Latest cm10.1 features
