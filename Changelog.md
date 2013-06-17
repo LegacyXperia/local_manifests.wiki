@@ -1,4 +1,7 @@
-## Build 201306xx
+## Next Build 2013xxxx
+* ...
+
+## Build 20130617
 * Latest cm10.1 features
 * Added red-eye flash mode in camera
 * Fixed 6MP & 8MP camera (decreased available ram to 366MB on phones with 8MP camera)
@@ -15,6 +18,7 @@
 * Interactive governor updates
 * Added BFQ io scheduler
 * Added power off option in CWM
+* Increased min cpu frequency when using a2dp to fix lag
 
 ## Build 20130604-05
 * Latest cm10.1 features
