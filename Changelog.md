@@ -1,6 +1,8 @@
 ## Next Build 2013xxxx
+* Latest cm10.1 features
 * Fixed bootlogo for HDPI devices
 * Kernel & ramdisk compressed with LZ4 (faster boot times)
+* Enabled repeatable keys in CWM
 
 ## Build 20130617
 * Latest cm10.1 features
