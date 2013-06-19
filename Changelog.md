@@ -1,5 +1,6 @@
 ## Next Build 2013xxxx
 * Fixed bootlogo for HDPI devices
+* Kernel & ramdisk compressed with LZ4 (faster boot times)
 
 ## Build 20130617
 * Latest cm10.1 features
