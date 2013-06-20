@@ -3,6 +3,7 @@
 * Fixed bootlogo for HDPI devices
 * Kernel & ramdisk compressed with LZ4 (faster boot times)
 * Enabled repeatable keys in CWM
+* Updated kernel defconfigs (might improve performance)
 
 ## Build 20130617
 * Latest cm10.1 features
