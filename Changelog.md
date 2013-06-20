@@ -4,6 +4,7 @@
 * Kernel & ramdisk compressed with LZ4 (faster boot times)
 * Enabled repeatable keys in CWM
 * Updated kernel defconfigs (might improve performance)
+* Added Advanced settings for controlling button/keyboard backlight
 
 ## Build 20130617
 * Latest cm10.1 features
