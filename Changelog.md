@@ -1,10 +1,11 @@
-## Next Build 2013xxxx
+## Next Build 201306xx
 * Latest cm10.1 features
 * Fixed bootlogo for HDPI devices
 * Kernel & ramdisk compressed with LZ4 (faster boot times)
 * Enabled repeatable keys in CWM
-* Updated kernel defconfigs (might improve performance)
+* Updated kernel defconfigs (might improve performance/stability)
 * Added Advanced settings for controlling button/keyboard backlight
+* Fixed force close on switch to front camera
 
 ## Build 20130617
 * Latest cm10.1 features
