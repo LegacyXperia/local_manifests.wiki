@@ -5,7 +5,9 @@
 * Enabled repeatable keys in CWM
 * Updated kernel defconfigs (might improve performance/stability)
 * Added Advanced settings for controlling button/keyboard backlight
-* Fixed force close on switch to front camera
+* Camera: Fixed force close on switch to front camera
+* Camera: Additional SEMC scene modes: document, backlight, backlight-portrait
+* Camera: SEMC image & video stabilization
 
 ## Build 20130617
 * Latest cm10.1 features
