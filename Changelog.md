@@ -8,6 +8,7 @@
 * Camera: Fixed force close on switch to front camera
 * Camera: Additional SEMC scene modes: document, backlight, backlight-portrait
 * Camera: SEMC image & video stabilization
+* Lowmemorykiller from fuji 3.4 (possible RAM management improvement)
 
 ## Build 20130617
 * Latest cm10.1 features
