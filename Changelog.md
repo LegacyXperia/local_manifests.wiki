@@ -1,4 +1,7 @@
-## Next Build 201306xx
+## Next Build 2013xxxx
+* ...
+
+## Build 20130628
 * Latest cm10.1 features
 * Fixed bootlogo for HDPI devices
 * Kernel & ramdisk compressed with LZ4 (faster boot times)
