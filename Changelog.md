@@ -1,7 +1,7 @@
 ## Next Build 2013xxxx
 * ...
 
-## Nightly build 20130628
+## Nightly build 20130630
 * Latest cm10.1 features
 * Fixed bootlogo for HDPI devices
 * Kernel & ramdisk compressed with LZ4 (faster boot times)
@@ -11,7 +11,10 @@
 * Camera: Fixed force close on switch to front camera
 * Camera: Additional SEMC scene modes: document, backlight, backlight-portrait
 * Camera: SEMC image & video stabilization
-* Lowmemorykiller from fuji 3.4 (possible RAM management improvement)
+* Lowmemorykiller from fuji 3.4 (RAM management improvement)
+* Update kernel to 3.4.51
+* ROW io scheduler updates
+* IPv6 updates
 
 ## Build 20130617
 * Latest cm10.1 features
