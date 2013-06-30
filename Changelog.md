@@ -1,5 +1,5 @@
-## Next Build 2013xxxx
-* ...
+## WIP
+* Camera: SEMC image & video stabilization
 
 ## Nightly build 20130630
 * Latest cm10.1 features
@@ -10,7 +10,6 @@
 * Added Advanced settings for controlling button/keyboard backlight
 * Camera: Fixed force close on switch to front camera
 * Camera: Additional SEMC scene modes: document, backlight, backlight-portrait
-* Camera: SEMC image & video stabilization
 * Lowmemorykiller from fuji 3.4 (RAM management improvement)
 * Update kernel to 3.4.51
 * ROW io scheduler updates
