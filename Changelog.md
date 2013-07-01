@@ -1,5 +1,6 @@
 ## WIP
 * Camera: SEMC image & video stabilization
+* Camera: Fix preview without hacking the app
 
 ## Nightly build 20130630
 * Latest cm10.1 features
