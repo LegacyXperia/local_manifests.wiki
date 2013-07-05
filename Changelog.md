@@ -2,6 +2,9 @@
 * Camera: SEMC image & video stabilization
 * Camera: Fix preview without hacking the app
 
+## Nightly build 20130705
+* Latest cm10.1 features
+
 ## Nightly build 20130630
 * Latest cm10.1 features
 * Fixed bootlogo for HDPI devices
