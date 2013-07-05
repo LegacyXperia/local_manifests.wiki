@@ -1,10 +1,12 @@
 ## WIP
 * Camera: SEMC image & video stabilization
 * Camera: Fix preview without hacking the app
+* Camera: Build HAL from x10 sources
 
 ## Nightly build 20130705
 * Latest cm10.1 features
 * Wifi built from hardware/ti/wlan (WIP)
+* Cleanup device sources
 
 ## Nightly build 20130630
 * Latest cm10.1 features
