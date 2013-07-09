@@ -3,7 +3,7 @@
 * Camera: Fix preview without hacking the app
 * Camera: Build HAL from x10 sources
 
-## Nightly build 20130708
+## Nightly build 20130709
 * Latest cm10.1 features
 * Wifi built from hardware/ti/wlan (WIP)
 * Cleanup device sources
