@@ -5,7 +5,7 @@
 
 ## Nightly build 20130709
 * Latest cm10.1 features
-* Wifi built from hardware/ti/wlan (WIP)
+* Wifi built from hardware/ti/wlan
 * Cleanup device sources
 
 ## Nightly build 20130630
