@@ -7,6 +7,7 @@
 ## Nightly build 201307xx
 * Latest cm10.1 features
 * Lower minimum brightness
+* Update charger drivers (part 1 - bq27520)
 
 ## Nightly build 20130711 (shufuking)
 * Latest cm10.1 features
