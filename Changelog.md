@@ -4,10 +4,11 @@
 * Camera: Build HAL from x10 sources
 * Fix cLock hdpi layout
 
-## Nightly build 201307xx
+## Nightly build 201307xx (shufuking)
 * Latest cm10.1 features
 * Lower minimum brightness
 * Update charger drivers (part 1 - bq27520)
+* Enable SELINUX support in kernel
 
 ## Nightly build 20130711 (shufuking)
 * Latest cm10.1 features
