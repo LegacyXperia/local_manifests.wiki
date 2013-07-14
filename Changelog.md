@@ -5,7 +5,7 @@
 * Fix cLock hdpi layout
 
 ## Nightly build 201307xx
-* ...
+* Latest cm10.1 features
 
 ## Nightly build 20130714 (shufuking)
 * Latest cm10.1 features
