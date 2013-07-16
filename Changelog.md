@@ -6,6 +6,7 @@
 
 ## Nightly build 201307xx
 * Latest cm10.1 features
+* Allow lowest brightness possible
 
 ## Nightly build 20130714 (shufuking)
 * Latest cm10.1 features
