@@ -2,12 +2,12 @@
 * Camera: SEMC image & video stabilization
 * Camera: Fix preview without hacking the app
 * Camera: Build HAL from x10 sources
-* Fix cLock hdpi layout
 
 ## Nightly build 201307xx
 * Latest cm10.1 features
 * Wifi updates
 * Update charger drivers (part 3 - bq24185)
+* Fixed cLock hdpi layout
 
 ## Nightly build 20130717 (shufuking)
 * Latest cm10.1 features
