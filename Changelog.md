@@ -4,7 +4,7 @@
 * Camera: Build HAL from x10 sources
 * Fix cLock hdpi layout
 
-## Nightly build 201307xx
+## Nightly build 20130717 (shufuking)
 * Latest cm10.1 features
 * Allow lowest brightness possible
 * Update charger drivers (part 2 - msm usb changes, battery_chargalg & semc charger arch)
