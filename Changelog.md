@@ -7,6 +7,7 @@
 ## Nightly build 201307xx
 * Latest cm10.1 features
 * Wifi updates
+* Update charger drivers (part 3 - bq24185)
 
 ## Nightly build 20130717 (shufuking)
 * Latest cm10.1 features
