@@ -4,6 +4,10 @@
 * Camera: Build HAL from x10 sources
 * Fix cLock hdpi layout
 
+## Nightly build 201307xx
+* Latest cm10.1 features
+* Wifi updates
+
 ## Nightly build 20130717 (shufuking)
 * Latest cm10.1 features
 * Allow lowest brightness possible
