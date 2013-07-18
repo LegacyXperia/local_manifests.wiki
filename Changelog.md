@@ -8,6 +8,7 @@
 * Wifi updates
 * Update charger drivers (part 3 - bq24185)
 * Fixed cLock hdpi layout
+* Updated kernel to 3.4.53
 
 ## Nightly build 20130717 (shufuking)
 * Latest cm10.1 features
