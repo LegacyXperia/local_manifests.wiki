@@ -3,7 +3,7 @@
 * Camera: Fix preview without hacking the app
 * Camera: Build HAL from x10 sources
 
-## Nightly build 201307xx
+## Nightly build 20130719 (shufuking)
 * Latest cm10.1 features
 * Wifi updates
 * Update charger drivers (part 3 - bq24185)
