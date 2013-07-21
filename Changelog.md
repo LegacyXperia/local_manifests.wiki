@@ -2,6 +2,7 @@
 * Camera: SEMC image & video stabilization
 * Camera: Fix preview without hacking the app
 * Camera: Build HAL from x10 sources
+* SELINUX bringup
 
 ## Nightly build 20130719 (shufuking)
 * Latest cm10.1 features
