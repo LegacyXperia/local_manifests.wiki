@@ -4,7 +4,7 @@
 * Camera: Build HAL from x10 sources
 * SELINUX bringup
 
-## Nightly build 201307xx (still WIP)
+## Nightly build 20130722
 * Latest cm10.1 features
 * Auto detect sdcard fstype & partition in recovery
 * Initial SELinux policy
