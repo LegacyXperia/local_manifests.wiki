@@ -10,7 +10,7 @@
 * Initial SELinux policy
 * liblights: don't apply gamma curve to backlight
 * Update auto brightness levels
-* Lowmemorykiller: revert fuji update, revert 3.0.31 lmk, use plain CAF 3.4 lmk
+* Lowmemorykiller: revert fuji update, revert nAa 3.0.31 lmk, use plain CAF 3.4 lmk
 
 ## Nightly build 20130719 (shufuking)
 * Latest cm10.1 features
