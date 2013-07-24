@@ -2,7 +2,15 @@
 * Camera: SEMC image & video stabilization
 * Camera: Fix preview without hacking the app
 * Camera: Build HAL from x10 sources
-* SELINUX bringup
+* SELinux bringup
+
+## Nightly build 201307xx
+* Latest cm10.1 changes
+* More SELinux changes (still disabled)
+* Recovery: Update wipe data option confirmation
+* Recovery: Add sdparted option to partition in ext4 fstype
+* Recovery: Enable partition sdcard when non vfat fstype2 option is used in recovery.fstab
+* Recovery: Fix partition sdcard menu options
 
 ## Nightly build 20130722
 * Latest cm10.1 features
