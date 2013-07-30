@@ -10,6 +10,7 @@
 * More SELinux changes (still disabled)
 * Recovery: Update wipe data option confirmation
 * Recovery: Add sdparted option to partition in ext4 fstype
+* Power management updates
 
 ## Nightly build 20130722
 * Latest cm10.1 features
