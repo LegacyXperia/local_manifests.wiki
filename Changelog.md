@@ -3,6 +3,7 @@
 * Camera: Fix preview without hacking the app
 * Camera: Build HAL from x10 sources
 * SELinux bringup
+* FM Radio
 
 ## Nightly build 201307xx
 * Latest cm10.1 changes
