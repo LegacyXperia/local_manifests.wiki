@@ -1,7 +1,5 @@
 ## WIP
-* Camera: SEMC image & video stabilization
-* Camera: Fix preview without hacking the app
-* Camera: Build HAL from x10 sources
+* Camera
 * SELinux bringup
 * FM Radio
 
