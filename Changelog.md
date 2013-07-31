@@ -6,7 +6,7 @@
 
 ## Nightly build 201307xx
 * Latest cm10.1 changes
-* Updated kernel to 3.4.54
+* Updated kernel to 3.4.55
 * More SELinux changes (still disabled)
 * Recovery: Update wipe data option confirmation
 * Recovery: Add sdparted option to partition in ext4 fstype
