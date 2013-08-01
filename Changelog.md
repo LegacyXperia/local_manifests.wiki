@@ -3,7 +3,7 @@
 * SELinux bringup
 * FM Radio
 
-## Nightly build 201307xx
+## Nightly build 20130801
 * Latest cm10.1 changes
 * Updated kernel to 3.4.55
 * More SELinux changes (still disabled)
