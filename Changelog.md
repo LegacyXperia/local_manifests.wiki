@@ -3,6 +3,12 @@
 * SELinux bringup
 * FM Radio
 
+## Nightly build 201308xx
+* Latest cm10.1 changes
+* Updated kernel to 3.4.56
+* LowMemoryKiller updates
+* IO scheduler updates
+
 ## Nightly build 20130801
 * Latest cm10.1 changes
 * Updated kernel to 3.4.55
