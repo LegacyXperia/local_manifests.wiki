@@ -3,13 +3,13 @@
 * SELinux bringup
 * FM Radio
 
-## Nightly build 201308xx
+## Nightly build 201308xx - cm-10.1
 * Latest cm10.1 changes
 * Updated kernel to 3.4.56
 * LowMemoryKiller updates
 * IO scheduler updates
 
-## Nightly build 20130801
+## Nightly build 20130801 - cm-10.1
 * Latest cm10.1 changes
 * Updated kernel to 3.4.55
 * More SELinux changes (still disabled)
@@ -17,7 +17,7 @@
 * Recovery: Add sdparted option to partition in ext4 fstype
 * Power management updates
 
-## Nightly build 20130722
+## Nightly build 20130722 - cm-10.1
 * Latest cm10.1 features
 * Auto detect sdcard fstype & partition in recovery
 * Initial SELinux policy
@@ -26,30 +26,30 @@
 * Lowmemorykiller: revert fuji update, revert nAa 3.0.31 lmk, use plain CAF 3.4 lmk
 * recovery: Add power off & reboot to bootloader mode in advanced menu
 
-## Nightly build 20130719 (shufuking)
+## Nightly build 20130719 (shufuking) - cm-10.1
 * Latest cm10.1 features
 * Wifi updates
 * Update charger drivers (part 3 - bq24185)
 * Fixed cLock hdpi layout
 * Updated kernel to 3.4.53
 
-## Nightly build 20130717 (shufuking)
+## Nightly build 20130717 (shufuking) - cm-10.1
 * Latest cm10.1 features
 * Allow lowest brightness possible
 * Update charger drivers (part 2 - msm usb changes, battery_chargalg & semc charger arch)
 
-## Nightly build 20130714 (shufuking)
+## Nightly build 20130714 (shufuking) - cm-10.1
 * Latest cm10.1 features
 * Lower minimum brightness
 * Update charger drivers (part 1 - bq27520)
 * Enable SELINUX support in kernel
 
-## Nightly build 20130711 (shufuking)
+## Nightly build 20130711 (shufuking) - cm-10.1
 * Latest cm10.1 features
 * Wifi built from hardware/ti/wlan
 * Cleanup device sources
 
-## Nightly build 20130630
+## Nightly build 20130630 - cm-10.1
 * Latest cm10.1 features
 * Fixed bootlogo for HDPI devices
 * Kernel & ramdisk compressed with LZ4 (faster boot times)
@@ -63,7 +63,7 @@
 * ROW io scheduler updates
 * IPv6 updates
 
-## Build 20130617
+## Build 20130617 - cm-10.1
 * Latest cm10.1 features
 * Added red-eye flash mode in camera
 * Fixed 6MP & 8MP camera (decreased available ram to 366MB on phones with 8MP camera)
@@ -82,7 +82,7 @@
 * Added power off option in CWM
 * Increased min cpu frequency when using a2dp to fix lag
 
-## Build 20130604-05
+## Build 20130604-05 - cm-10.1
 * Latest cm10.1 features
 * Based on nAa 3.4.45, updated to 3.4.47
 * Kernel built with android's gcc 4.6
@@ -108,11 +108,11 @@
 * Updated USB IDs (might fix MTP/PTP mode on linux)
 * New boot logo by Steph310
 
-## Kernel 20130516
+## Kernel 20130516 - cm-10.1
 * Fix offline charging & probably all charging problems.
 * Disable wifi undervolt to investigate the wifi drops avoiding possible problems caused by undervolting.
 
-## Build 20130515
+## Build 20130515 - cm-10.1
 * Latest cm10.1 features
 * Switched to nAa 3.4 kernel
 * msm_fb many fixes for 4.2
@@ -135,19 +135,19 @@
 * Fix USB tethering
 * Fix too high minimum brightness level
 
-## _Test_ kernel 20130506
+## _Test_ kernel 20130506 - cm-10.1
 * Partial bootlogo fix
 * Changes in ondemand & interactive governors (possible fix for stuck max frequency & battery drain)
 * Disabled wifi undervolt (possible fix of drops & random reboots when using wifi)
 
-## Build 20130502-03
+## Build 20130502-03 - cm-10.1
 * Latest cm10.1 features
 * Latest nAa kernel merges
 * Increased pmem to avoid reboots
 * First build for urushi/coconut/satsuma
 * Initial bluetooth support
 
-## _Test_ Build 20130427
+## _Test_ Build 20130427 - cm-10.1
 * Latest cm10.1 features
 * First hallon build with nAa 3.0.8 kernel
 * Testing some audio changes (incall & voice search)
@@ -158,19 +158,19 @@
 * Added smartass2 & smartassH3 governors
 * Testing notification light options soft reboot fix (cm10.1 upstream merge)
 
-## _Test_ Build 20130424
+## _Test_ Build 20130424 - cm-10.1
 * latest cm10.1 features
 * latest changes from FXP cm10
 * first haida build with nAa 3.0.8 kernel
 * integrate GooManager for updates
 
-## Build 20130415-16
+## Build 20130415-16 - cm-10.1
 * latest cm10.1 features
 * latest changes from FXP cm10
 * testing kernel changes to fix random reboots
 * first smultron/mango/haida build
 
-## Build 20130409
+## Build 20130409 - cm-10.1
 * latest cm10.1 features
 * latest changes from FXP cm10
 * first hallon build
