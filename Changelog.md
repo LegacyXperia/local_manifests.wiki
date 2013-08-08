@@ -3,6 +3,10 @@
 * SELinux bringup
 * FM Radio
 
+## Nightly build 201308xx - cm-10.2
+* Latest cm10.2 changes
+* First alpha build
+
 ## Nightly build 201308xx - cm-10.1
 * Latest cm10.1 changes
 * Updated kernel to 3.4.56
