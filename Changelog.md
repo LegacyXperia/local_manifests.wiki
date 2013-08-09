@@ -3,7 +3,7 @@
 * SELinux bringup
 * FM Radio
 
-## Nightly build 201308xx - cm-10.2
+## Nightly build 20130809 (shufuking) - cm-10.2
 * Latest cm10.2 changes
 * First alpha build
 
@@ -12,6 +12,8 @@
 * Updated kernel to 3.4.56
 * LowMemoryKiller updates
 * IO scheduler updates
+* Disable touch undervolt in anzu
+* PMEM hack for improved sony camera libs compatibility
 
 ## Nightly build 20130801 - cm-10.1
 * Latest cm10.1 changes
