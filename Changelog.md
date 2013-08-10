@@ -12,7 +12,7 @@
 * Fix lockscreen shortcuts (cm patch)
 * Enable scorpion build optimizations
 
-## Nightly build 201308xx - cm-10.1
+## Build 201308xx - cm-10.1
 * Latest cm10.1 changes
 * Updated kernel to 3.4.56
 * LowMemoryKiller updates
