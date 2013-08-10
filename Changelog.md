@@ -3,9 +3,12 @@
 * SELinux bringup
 * FM Radio
 
-## Nightly build 20130809 (shufuking) - cm-10.2
+## Nightly build 201308xx - cm-10.2
 * Latest cm10.2 changes
-* First alpha build
+* Second alpha build
+* Use AudioPolicyManager from ALSA (might fix notification sounds)
+* PMEM hack for improved sony camera libs compatibility
+* Use old jb sdcard path (might avoid duplicate files in apps)
 
 ## Nightly build 201308xx - cm-10.1
 * Latest cm10.1 changes
@@ -14,6 +17,11 @@
 * IO scheduler updates
 * Disable touch undervolt in anzu
 * PMEM hack for improved sony camera libs compatibility
+* Use old jb sdcard path (might avoid duplicate files in apps)
+
+## Nightly build 20130809 (shufuking) - cm-10.2
+* Latest cm10.2 changes
+* First alpha build
 
 ## Nightly build 20130801 - cm-10.1
 * Latest cm10.1 changes
