@@ -9,6 +9,8 @@
 * Use AudioPolicyManager from ALSA (might fix notification sounds)
 * PMEM hack for improved sony camera libs compatibility
 * Use old jb sdcard path (might avoid duplicate files in apps)
+* Fix lockscreen shortcuts (cm patch)
+* Enable scorpion build optimizations
 
 ## Nightly build 201308xx - cm-10.1
 * Latest cm10.1 changes
