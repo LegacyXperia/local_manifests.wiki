@@ -3,6 +3,8 @@
 * SELinux bringup
 * FM Radio
 * Auto-brightness in low light
+* RAM optimization for low memory (~512mb) devices
+* Improved wifi sleep
 
 ## Nightly build 201308xx - cm-10.2
 * Latest cm10.2 changes
