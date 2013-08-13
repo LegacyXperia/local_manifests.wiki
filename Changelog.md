@@ -14,6 +14,7 @@
 * Use old jb sdcard path (might avoid duplicate files in apps)
 * Fix lockscreen shortcuts (cm patch)
 * Enable scorpion build optimizations
+* Superuser support on 4.3 (cm patch)
 
 ## Build 201308xx - cm-10.1
 * Latest cm10.1 changes
