@@ -5,6 +5,7 @@
 * Auto-brightness in low light
 * RAM optimization for low memory (~512mb) devices
 * Improved wifi sleep
+* Update kernel to 3.4.57
 
 ## Nightly build 201308xx - cm-10.2
 * Latest cm10.2 changes
