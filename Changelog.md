@@ -3,12 +3,10 @@
 * SELinux bringup
 * FM Radio
 * Auto-brightness in low light
-* RAM optimization for low memory (~512mb) devices
-* Improved wifi sleep
-* Update kernel to 3.4.57
 
 ## Nightly build 201308xx - cm-10.2
 * Latest cm10.2 changes
+* Updated kernel to 3.4.57
 * Second alpha build
 * Use AudioPolicyManager from ALSA (might fix notification sounds)
 * PMEM hack for improved sony camera libs compatibility
@@ -16,15 +14,21 @@
 * Fix lockscreen shortcuts (cm patch)
 * Enable scorpion build optimizations
 * Superuser support on 4.3 (cm patch)
+* Set default number of background apps to 10
+* Dalvik optimization for low memory (~512mb) devices
+* Improved wifi sleep
 
 ## Build 201308xx - cm-10.1
 * Latest cm10.1 changes
-* Updated kernel to 3.4.56
+* Updated kernel to 3.4.57
 * LowMemoryKiller updates
 * IO scheduler updates
 * Disable touch undervolt in anzu
 * PMEM hack for improved sony camera libs compatibility
 * Use old jb sdcard path (might avoid duplicate files in apps)
+* Set default number of background apps to 10
+* Dalvik optimization for low memory (~512mb) devices
+* Improved wifi sleep
 
 ## Nightly build 20130809 (shufuking) - cm-10.2
 * Latest cm10.2 changes
