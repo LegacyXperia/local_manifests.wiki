@@ -23,7 +23,6 @@
 * Updated kernel to 3.4.57
 * LowMemoryKiller updates
 * IO scheduler updates
-* Disable touch undervolt in anzu
 * PMEM hack for improved sony camera libs compatibility
 * Use old jb sdcard path (might avoid duplicate files in apps)
 * Set default number of background apps to 10
