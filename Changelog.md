@@ -18,7 +18,7 @@
 * Dalvik optimization for low memory (~512mb) devices
 * Improved wifi sleep
 
-## Build 201308xx - cm-10.1
+## Build 20130814 - cm-10.1
 * Latest cm10.1 changes
 * Updated kernel to 3.4.57
 * LowMemoryKiller updates
