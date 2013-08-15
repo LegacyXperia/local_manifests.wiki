@@ -18,7 +18,7 @@
 * Improved wifi sleep
 * Improved auto-brightness in low light
 
-## Build 20130814 - cm-10.1
+## Build 20130815 - cm-10.1
 * Latest cm10.1 changes
 * Updated kernel to 3.4.57
 * LowMemoryKiller updates
