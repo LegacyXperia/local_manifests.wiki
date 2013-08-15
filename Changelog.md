@@ -2,7 +2,6 @@
 * Camera
 * SELinux bringup
 * FM Radio
-* Auto-brightness in low light
 
 ## Nightly build 201308xx - cm-10.2
 * Latest cm10.2 changes
@@ -17,6 +16,7 @@
 * Set default number of background apps to 10
 * Dalvik optimization for low memory (~512mb) devices
 * Improved wifi sleep
+* Improved auto-brightness in low light
 
 ## Build 20130814 - cm-10.1
 * Latest cm10.1 changes
@@ -28,6 +28,7 @@
 * Set default number of background apps to 10
 * Dalvik optimization for low memory (~512mb) devices
 * Improved wifi sleep
+* Improved auto-brightness in low light
 
 ## Nightly build 20130809 (shufuking) - cm-10.2
 * Latest cm10.2 changes
