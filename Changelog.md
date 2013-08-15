@@ -17,6 +17,7 @@
 * Dalvik optimization for low memory (~512mb) devices
 * Improved wifi sleep
 * Improved auto-brightness in low light
+* New bootlogo
 
 ## Nightly build 20130815 - cm-10.1
 * Latest cm10.1 changes
