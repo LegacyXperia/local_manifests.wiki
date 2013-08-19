@@ -7,11 +7,11 @@
 * Latest cm10.1 changes
 * Fixed ext2 & ext3 sd-ext mount issues
 
-## Nightly build 201308xx - cm-10.2
+## Nightly build 20130819 - cm-10.2
 * Latest cm10.2 changes
 * Updated kernel to 3.4.57
 * Second alpha build
-* Use AudioPolicyManager from ALSA (might fix notification sounds)
+* Use AudioPolicyManager from ALSA (fix notification sounds)
 * PMEM hack for improved sony camera libs compatibility
 * Use old jb sdcard path (might avoid duplicate files in apps)
 * Fix lockscreen shortcuts (cm patch)
