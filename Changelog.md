@@ -22,6 +22,7 @@
 * Improved wifi sleep
 * Improved auto-brightness in low light
 * New bootlogo
+* Support for button & keyboard backlight brightness adjustment
 
 ## Nightly build 20130815 - cm-10.1
 * Latest cm10.1 changes
