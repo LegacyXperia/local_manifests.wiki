@@ -3,6 +3,9 @@
 * SELinux bringup
 * FM Radio
 
+## Nightly build 201308xx - cm-10.2
+* Latest cm10.2 changes
+
 ## Build 201308xx - cm-10.1
 * Latest cm10.1 changes
 * Fixed ext2 & ext3 sd-ext mount issues
