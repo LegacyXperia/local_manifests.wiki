@@ -5,6 +5,7 @@
 
 ## Nightly build 201308xx - cm-10.2
 * Latest cm10.2 changes
+* Save 13,5MB in /system by excluding sample videos & some ringtones
 
 ## Build 201308xx - cm-10.1
 * Latest cm10.1 changes
