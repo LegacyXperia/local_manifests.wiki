@@ -6,10 +6,12 @@
 ## Nightly build 201308xx - cm-10.2
 * Latest cm10.2 changes
 * Save 13,5MB in /system by excluding sample videos & some ringtones
+* Fix coconut compass (east bug)
 
 ## Build 201308xx - cm-10.1
 * Latest cm10.1 changes
 * Fixed ext2 & ext3 sd-ext mount issues
+* Fix coconut compass (east bug)
 
 ## Nightly build 20130819 - cm-10.2
 * Latest cm10.2 changes
