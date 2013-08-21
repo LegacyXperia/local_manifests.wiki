@@ -10,7 +10,7 @@
 * Fix coconut compass (east bug)
 * Bring the rainbows back!
 * Fix camera preview (not stretched, no hacks anymore!)
-* Camera panorama (buggy)
+* Camera panorama
 * Updated kernel to 3.4.59
 
 ## Build 201308xx - cm-10.1
@@ -18,7 +18,7 @@
 * Fixed ext2 & ext3 sd-ext mount issues
 * Fix coconut compass (east bug)
 * Fix camera preview (not stretched, no hacks anymore!)
-* Camera panorama (buggy)
+* Camera panorama
 * Updated kernel to 3.4.59
 
 ## Nightly build 20130819 - cm-10.2
