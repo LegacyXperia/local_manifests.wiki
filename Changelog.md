@@ -11,6 +11,7 @@
 * Bring the rainbows back!
 * Fix camera preview (not stretched, no hacks anymore!)
 * Camera panorama (buggy)
+* Updated kernel to 3.4.59
 
 ## Build 201308xx - cm-10.1
 * Latest cm10.1 changes
@@ -18,6 +19,7 @@
 * Fix coconut compass (east bug)
 * Fix camera preview (not stretched, no hacks anymore!)
 * Camera panorama (buggy)
+* Updated kernel to 3.4.59
 
 ## Nightly build 20130819 - cm-10.2
 * Latest cm10.2 changes
