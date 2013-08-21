@@ -1,5 +1,5 @@
 ## WIP
-* Camera
+* Camera improvements
 * SELinux bringup
 * FM Radio
 * OTA updates
@@ -16,6 +16,8 @@
 * Latest cm10.1 changes
 * Fixed ext2 & ext3 sd-ext mount issues
 * Fix coconut compass (east bug)
+* Fix camera preview (not stretched, no hacks anymore!)
+* Camera panorama (buggy)
 
 ## Nightly build 20130819 - cm-10.2
 * Latest cm10.2 changes
