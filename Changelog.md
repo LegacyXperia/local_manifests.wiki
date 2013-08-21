@@ -2,7 +2,7 @@
 * Camera
 * SELinux bringup
 * FM Radio
-* OTA updates through CMUpdater
+* OTA updates
 
 ## Nightly build 201308xx - cm-10.2
 * Latest cm10.2 changes
