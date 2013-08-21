@@ -9,6 +9,8 @@
 * Save 13,5MB in /system by excluding sample videos & some ringtones
 * Fix coconut compass (east bug)
 * Bring the rainbows back!
+* Fix camera preview (not stretched, no hacks anymore!)
+* Camera panorama (buggy)
 
 ## Build 201308xx - cm-10.1
 * Latest cm10.1 changes
