@@ -3,6 +3,7 @@
 * SELinux bringup
 * FM Radio
 * OTA updates
+* WiFi
 
 ## Nightly build 201308xx - cm-10.2
 * Latest cm10.2 changes
