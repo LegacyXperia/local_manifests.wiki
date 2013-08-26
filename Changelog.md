@@ -16,7 +16,7 @@
 * Updated kernel to 3.4.59
 * Set default brightness to 10% (people who want lower can still change it in auto brightness settings)
 
-## Build 20130822 - cm-10.1
+## Nightly build 20130822 - cm-10.1
 * Latest cm10.1 changes
 * Fixed ext2 & ext3 sd-ext mount issues
 * Fix coconut compass (east bug)
