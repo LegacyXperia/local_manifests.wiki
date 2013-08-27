@@ -5,7 +5,7 @@
 * OTA updates
 * WiFi
 
-## Nightly build 201308xx - cm-10.2
+## Nightly build 20130827 - cm-10.2
 * Latest cm10.2 changes
 * Save ~18MB in /system by excluding VideoEditor, sample videos & some ringtones
 * Fix coconut compass (east bug)
