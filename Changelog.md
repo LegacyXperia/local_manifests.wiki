@@ -7,7 +7,7 @@
 
 ## Nightly build 20130827 - cm-10.2
 * Latest cm10.2 changes
-* Save 13,5MB in /system by excluding VideoEditor, sample videos & some ringtones
+* Save ~18MB in /system by excluding VideoEditor, sample videos & some ringtones
 * Fix coconut compass (east bug)
 * Bring the rainbows back!
 * Fix camera preview (not stretched, no hacks anymore!)
