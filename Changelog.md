@@ -5,9 +5,9 @@
 * OTA updates
 * WiFi
 
-## Nightly build 201308xx - cm-10.2
+## Nightly build 20130827 - cm-10.2
 * Latest cm10.2 changes
-* Save 13,5MB in /system by excluding sample videos & some ringtones
+* Save 13,5MB in /system by excluding VideoEditor, sample videos & some ringtones
 * Fix coconut compass (east bug)
 * Bring the rainbows back!
 * Fix camera preview (not stretched, no hacks anymore!)
@@ -15,6 +15,7 @@
 * Face unlock, Hangouts, probably all camera apps fixed
 * Updated kernel to 3.4.59
 * Set default brightness to 10% (people who want lower can still change it in auto brightness settings)
+* Improved button & keyboard backlight brightness adjustment
 
 ## Nightly build 20130822 - cm-10.1
 * Latest cm10.1 changes
