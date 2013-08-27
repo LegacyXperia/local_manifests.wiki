@@ -15,7 +15,7 @@
 * Face unlock, Hangouts, probably all camera apps fixed
 * Updated kernel to 3.4.59
 * Set default brightness to 10% (people who want lower can still change it in auto brightness settings)
-* Improved button & keyboard backlight brightness adjustment
+* Broken button & keyboard backlight brightness adjustment (only on/off works, no variable brightness)
 
 ## Nightly build 20130822 - cm-10.1
 * Latest cm10.1 changes
