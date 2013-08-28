@@ -5,6 +5,12 @@
 * OTA updates
 * WiFi
 
+## Nightly build 201308xx - cm-10.2
+* Latest cm10.2 changes
+
+## Nightly build 201308xx - cm-10.1
+* Latest cm10.1 changes
+
 ## Nightly build 20130828 - cm-10.2
 * Latest cm10.2 changes
 * Save ~18MB in /system by excluding VideoEditor, sample videos & some ringtones
