@@ -7,9 +7,11 @@
 
 ## Nightly build 201308xx - cm-10.2
 * Latest cm10.2 changes
+* Add support for vibrator intensity tuning
 
 ## Nightly build 201308xx - cm-10.1
 * Latest cm10.1 changes
+* Add support for vibrator intensity tuning
 
 ## Nightly build 20130828 - cm-10.2
 * Latest cm10.2 changes
