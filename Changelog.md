@@ -8,10 +8,12 @@
 ## Nightly build 201308xx - cm-10.2
 * Latest cm10.2 changes
 * Add support for vibrator intensity tuning
+* Updated kernel to 3.4.60
 
 ## Nightly build 201308xx - cm-10.1
 * Latest cm10.1 changes
 * Add support for vibrator intensity tuning
+* Updated kernel to 3.4.60
 
 ## Nightly build 20130828 - cm-10.2
 * Latest cm10.2 changes
