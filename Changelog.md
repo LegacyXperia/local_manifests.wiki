@@ -9,6 +9,8 @@
 * Latest cm10.2 changes
 * Add support for vibrator intensity tuning
 * Updated kernel to 3.4.60
+* Fixed variable button/keyboard brightness
+* Fixed google update service battery drain (cm patch)
 
 ## Nightly build 201308xx - cm-10.1
 * Latest cm10.1 changes
