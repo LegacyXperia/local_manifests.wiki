@@ -13,7 +13,7 @@
 * Fixed google update service battery drain (cm patch)
 * Added Death Ray torch mode (all devices except urushi)
 
-## Nightly build 201308xx - cm-10.1
+## Build 20130905 - cm-10.1
 * Latest cm10.1 changes
 * Added support for vibrator intensity tuning
 * Updated kernel to 3.4.60
