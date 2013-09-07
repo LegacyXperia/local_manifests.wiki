@@ -15,6 +15,7 @@
 * Added Death Ray torch mode (all devices except urushi)
 * Disabled touchscreen undervolt on anzu
 * Fixed USB OTG support
+* Testing fix for OpenVPN support
 
 ## Build 201309xx - cm-10.1
 * Latest cm10.1 changes
@@ -23,6 +24,7 @@
 * Added Death Ray torch mode (all devices except urushi)
 * Disabled touchscreen undervolt on anzu
 * Fixed USB OTG support
+* Testing fix for OpenVPN support
 
 ## Nightly build 20130828 - cm-10.2
 * Latest cm10.2 changes
