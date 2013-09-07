@@ -14,6 +14,7 @@
 * Fixed google update service battery drain (cm patch)
 * Added Death Ray torch mode (all devices except urushi)
 * Disabled touchscreen undervolt on anzu
+* Fixed USB OTG support
 
 ## Build 201309xx - cm-10.1
 * Latest cm10.1 changes
@@ -21,6 +22,7 @@
 * Updated kernel to 3.4.60
 * Added Death Ray torch mode (all devices except urushi)
 * Disabled touchscreen undervolt on anzu
+* Fixed USB OTG support
 
 ## Nightly build 20130828 - cm-10.2
 * Latest cm10.2 changes
