@@ -17,7 +17,7 @@
 * Fixed USB OTG support
 * Testing fix for OpenVPN support
 
-## Build 201309xx - cm-10.1
+## Build 20130908 - cm-10.1
 * Latest cm10.1 changes
 * Added support for vibrator intensity tuning
 * Updated kernel to 3.4.60
