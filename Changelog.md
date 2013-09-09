@@ -6,16 +6,24 @@
 * WiFi
 * CWM sdcard format (cm-10.2 only)
 
+## Nightly build 201308xx - cm-10.1
+* Latest cm10.2 changes
+* Updated kernel to 3.4.61
+* Testing fix for wifi interruptions
+* Undervolt wifi for better battery performance
+
 ## Nightly build 201308xx - cm-10.2
 * Latest cm10.2 changes
 * Added support for vibrator intensity tuning
-* Updated kernel to 3.4.60
+* Updated kernel to 3.4.61
 * Fixed variable button/keyboard brightness
 * Fixed google update service battery drain (cm patch)
 * Added Death Ray torch mode (all devices except urushi)
 * Disabled touchscreen undervolt on anzu
 * Fixed USB OTG support
 * Testing fix for OpenVPN support
+* Testing fix for wifi interruptions
+* Undervolt wifi for better battery performance
 
 ## Build 20130908 - cm-10.1
 * Latest cm10.1 changes
