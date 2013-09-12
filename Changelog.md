@@ -9,7 +9,7 @@
 ## Nightly build 201309xx - cm-10.1
 * Latest cm10.1 changes
 * Updated kernel to 3.4.61
-* Testing fix for wifi interruptions
+* Improved wifi
 * Undervolt wifi for better battery performance
 
 ## Nightly build 201309xx - cm-10.2
@@ -21,8 +21,8 @@
 * Added Death Ray torch mode (all devices except urushi)
 * Disabled touchscreen undervolt on anzu
 * Fixed USB OTG support
-* Testing fix for OpenVPN support
-* Testing fix for wifi interruptions
+* Fixed OpenVPN support
+* Improved wifi
 * Undervolt wifi for better battery performance
 
 ## Build 20130908 - cm-10.1
@@ -32,7 +32,7 @@
 * Added Death Ray torch mode (all devices except urushi)
 * Disabled touchscreen undervolt on anzu
 * Fixed USB OTG support
-* Testing fix for OpenVPN support
+* Fixed OpenVPN support
 
 ## Nightly build 20130828 - cm-10.2
 * Latest cm10.2 changes
