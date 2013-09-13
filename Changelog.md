@@ -11,6 +11,10 @@
 * Updated kernel to 3.4.61
 * Improved wifi
 * Undervolt wifi for better battery performance
+* Updated bma250 (accelerometer) kernel driver from fuji 3.4 kernel
+* Updated apds9702 (proximity) kernel driver from fuji 3.4 kernel
+* Use standard wpa_supplicant_8 instead of TI variant
+* Lower cpu usage a bit when screen is on
 
 ## Nightly build 201309xx - cm-10.2
 * Latest cm10.2 changes
@@ -24,6 +28,10 @@
 * Fixed OpenVPN support
 * Improved wifi
 * Undervolt wifi for better battery performance
+* Updated bma250 (accelerometer) kernel driver from fuji 3.4 kernel
+* Updated apds9702 (proximity) kernel driver from fuji 3.4 kernel
+* Use standard wpa_supplicant_8 instead of TI variant
+* Lower cpu usage a bit when screen is on
 
 ## Build 20130908 - cm-10.1
 * Latest cm10.1 changes
