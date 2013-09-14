@@ -15,6 +15,7 @@
 * Updated apds9702 (proximity) kernel driver from fuji 3.4 kernel
 * Use standard wpa_supplicant_8 instead of TI variant
 * Lower cpu usage a bit when screen is on
+* Switch from LZ4 to LZO compression for kernel & ramdisk
 
 ## Nightly build 201309xx - cm-10.2
 * Latest cm10.2 changes
@@ -32,6 +33,7 @@
 * Updated apds9702 (proximity) kernel driver from fuji 3.4 kernel
 * Use standard wpa_supplicant_8 instead of TI variant
 * Lower cpu usage a bit when screen is on
+* Switch from LZ4 to LZO compression for kernel & ramdisk
 
 ## Build 20130908 - cm-10.1
 * Latest cm10.1 changes
