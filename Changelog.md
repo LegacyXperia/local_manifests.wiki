@@ -18,7 +18,7 @@
 * Lower cpu usage a bit when screen is on
 * Switch from LZ4 to LZO compression for kernel & ramdisk
 
-## Nightly build 201309xx - cm-10.2
+## Nightly build 20130918 - cm-10.2
 * Latest cm10.2 changes
 * Added support for vibrator intensity tuning
 * Updated kernel to 3.4.61
