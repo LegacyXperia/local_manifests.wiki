@@ -5,11 +5,14 @@
 * OTA updates
 * WiFi improvements
 * CWM sdcard format (cm-10.2 only)
-* Use standard wpa_supplicant_8 instead of TI variant
+
+## Nightly build 201309xx - cm-10.2
+* Latest cm10.2 changes
+* Updated kernel to 3.4.62
 
 ## Nightly build 201309xx - cm-10.1
 * Latest cm10.1 changes
-* Updated kernel to 3.4.61
+* Updated kernel to 3.4.62
 * Improved wifi
 * Undervolt wifi for better battery performance
 * Updated bma250 (accelerometer) kernel driver from fuji 3.4 kernel
