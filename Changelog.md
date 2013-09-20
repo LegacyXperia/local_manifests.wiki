@@ -24,6 +24,7 @@
 * Disabled Death Ray (fix bug: torch turns off when screen is locked)
 * Initial support for Xperia Play merged in kernel
 * Kernel cleanup
+* Switch default IO scheduler to CFQ
 
 ## Nightly build 20130918 - cm-10.2
 * Latest cm10.2 changes
