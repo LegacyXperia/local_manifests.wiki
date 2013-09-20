@@ -20,6 +20,9 @@
 * Use standard wpa_supplicant_8 instead of TI variant
 * Lower cpu usage a bit when screen is on
 * Switch from LZ4 to LZO compression for kernel & ramdisk
+* Disabled Death Ray (fix bug: torch turns off when screen is locked)
+* Initial support for Xperia Play merged in kernel
+* Kernel cleanup
 
 ## Nightly build 20130918 - cm-10.2
 * Latest cm10.2 changes
