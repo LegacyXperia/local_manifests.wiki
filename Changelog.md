@@ -9,6 +9,7 @@
 ## Nightly build 201309xx - cm-10.2
 * Latest cm10.2 changes
 * Updated kernel to 3.4.62
+* Removed Focal (cm patch)
 
 ## Nightly build 201309xx - cm-10.1
 * Latest cm10.1 changes
