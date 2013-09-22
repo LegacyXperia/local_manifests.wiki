@@ -14,7 +14,6 @@
 ## Nightly build 201309xx - cm-10.1
 * Latest cm10.1 changes
 * Updated kernel to 3.4.62
-* Improved wifi
 * Undervolt wifi for better battery performance
 * Updated bma250 (accelerometer) kernel driver from fuji 3.4 kernel
 * Updated apds9702 (proximity) kernel driver from fuji 3.4 kernel
@@ -25,6 +24,7 @@
 * Initial support for Xperia Play merged in kernel
 * Kernel cleanup
 * Switch default IO scheduler to CFQ
+* Updated wifi driver & firmware to latest officially supported by TI
 
 ## Nightly build 20130918 - cm-10.2
 * Latest cm10.2 changes
