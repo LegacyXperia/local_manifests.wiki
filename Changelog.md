@@ -26,6 +26,7 @@
 * Switch default IO scheduler to CFQ
 * Updated wifi driver & firmware to latest officially supported by TI
 * Updated all proprietaries from 4.1.B.0.587
+* Added CMAccount (cm patch)
 
 ## Nightly build 20130918 - cm-10.2
 * Latest cm10.2 changes
