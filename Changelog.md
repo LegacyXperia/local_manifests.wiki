@@ -10,6 +10,12 @@
 * Latest cm10.2 changes
 * Updated kernel to 3.4.62
 * Removed Focal (cm patch)
+* Disabled Death Ray (fix bug: torch turns off when screen is locked)
+* Initial support for Xperia Play merged in kernel
+* Kernel cleanup
+* Switch default IO scheduler to CFQ
+* Updated wifi driver & firmware to latest officially supported by TI
+* Updated all proprietaries from 4.1.B.0.587
 
 ## Nightly build 201309xx - cm-10.1
 * Latest cm10.1 changes
