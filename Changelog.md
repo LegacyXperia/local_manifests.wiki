@@ -17,7 +17,7 @@
 * Updated wifi driver & firmware to latest officially supported by TI
 * Updated all proprietaries from 4.1.B.0.587
 
-## Nightly build 20130925-26 - cm-10.1
+## Nightly build 20130925 - cm-10.1
 * Latest cm10.1 changes
 * Updated kernel to 3.4.62
 * Undervolt wifi for better battery performance
