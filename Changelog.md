@@ -4,11 +4,15 @@
 * FM Radio
 * OTA updates
 * WiFi improvements
-* CWM sdcard format (cm-10.2 only)
+
+## Nightly build 201310xx - cm-10.1
+* Latest cm10.1 changes
+* Updated kernel to 3.4.63
+* LZO updates
 
 ## Nightly build 201309xx - cm-10.2
 * Latest cm10.2 changes
-* Updated kernel to 3.4.62
+* Updated kernel to 3.4.63
 * Removed Focal (cm patch)
 * Disabled Death Ray (fix bug: torch turns off when screen is locked)
 * Initial support for Xperia Play merged in kernel
@@ -16,6 +20,8 @@
 * Switch default IO scheduler to CFQ
 * Updated wifi driver & firmware to latest officially supported by TI
 * Updated all proprietaries from 4.1.B.0.587
+* CWM sdcard format
+* LZO updates
 
 ## Nightly build 20130925 - cm-10.1
 * Latest cm10.1 changes
