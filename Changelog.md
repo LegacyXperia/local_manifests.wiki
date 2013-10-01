@@ -13,7 +13,7 @@
 * netd updates
 * wifi hotspot updates
 
-## Nightly build 2013100x - cm-10.2
+## Nightly build 20131001 - cm-10.2
 * Latest cm10.2 changes
 * Updated kernel to 3.4.63
 * Removed Focal (cm patch)
