@@ -9,6 +9,9 @@
 * Latest cm10.1 changes
 * Updated kernel to 3.4.63
 * LZO updates
+* wpa_supplicant updates
+* netd updates
+* wifi hotspot updates
 
 ## Nightly build 201309xx - cm-10.2
 * Latest cm10.2 changes
@@ -22,6 +25,9 @@
 * Updated all proprietaries from 4.1.B.0.587
 * CWM sdcard format
 * LZO updates
+* wpa_supplicant updates
+* netd updates
+* wifi hotspot updates
 
 ## Nightly build 20130925 - cm-10.1
 * Latest cm10.1 changes
