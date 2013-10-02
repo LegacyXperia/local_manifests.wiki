@@ -5,6 +5,10 @@
 * OTA updates
 * WiFi improvements
 
+## Nightly build 201310xx - cm-10.2
+* Latest cm10.2 changes
+* Power management updates
+
 ## Nightly build 201310xx - cm-10.1
 * Latest cm10.1 changes
 * Updated kernel to 3.4.63
@@ -12,6 +16,7 @@
 * wpa_supplicant updates
 * netd updates
 * wifi hotspot updates
+* Power management updates
 
 ## Nightly build 20131001 - cm-10.2
 * Latest cm10.2 changes
