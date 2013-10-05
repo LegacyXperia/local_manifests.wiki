@@ -19,7 +19,8 @@
 * netd updates
 * wifi hotspot updates
 * Power management updates
-* Possible fix for DSPManager loss of effects
+* Possible fix for DSPManager loss of effects bug
+* Possible fix for Reboot to recovery stuck bug
 
 ## Nightly build 20131001 - cm-10.2
 * Latest cm10.2 changes
