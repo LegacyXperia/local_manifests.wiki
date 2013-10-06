@@ -7,13 +7,13 @@
 
 ## Nightly build 201310xx - cm-10.2
 * Latest cm10.2 changes
-* Updated kernel to 3.4.64
+* Updated kernel to 3.4.65
 * Power management updates
 * Possible fix for DSPManager loss of effects
 
 ## Nightly build 201310xx - cm-10.1
 * Latest cm10.1 changes
-* Updated kernel to 3.4.64
+* Updated kernel to 3.4.65
 * LZO updates
 * wpa_supplicant updates
 * netd updates
