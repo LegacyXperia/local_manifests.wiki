@@ -14,6 +14,7 @@
 * all except urushi: update touchscreen initialization (kernel)
 * bma250: update suspend/resume methods (kernel)
 * Configure power management in recovery: ondemand & 1ghz cpu clock
+* Testing bluetooth power management changes
 
 ## Nightly build 201310xx - cm-10.1
 * Latest cm10.1 changes
@@ -27,6 +28,7 @@
 * all except urushi: update touchscreen initialization (kernel)
 * bma250: update suspend/resume methods (kernel)
 * Configure power management in recovery: ondemand & 1ghz cpu clock
+* Testing bluetooth power management changes
 
 ## Nightly build 20131001 - cm-10.2
 * Latest cm10.2 changes
