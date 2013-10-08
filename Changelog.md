@@ -11,7 +11,7 @@
 * wifi calibration updates
 * Power management updates
 * Possible fix for DSPManager loss of effects
-* anzu/haida/hallon: update touchscreen initialization (kernel)
+* all except urushi: update touchscreen initialization (kernel)
 * bma250: update suspend/resume methods (kernel)
 * Configure power management in recovery: ondemand & 1ghz cpu clock
 
@@ -24,7 +24,7 @@
 * wifi hotspot updates
 * Power management updates
 * Possible fix for DSPManager loss of effects bug
-* anzu/haida/hallon: update touchscreen initialization (kernel)
+* all except urushi: update touchscreen initialization (kernel)
 * bma250: update suspend/resume methods (kernel)
 * Configure power management in recovery: ondemand & 1ghz cpu clock
 
