@@ -17,6 +17,7 @@
 * Testing bluetooth power management changes
 * Updated zram from linux 3.12
 * Testing hardware acceleration optimization for low mem devices
+* Increase volume a little bit more
 
 ## Nightly build 201310xx - cm-10.1
 * Latest cm10.1 changes
@@ -33,6 +34,7 @@
 * Testing bluetooth power management changes
 * Updated zram from linux 3.12
 * Testing hardware acceleration optimization for low mem devices
+* Increase volume a little bit more
 
 ## Nightly build 20131001 - cm-10.2
 * Latest cm10.2 changes
