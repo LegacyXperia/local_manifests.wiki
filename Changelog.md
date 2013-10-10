@@ -14,15 +14,15 @@
 * all except urushi: update touchscreen initialization (kernel)
 * bma250: update suspend/resume methods (kernel)
 * Configure power management in recovery: ondemand & 1ghz cpu clock
-* Testing bluetooth power management changes
-* Updated zram from linux 3.12
+* Testing bluetooth power management changes (kernel)
+* Updated zram from linux 3.12 (kernel)
 * Testing hardware acceleration optimization for low mem devices
-* Increase volume a little bit more
+* Increase volume a little bit more (kernel)
 
 ## Nightly build 20131010 - cm-10.1
 * Latest cm10.1 changes
 * Updated kernel to 3.4.65
-* LZO updates
+* LZO updates (kernel)
 * wpa_supplicant updates
 * netd updates
 * wifi hotspot updates
@@ -31,10 +31,10 @@
 * all except urushi: update touchscreen initialization (kernel)
 * bma250: update suspend/resume methods (kernel)
 * Configure power management in recovery: ondemand & 1ghz cpu clock
-* Testing bluetooth power management changes
-* Updated zram from linux 3.12
+* Testing bluetooth power management changes (kernel)
+* Updated zram from linux 3.12 (kernel)
 * Testing hardware acceleration optimization for low mem devices
-* Increase volume a little bit more
+* Increase volume a little bit more (kernel)
 
 ## Nightly build 20131001 - cm-10.2
 * Latest cm10.2 changes
