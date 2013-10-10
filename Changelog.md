@@ -1,4 +1,4 @@
-## WIP
+## ToDo
 * Camera improvements
 * SELinux bringup
 * FM Radio
@@ -19,7 +19,7 @@
 * Testing hardware acceleration optimization for low mem devices
 * Increase volume a little bit more
 
-## Nightly build 201310xx - cm-10.1
+## Nightly build 20131010 - cm-10.1
 * Latest cm10.1 changes
 * Updated kernel to 3.4.65
 * LZO updates
