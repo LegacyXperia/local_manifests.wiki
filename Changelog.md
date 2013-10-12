@@ -5,6 +5,10 @@
 * OTA updates
 * WiFi improvements
 
+## Nightly build 201310xx - cm-10.1
+* Latest cm10.1 changes
+* Fixed CWM backup/restore
+
 ## Nightly build 201310xx - cm-10.2
 * Latest cm10.2 changes
 * Updated kernel to 3.4.65
