@@ -8,6 +8,8 @@
 ## Nightly build 201310xx - cm-10.1
 * Latest cm10.1 changes
 * Fixed CWM backup/restore
+* Camera: Enabled video stabilization
+* Camera: Enable 864x480 video recording (will show as 720p in the app)
 
 ## Nightly build 201310xx - cm-10.2
 * Latest cm10.2 changes
@@ -22,6 +24,8 @@
 * Updated zram from linux 3.12 (kernel)
 * Testing hardware acceleration optimization for low mem devices
 * Increase volume a little bit more (kernel)
+* Camera: Enabled video stabilization
+* Camera: Enable 864x480 video recording (will show as 720p in the app)
 
 ## Nightly build 20131010 - cm-10.1
 * Latest cm10.1 changes
