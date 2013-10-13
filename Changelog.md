@@ -10,6 +10,8 @@
 * Fixed CWM backup/restore
 * Camera: Enabled video stabilization
 * Camera: Enable 864x480 video recording (will show as 720p in the app)
+* Camera: Enable image stabilization & disable scene detection in HDR mode
+* Camera: Metering mode support
 
 ## Nightly build 201310xx - cm-10.2
 * Latest cm10.2 changes
@@ -26,6 +28,8 @@
 * Increase volume a little bit more (kernel)
 * Camera: Enabled video stabilization
 * Camera: Enable 864x480 video recording (will show as 720p in the app)
+* Camera: Enable image stabilization & disable scene detection in HDR mode
+* Camera: Metering mode support
 
 ## Nightly build 20131010 - cm-10.1
 * Latest cm10.1 changes
