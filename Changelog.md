@@ -4,6 +4,7 @@
 * FM Radio
 * OTA updates
 * WiFi improvements
+* Update touchscreen initialization (kernel)
 
 ## Nightly build 201310xx - cm-10.1
 * Latest cm10.1 changes
@@ -12,6 +13,7 @@
 * Camera: Enable 864x480 video recording (will show as 720p in the app)
 * Camera: Enable image stabilization & disable scene detection in HDR mode
 * Camera: Metering mode support
+* Revert: all except urushi: update touchscreen initialization (kernel)
 
 ## Nightly build 201310xx - cm-10.2
 * Latest cm10.2 changes
@@ -19,7 +21,6 @@
 * wifi calibration updates
 * Power management updates
 * Possible fix for DSPManager loss of effects
-* all except urushi: update touchscreen initialization (kernel)
 * bma250: update suspend/resume methods (kernel)
 * Configure power management in recovery: ondemand & 1ghz cpu clock
 * Testing bluetooth power management changes (kernel)
