@@ -6,6 +6,9 @@
 * WiFi improvements
 * Update touchscreen initialization (kernel)
 
+## Nightly build 201310xx - cm-10.2
+* Latest cm10.2 changes
+
 ## Nightly build 201310xx - cm-10.1
 * Latest cm10.1 changes
 * Fixed CWM backup/restore
@@ -15,7 +18,7 @@
 * Camera: Metering mode support
 * Revert: all except urushi: update touchscreen initialization (kernel)
 
-## Nightly build 201310xx - cm-10.2
+## Nightly build 20131013 - cm-10.2
 * Latest cm10.2 changes
 * Updated kernel to 3.4.65
 * wifi calibration updates
