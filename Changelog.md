@@ -8,9 +8,11 @@
 
 ## Nightly build 201310xx - cm-10.2
 * Latest cm10.2 changes
+* Updated kernel to 3.4.66
 
 ## Nightly build 201310xx - cm-10.1
 * Latest cm10.1 changes
+* Updated kernel to 3.4.66
 * Fixed CWM backup/restore
 * Camera: Enabled video stabilization
 * Camera: Enable 864x480 video recording (will show as 720p in the app)
