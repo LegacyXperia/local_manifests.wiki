@@ -10,6 +10,7 @@
 * Latest cm10.2 changes
 * Updated kernel to 3.4.66
 * All mdpi: Add support to enable/disable Adaptive Backlight
+* Fixed light sensor
 
 ## Nightly build 201310xx - cm-10.1
 * Latest cm10.1 changes
