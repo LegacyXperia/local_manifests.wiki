@@ -12,7 +12,7 @@
 * All mdpi: Add support to enable/disable Adaptive Backlight
 * Fixed light sensor
 
-## Nightly build 201310xx (EOL) - cm-10.1
+## Nightly build 20131018 (EOL) - cm-10.1
 * Latest cm10.1 changes
 * Updated kernel to 3.4.66
 * Fixed CWM backup/restore
