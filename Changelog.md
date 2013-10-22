@@ -10,12 +10,14 @@
 * Latest cm10.1 changes
 * Removed BT wakelock
 * Fixed display on coconut & some smultron models
+* Revert hotspot changes
 
 ## Nightly build 201310xx - cm-10.2
 * Latest cm10.2 changes
 * Updated kernel to 3.4.66
 * All mdpi: Add support to enable/disable Adaptive Backlight
 * Fixed light sensor
+* Revert hotspot changes
 
 ## Nightly build 20131018 (EOL) - cm-10.1
 * Latest cm10.1 changes
