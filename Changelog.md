@@ -5,6 +5,8 @@
 * OTA updates
 * WiFi improvements
 * Update touchscreen initialization (kernel)
+* Bluetooth LE
+* ANT+
 
 ## Release candidate build 201310xx - cm-10.1
 * Latest cm10.1 changes
