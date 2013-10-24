@@ -6,7 +6,6 @@
 * WiFi improvements
 * Update touchscreen initialization (kernel)
 * Bluetooth LE
-* ANT+
 
 ## Release candidate build 201310xx - cm-10.1
 * Latest cm10.1 changes
@@ -21,6 +20,7 @@
 * All mdpi: Add support to enable/disable Adaptive Backlight
 * Fixed light sensor
 * Revert hotspot changes
+* Experimental: Enabled some Bluetooth LE stuff
 
 ## Nightly build 20131018 (EOL) - cm-10.1
 * Latest cm10.1 changes
