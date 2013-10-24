@@ -7,6 +7,9 @@
 * Update touchscreen initialization (kernel)
 * Bluetooth LE
 
+## Nightly build 201310xx - cm-10.2
+* Latest cm10.2 changes
+
 ## Release candidate build 201310xx - cm-10.1
 * Latest cm10.1 changes
 * Updated kernel to 3.4.67
