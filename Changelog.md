@@ -16,6 +16,7 @@
 * Updated media libs
 * Experimental charger changes
 * New wpa_supplicant
+* Camera features!
 
 ## Release candidate build 20131024 - cm-10.1
 * Latest cm10.1 changes
