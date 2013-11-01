@@ -7,11 +7,11 @@
 * Update touchscreen initialization (kernel)
 * Bluetooth LE
 
-## Release candidate 2 build 201310xx - cm-10.1
+## Release candidate 2 build 201311xx - cm-10.1
 * Latest cm10.1 changes
 * Experimental charger changes
 
-## Nightly build 201310xx - cm-10.2
+## Nightly build 20131101 - cm-10.2
 * Latest cm10.2 changes
 * Updated media libs
 * Experimental charger changes
