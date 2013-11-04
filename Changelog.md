@@ -11,6 +11,7 @@
 * Latest cm10.1 changes
 * Experimental charger changes
 * Misc camera fixes
+* Misc fixes
 
 ## Nightly build 20131101 - cm-10.2
 * Latest cm10.2 changes
