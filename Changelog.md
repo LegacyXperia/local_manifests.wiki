@@ -11,7 +11,7 @@
 * Latest cm10.2 changes
 * Possible fix for music cuts introduced in latest builds
 
-## Release candidate 2 build 201311xx - cm-10.1
+## Release candidate 2 build 20131105 - cm-10.1
 * Latest cm10.1 changes
 * Experimental charger changes
 * Misc camera fixes
