@@ -7,11 +7,16 @@
 * Update touchscreen initialization (kernel)
 * Bluetooth LE
 
+## Nightly build 201311xx - cm-10.2
+* Latest cm10.2 changes
+* Possible fix for music cuts introduced in latest builds
+
 ## Release candidate 2 build 201311xx - cm-10.1
 * Latest cm10.1 changes
 * Experimental charger changes
 * Misc camera fixes
 * Misc fixes
+* Possible fix for music cuts introduced in latest builds
 
 ## Nightly build 20131101 - cm-10.2
 * Latest cm10.2 changes
