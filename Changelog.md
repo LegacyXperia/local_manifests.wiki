@@ -7,8 +7,15 @@
 * Update touchscreen initialization (kernel)
 * Bluetooth LE
 
+## Release candidate 3 build 201311xx - cm-10.1
+* Latest cm10.1 changes
+* Updated kernel to 3.4.68
+* Misc camera fixes
+* Misc calibration changes
+
 ## Nightly build 201311xx - cm-10.2
 * Latest cm10.2 changes
+* Updated kernel to 3.4.68
 * Possible fix for music cuts introduced in latest builds
 
 ## Release candidate 2 build 20131104 - cm-10.1
