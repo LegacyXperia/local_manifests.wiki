@@ -14,7 +14,7 @@
 * Misc calibration changes
 * Fix urushi torch not turning off on camera close
 
-## Nightly build 201311xx - cm-10.2
+## Nightly build 20131108 - cm-10.2
 * Latest cm10.2 changes
 * Updated kernel to 3.4.68
 * Possible fix for music cuts introduced in latest builds
