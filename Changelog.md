@@ -11,7 +11,7 @@
 * Latest cm10.1 changes
 * Final build of cm-10.1 (End Of Life)
 
-## Nightly build 201311xx - cm-10.2
+## Nightly build 20131112 - cm-10.2
 * Latest cm10.2 changes
 * Updated kernel to 3.4.68
 * Experimental: fix for back camera mic
