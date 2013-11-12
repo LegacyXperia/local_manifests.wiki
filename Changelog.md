@@ -13,7 +13,6 @@
 
 ## Nightly build 20131112 - cm-10.2
 * Latest cm10.2 changes
-* Updated kernel to 3.4.68
 * Experimental: fix for back camera mic
 * Experimental: enable in call noise suppression
 * Experimental: misc audio changes
