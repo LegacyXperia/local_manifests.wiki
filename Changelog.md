@@ -7,9 +7,15 @@
 * Update touchscreen initialization (kernel)
 * Bluetooth LE
 
+## Nightly build 201311xx - cm-10.2
+* Latest cm10.2 changes
+* Revert: misc audio changes
+
 ## Build 201311xx - cm-10.1
 * Latest cm10.1 changes
 * Final build of cm-10.1 (End Of Life)
+* Enable back camera mic
+* Enable in call noise suppression
 
 ## Nightly build 20131112 - cm-10.2
 * Latest cm10.2 changes
