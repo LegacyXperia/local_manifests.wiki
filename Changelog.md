@@ -7,12 +7,18 @@
 * Update touchscreen initialization (kernel)
 * Bluetooth LE
 
+## Alpha build 201311xx - cm-11.0
+* Latest cm11.0 changes
+* Initial KitKat 4.4 build
+
 ## Nightly build 201311xx - cm-10.2
 * Latest cm10.2 changes
+* Updated kernel to 3.4.70
 * Revert: misc audio changes
 
 ## Build 201311xx - cm-10.1
 * Latest cm10.1 changes
+* Updated kernel to 3.4.70
 * Final build of cm-10.1 (End Of Life)
 * Enable back camera mic
 * Enable in call noise suppression
