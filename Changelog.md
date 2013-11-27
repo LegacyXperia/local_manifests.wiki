@@ -15,6 +15,8 @@
 * Latest cm10.2 changes
 * Updated kernel to 3.4.70
 * Revert: misc audio changes
+* Revert: hardware acceleration optimization for low mem devices
+* Use CM wpa_supplicant_8_ti again
 
 ## Build 201311xx - cm-10.1
 * Latest cm10.1 changes
@@ -22,6 +24,7 @@
 * Final build of cm-10.1 (End Of Life)
 * Enable back camera mic
 * Enable in call noise suppression
+* Revert: hardware acceleration optimization for low mem devices
 
 ## Nightly build 20131112 - cm-10.2
 * Latest cm10.2 changes
