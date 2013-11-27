@@ -7,7 +7,7 @@
 * Update touchscreen initialization (kernel)
 * Bluetooth LE
 
-## Alpha build 201311xx - cm-11.0
+## Alpha build 20131127 - cm-11.0
 * Latest cm11.0 changes
 * Initial KitKat 4.4 build
 
