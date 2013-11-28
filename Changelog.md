@@ -6,10 +6,12 @@
 * WiFi improvements
 * Update touchscreen initialization (kernel)
 * Bluetooth LE
+* Fixed lockscreen layout
 
-## Alpha build 20131127 - cm-11.0
+## Alpha 2 build 201311xx - cm-11.0
 * Latest cm11.0 changes
-* Initial KitKat 4.4 build
+* Fixed battery indicator alignment
+* Fixed PIN/PUK layout
 
 ## Nightly build 201311xx - cm-10.2
 * Latest cm10.2 changes
@@ -25,6 +27,10 @@
 * Enable back camera mic
 * Enable in call noise suppression
 * Revert: hardware acceleration optimization for low mem devices
+
+## Alpha build 20131127 - cm-11.0
+* Latest cm11.0 changes
+* Initial KitKat 4.4 build
 
 ## Nightly build 20131112 - cm-10.2
 * Latest cm10.2 changes
