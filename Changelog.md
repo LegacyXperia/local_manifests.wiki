@@ -6,12 +6,13 @@
 * WiFi improvements
 * Update touchscreen initialization (kernel)
 * Bluetooth LE
-* Fixed lockscreen layout
+* Fix lockscreen layout
+* Fix music distortion on lock/unlock sounds
 
 ## Alpha 2 build 201311xx - cm-11.0
 * Latest cm11.0 changes
-* Fixed battery indicator alignment
-* Fixed PIN/PUK layout
+* Fix battery indicator alignment
+* Fix PIN/PUK layout
 
 ## Nightly build 201311xx - cm-10.2
 * Latest cm10.2 changes
