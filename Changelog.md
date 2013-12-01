@@ -13,6 +13,7 @@
 * Latest cm11.0 changes
 * Fix battery indicator alignment
 * Fix PIN/PUK layout
+* Fix camera flash in photo mode (urushi)
 
 ## Nightly build 201311xx - cm-10.2
 * Latest cm10.2 changes
