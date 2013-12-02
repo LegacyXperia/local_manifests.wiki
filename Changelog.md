@@ -14,6 +14,15 @@
 * Fix battery indicator alignment
 * Fix PIN/PUK layout
 * Fix camera flash in photo mode (urushi)
+* Many bugfixes from CM upstream
+* Many bugfixes/small features ported from cm10.1/cm10.2
+* Features:
+- APN Settings
+- Mass storage settings
+- DeskClock: Add increasing volume option for alarm clocks
+- "Clear all" button on recent apps
+- Hardware key settings
+- Lockscreen shortcut configuration
 
 ## Nightly build 201311xx - cm-10.2
 * Latest cm10.2 changes
