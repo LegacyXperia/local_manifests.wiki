@@ -8,7 +8,7 @@
 * Bluetooth LE
 * Fix lockscreen clock layout
 
-## Alpha 2 build 201311xx - cm-11.0
+## Beta build 201312xx - cm-11.0
 * Latest cm11.0 changes
 * Fixes:
  - Battery indicator alignment
@@ -31,14 +31,15 @@
 * Disabled animated bootlogo to free some /boot partition space
 * Added all resolutions in camera
 
-## Nightly build 201311xx - cm-10.2
+## Build 201312xx - cm-10.2
 * Latest cm10.2 changes
 * Updated kernel to 3.4.70
+* Final build of cm-10.2 (End Of Life)
 * Revert: misc audio changes
 * Revert: hardware acceleration optimization for low mem devices
 * Use CM wpa_supplicant_8_ti again
 
-## Build 201311xx - cm-10.1
+## Build 201312xx - cm-10.1
 * Latest cm10.1 changes
 * Updated kernel to 3.4.70
 * Final build of cm-10.1 (End Of Life)
