@@ -27,6 +27,7 @@
  - Lockscreen shortcut configuration
  - 2G/3G toggle
  - Circle battery
+ - Noise suppression
 * Temporarily disabled low ram config to enable 4.4 UI features
 * Disabled animated bootlogo to free some /boot partition space
 * Added all resolutions in camera
