@@ -38,6 +38,7 @@
 * Revert: misc audio changes
 * Revert: hardware acceleration optimization for low mem devices
 * Use CM wpa_supplicant_8_ti again
+* Disabled animated bootlogo to free some /boot partition space
 
 ## Build 201312xx - cm-10.1
 * Latest cm10.1 changes
