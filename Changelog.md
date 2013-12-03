@@ -10,9 +10,12 @@
 
 ## Alpha 2 build 201311xx - cm-11.0
 * Latest cm11.0 changes
-* Fix battery indicator alignment
-* Fix PIN/PUK layout
-* Fix camera flash in photo mode (urushi)
+* Fixes:
+ - Battery indicator alignment
+ - PIN/PUK layout
+ - Camera flash in photo mode (urushi)
+ - Music distortion on lock/unlock sounds
+ - Disable back key on incoming call
 * Many bugfixes from CM upstream
 * Many bugfixes/small features ported from cm10.1/cm10.2
 * Features:
@@ -23,7 +26,6 @@
  - Hardware key settings
  - Lockscreen shortcut configuration
  - 2G/3G toggle
-* Fix music distortion on lock/unlock sounds
 
 ## Nightly build 201311xx - cm-10.2
 * Latest cm10.2 changes
