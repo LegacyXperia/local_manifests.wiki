@@ -8,7 +8,7 @@
 * Bluetooth LE
 * Fix lockscreen clock layout
 
-## Beta build 201312xx - cm-11.0
+## Alpha 2 build 201312xx - cm-11.0
 * Latest cm11.0 changes
 * Fixes:
  - Battery indicator alignment
