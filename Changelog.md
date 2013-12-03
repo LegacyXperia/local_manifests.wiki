@@ -26,6 +26,10 @@
  - Hardware key settings
  - Lockscreen shortcut configuration
  - 2G/3G toggle
+ - Circle battery
+* Temporarily disabled low ram config to enable 4.4 UI features
+* Disabled animated bootlogo to free some /boot partition space
+* Added all resolutions in camera
 
 ## Nightly build 201311xx - cm-10.2
 * Latest cm10.2 changes
