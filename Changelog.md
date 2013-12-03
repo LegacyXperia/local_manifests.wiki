@@ -6,8 +6,7 @@
 * WiFi improvements
 * Update touchscreen initialization (kernel)
 * Bluetooth LE
-* Fix lockscreen layout
-* Fix music distortion on lock/unlock sounds
+* Fix lockscreen clock layout
 
 ## Alpha 2 build 201311xx - cm-11.0
 * Latest cm11.0 changes
@@ -17,12 +16,14 @@
 * Many bugfixes from CM upstream
 * Many bugfixes/small features ported from cm10.1/cm10.2
 * Features:
-- APN Settings
-- Mass storage settings
-- DeskClock: Add increasing volume option for alarm clocks
-- "Clear all" button on recent apps
-- Hardware key settings
-- Lockscreen shortcut configuration
+ - APN Settings
+ - Mass storage settings
+ - DeskClock: Add increasing volume option for alarm clocks
+ - "Clear all" button on recent apps
+ - Hardware key settings
+ - Lockscreen shortcut configuration
+ - 2G/3G toggle
+* Fix music distortion on lock/unlock sounds
 
 ## Nightly build 201311xx - cm-10.2
 * Latest cm10.2 changes
