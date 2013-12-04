@@ -34,7 +34,7 @@
 * Added all resolutions in camera
 * Enabled Performance Profiles
 
-## Build 201312xx - cm-10.2
+## Build 20131204 - cm-10.2
 * Latest cm10.2 changes
 * Updated kernel to 3.4.70
 * Final build of cm-10.2 (End Of Life)
