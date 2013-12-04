@@ -22,6 +22,7 @@
  - APN Settings
  - Mass storage settings
  - DeskClock: Add increasing volume option for alarm clocks
+ - DeskClock: Profile support
  - "Clear all" button on recent apps
  - Hardware key settings
  - Lockscreen shortcut configuration
@@ -31,6 +32,7 @@
 * Temporarily disabled low ram config to enable 4.4 UI features
 * Disabled animated bootlogo to free some /boot partition space
 * Added all resolutions in camera
+* Enabled Performance Profiles
 
 ## Build 201312xx - cm-10.2
 * Latest cm10.2 changes
