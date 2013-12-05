@@ -6,13 +6,13 @@
 * WiFi improvements
 * Update touchscreen initialization (kernel)
 * Bluetooth LE
-* Fix lockscreen clock layout
 
 ## Alpha 2 build 201312xx - cm-11.0
 * Latest cm11.0 changes
 * Fixes:
  - Battery indicator alignment
  - PIN/PUK layout
+ - Lockscreen clock layout
  - Camera flash in photo mode (urushi)
  - Music distortion on lock/unlock sounds
  - Disable back key on incoming call
@@ -23,12 +23,16 @@
  - Mass storage settings
  - DeskClock: Add increasing volume option for alarm clocks
  - DeskClock: Profile support
+ - DeskClock: Add back user-defined world cities
  - "Clear all" button on recent apps
  - Hardware key settings
  - Lockscreen shortcut configuration
  - 2G/3G toggle
  - Circle battery
  - Noise suppression
+ - Circle battery
+ - Allow some customization in Launcher
+ - Add cLock settings back to lockscreen settings
 * Temporarily disabled low ram config to enable 4.4 UI features
 * Disabled animated bootlogo to free some /boot partition space
 * Added all resolutions in camera
