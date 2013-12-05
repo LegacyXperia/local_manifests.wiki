@@ -29,8 +29,8 @@
  - Lockscreen shortcut configuration
  - 2G/3G toggle
  - Circle battery
+ - Battery with percentage
  - Noise suppression
- - Circle battery
  - Allow some customization in Launcher
  - Add cLock settings back to lockscreen settings
 * Temporarily disabled low ram config to enable 4.4 UI features
