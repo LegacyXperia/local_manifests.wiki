@@ -9,6 +9,7 @@
 
 ## Alpha 2 build 201312xx - cm-11.0
 * Latest cm11.0 changes
+* Updated to android 4.4.1
 * Fixes:
  - Battery indicator alignment
  - PIN/PUK layout
@@ -16,6 +17,7 @@
  - Camera flash in photo mode (urushi)
  - Music distortion on lock/unlock sounds
  - Disable back key on incoming call
+ - Gesture typing
 * Many bugfixes from CM upstream
 * Many bugfixes/small features ported from cm10.1/cm10.2
 * Features:
@@ -33,10 +35,14 @@
  - Noise suppression
  - Allow some customization in Launcher
  - Add cLock settings back to lockscreen settings
+ - Allow configuration of wake on plug behavior
+ - Allow configuration of country code for wifi
+ - Display rotation settings
 * Temporarily disabled low ram config to enable 4.4 UI features
 * Disabled animated bootlogo to free some /boot partition space
 * Added all resolutions in camera
 * Enabled Performance Profiles
+* Enabled zRAM by default
 
 ## Build 20131204 - cm-10.2
 * Latest cm10.2 changes
