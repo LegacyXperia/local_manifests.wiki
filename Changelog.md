@@ -10,6 +10,7 @@
 ## Alpha 2 build 201312xx - cm-11.0
 * Latest cm11.0 changes
 * Updated to android 4.4.1
+* Repartitioned internal memory layout
 * Fixes:
  - Battery indicator alignment
  - PIN/PUK layout
