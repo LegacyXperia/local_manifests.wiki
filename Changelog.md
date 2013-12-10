@@ -45,6 +45,7 @@
 * Added all resolutions in camera
 * Enabled Performance Profiles
 * Enabled zRAM by default
+* Testing a SYM key change on mango & iyokan
 
 ## Build 20131204 - cm-10.2
 * Latest cm10.2 changes
