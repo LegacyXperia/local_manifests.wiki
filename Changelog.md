@@ -39,6 +39,7 @@
  - Allow configuration of wake on plug behavior
  - Allow configuration of country code for wifi
  - Display rotation settings
+ - WhisperPush secure messaging
 * Temporarily disabled low ram config to enable 4.4 UI features
 * Disabled animated bootlogo to free some /boot partition space
 * Added all resolutions in camera
