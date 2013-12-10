@@ -7,7 +7,7 @@
 * Update touchscreen initialization (kernel)
 * Bluetooth LE
 
-## Alpha 2 build 201312xx - cm-11.0
+## Alpha 2 build 20131210 - cm-11.0
 * Latest cm11.0 changes
 * Updated to android 4.4.1
 * Repartitioned internal memory layout
