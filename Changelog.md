@@ -7,7 +7,7 @@
 * Update touchscreen initialization (kernel)
 * Bluetooth LE
 
-## Nightly build 20131211 - cm-11.0
+## Nightly build 201312xx - cm-11.0
 * Latest cm11.0 changes
 * Updated to Android 4.4.2
 
