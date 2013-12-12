@@ -7,6 +7,10 @@
 * Update touchscreen initialization (kernel)
 * Bluetooth LE
 
+## Nightly build 20131211 - cm-11.0
+* Latest cm11.0 changes
+* Updated to Android 4.4.2
+
 ## Alpha 3 build 20131211 - cm-11.0
 * Latest cm11.0 changes
 * Fix SD card issues (android.process.media crashes)
@@ -14,7 +18,7 @@
 
 ## Alpha 2 build 20131210 - cm-11.0
 * Latest cm11.0 changes
-* Updated to android 4.4.1
+* Updated to Android 4.4.1
 * Repartitioned internal memory layout
 * Fixes:
  - Battery indicator alignment
