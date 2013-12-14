@@ -10,6 +10,7 @@
 ## Nightly build 201312xx - cm-11.0
 * Latest cm11.0 changes
 * Updated to Android 4.4.2
+* Revert: Updated zRAM from linux 3.12
 
 ## Alpha 3 build 20131211 - cm-11.0
 * Latest cm11.0 changes
