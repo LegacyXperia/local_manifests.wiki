@@ -7,7 +7,7 @@
 * Update touchscreen initialization (kernel)
 * Bluetooth LE
 
-## Release candidate 1 build 2013121x - cm-10.2
+## Release candidate 1 build 20131215 - cm-10.2
 * Latest cm10.2 changes
 * Updated kernel to 3.4.74
 * Enabled Performance Profiles
