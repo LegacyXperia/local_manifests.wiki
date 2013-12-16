@@ -13,6 +13,8 @@
 * Enabled Performance Profiles
 * Camera updates/cleanup
 * Revert: Updated zRAM from linux 3.12
+* Enabled zRAM by default
+* Removed touchscreen fw loader on coconut/mango/satsuma/smultron/iyokan
 
 ## Nightly build 201312xx - cm-11.0
 * Latest cm11.0 changes
