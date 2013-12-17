@@ -11,6 +11,13 @@
 * Latest cm10.2 changes
 * Build zRAM again
 
+## Nightly build 201312xx - cm-11.0
+* Latest cm11.0 changes
+* Updated to Android 4.4.2
+* Updated kernel to 3.4.74
+* Revert: Updated zRAM from linux 3.12
+* Removed touchscreen fw loader on coconut/mango/satsuma/smultron/iyokan
+
 ## Release candidate 1 build 20131215 - cm-10.2
 * Latest cm10.2 changes
 * Updated kernel to 3.4.74
@@ -18,13 +25,6 @@
 * Camera updates/cleanup
 * Revert: Updated zRAM from linux 3.12
 * Enabled zRAM by default
-* Removed touchscreen fw loader on coconut/mango/satsuma/smultron/iyokan
-
-## Nightly build 201312xx - cm-11.0
-* Latest cm11.0 changes
-* Updated to Android 4.4.2
-* Updated kernel to 3.4.74
-* Revert: Updated zRAM from linux 3.12
 * Removed touchscreen fw loader on coconut/mango/satsuma/smultron/iyokan
 
 ## Alpha 3 build 20131211 - cm-11.0
