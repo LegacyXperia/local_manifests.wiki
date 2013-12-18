@@ -7,6 +7,15 @@
 * Update touchscreen initialization (kernel)
 * Bluetooth LE
 
+## Release candidate 1 build 201312xx - cm-10.1
+* Latest cm10.1 changes
+* Updated kernel to 3.4.74
+* Enable back camera mic
+* Enable in call noise suppression
+* Revert: hardware acceleration optimization for low mem devices
+* Revert: Updated zRAM from linux 3.12
+* Removed touchscreen fw loader on coconut/mango/satsuma/smultron/iyokan
+
 ## Release candidate 2 build 201312xx - cm-10.2
 * Latest cm10.2 changes
 * Build zRAM again
@@ -15,7 +24,9 @@
 * Latest cm11.0 changes
 * Updated to Android 4.4.2
 * Updated kernel to 3.4.74
+* Camera updates/cleanup
 * Revert: Updated zRAM from linux 3.12
+* Enabled zRAM by default
 * Removed touchscreen fw loader on coconut/mango/satsuma/smultron/iyokan
 
 ## Release candidate 1 build 20131215 - cm-10.2
@@ -81,14 +92,6 @@
 * Use CM wpa_supplicant_8_ti again
 * Disabled animated bootlogo to free some /boot partition space
 * Added proximity sensor fix for coconut/mango
-
-## Build 201312xx - cm-10.1
-* Latest cm10.1 changes
-* Updated kernel to 3.4.70
-* Final build of cm-10.1 (End Of Life)
-* Enable back camera mic
-* Enable in call noise suppression
-* Revert: hardware acceleration optimization for low mem devices
 
 ## Alpha build 20131127 - cm-11.0
 * Latest cm11.0 changes
