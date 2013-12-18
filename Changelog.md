@@ -15,6 +15,7 @@
 * Revert: hardware acceleration optimization for low mem devices
 * Revert: Updated zRAM from linux 3.12
 * Removed touchscreen fw loader on coconut/mango/satsuma/smultron/iyokan
+* Removed animated bootlogo
 
 ## Release candidate 2 build 201312xx - cm-10.2
 * Latest cm10.2 changes
