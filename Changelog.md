@@ -32,6 +32,7 @@
 * Disabled in-call noise suppression
 * Added CM lockscreen security settings
 * Added camera features from cm-10.2
+* Don't overclock on default performance profile
 
 ## Release candidate 1 build 20131215 - cm-10.2
 * Latest cm10.2 changes
