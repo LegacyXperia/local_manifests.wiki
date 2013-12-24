@@ -21,10 +21,10 @@
 * Build zRAM again
 * Disabled in-call noise suppression
 
-## Nightly build 201312xx - cm-11.0
+## Nightly build 20131224 - cm-11.0
 * Latest cm11.0 changes
 * Updated to Android 4.4.2
-* Updated kernel to 3.4.74
+* Updated kernel to 3.4.75
 * Camera updates/cleanup
 * Revert: Updated zRAM from linux 3.12
 * Enabled zRAM by default
