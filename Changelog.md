@@ -32,14 +32,14 @@
 * Ported from cm-10.2: Lockscreen security settings
 * Don't overclock on default performance profile
 * Revert: Proximity sensor fix for coconut/mango
-Untested new features:
-* Ported from cm-10.2: Camera features
-* Ported from cm-10.2: Status Bar settings
-* Ported from cm-10.2: Ability to answer call with hardware HOME button
-* Ported from cm-10.2: Sound settings
-* Ported from cm-10.2: Navbar: Fix MDPI & HDPI landscape layout
-* Apollo: Add option for sorting by filename into 'Sort by' menu
-* Use optimized version of bionic for scorpion CPU
+* Untested new features:
+ - Ported from cm-10.2: Camera features
+ - Ported from cm-10.2: Status Bar settings
+ - Ported from cm-10.2: Ability to answer call with hardware HOME button
+ - Ported from cm-10.2: Sound settings
+ - Ported from cm-10.2: Navbar: Fix MDPI & HDPI landscape layout
+ - Apollo: Add option for sorting by filename into 'Sort by' menu
+ - Use optimized version of bionic for scorpion CPU
 
 ## Release candidate 1 build 20131215 - cm-10.2
 * Latest cm10.2 changes
