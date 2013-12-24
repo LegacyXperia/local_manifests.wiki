@@ -29,7 +29,6 @@
 * Revert: Updated zRAM from linux 3.12
 * Enabled zRAM by default
 * Removed touchscreen fw loader on coconut/mango/satsuma/smultron/iyokan
-* Disabled in-call noise suppression
 * Added CM lockscreen security settings
 * Added camera features from cm-10.2
 * Don't overclock on default performance profile
