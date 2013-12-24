@@ -29,10 +29,17 @@
 * Revert: Updated zRAM from linux 3.12
 * Enabled zRAM by default
 * Removed touchscreen fw loader on coconut/mango/satsuma/smultron/iyokan
-* Added CM lockscreen security settings
-* Added camera features from cm-10.2
+* Ported from cm-10.2: Lockscreen security settings
 * Don't overclock on default performance profile
 * Revert: Proximity sensor fix for coconut/mango
+Untested new features:
+* Ported from cm-10.2: Camera features
+* Ported from cm-10.2: Status Bar settings
+* Ported from cm-10.2: Ability to answer call with hardware HOME button
+* Ported from cm-10.2: Sound settings
+* Ported from cm-10.2: Navbar: Fix MDPI & HDPI landscape layout
+* Apollo: Add option for sorting by filename into 'Sort by' menu
+* Use optimized version of bionic for scorpion CPU
 
 ## Release candidate 1 build 20131215 - cm-10.2
 * Latest cm10.2 changes
