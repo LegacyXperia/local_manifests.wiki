@@ -11,7 +11,6 @@
 * Latest cm10.1 changes
 * Updated kernel to 3.4.74
 * Enable back camera mic
-* Enable in call noise suppression
 * Revert: hardware acceleration optimization for low mem devices
 * Revert: Updated zRAM from linux 3.12
 * Removed touchscreen fw loader on coconut/mango/satsuma/smultron/iyokan
@@ -20,6 +19,7 @@
 ## Release candidate 2 build 201312xx - cm-10.2
 * Latest cm10.2 changes
 * Build zRAM again
+* Disabled in-call noise suppression
 
 ## Nightly build 201312xx - cm-11.0
 * Latest cm11.0 changes
@@ -29,6 +29,8 @@
 * Revert: Updated zRAM from linux 3.12
 * Enabled zRAM by default
 * Removed touchscreen fw loader on coconut/mango/satsuma/smultron/iyokan
+* Disabled in-call noise suppression
+* Added CM lockscreen security settings
 
 ## Release candidate 1 build 20131215 - cm-10.2
 * Latest cm10.2 changes
