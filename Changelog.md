@@ -32,6 +32,7 @@
 * Added CM lockscreen security settings
 * Added camera features from cm-10.2
 * Don't overclock on default performance profile
+* Revert: Proximity sensor fix for coconut/mango
 
 ## Release candidate 1 build 20131215 - cm-10.2
 * Latest cm10.2 changes
