@@ -21,7 +21,7 @@
 * Build zRAM again
 * Disabled in-call noise suppression
 
-## Nightly build 20131224 - cm-11.0
+## Nightly build 20131225 - cm-11.0
 * Latest cm11.0 changes
 * Updated to Android 4.4.2
 * Updated kernel to 3.4.75
