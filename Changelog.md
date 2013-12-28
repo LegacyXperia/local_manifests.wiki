@@ -7,7 +7,12 @@
 * Update touchscreen initialization (kernel)
 * Bluetooth LE
 
-## Release candidate 1 build 201312xx - cm-10.1
+## Nightly build 201312xx - cm-11.0
+* Latest cm11.0 changes
+* Fixed video recording
+* Fixed camera timelapse mode
+
+## Release candidate 4 build 201312xx - cm-10.1
 * Latest cm10.1 changes
 * Updated kernel to 3.4.74
 * Enable back camera mic
@@ -15,11 +20,13 @@
 * Revert: Updated zRAM from linux 3.12
 * Removed touchscreen fw loader on coconut/mango/satsuma/smultron/iyokan
 * Removed animated bootlogo
+* Fixed camera timelapse mode
 
 ## Release candidate 2 build 201312xx - cm-10.2
 * Latest cm10.2 changes
 * Build zRAM again
 * Disabled in-call noise suppression
+* Fixed camera timelapse mode
 
 ## Nightly build 20131225 - cm-11.0
 * Latest cm11.0 changes
