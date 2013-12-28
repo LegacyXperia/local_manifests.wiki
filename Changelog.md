@@ -1,11 +1,9 @@
 ## ToDo
-* Camera improvements
 * SELinux bringup
-* FM Radio
 * OTA updates
+* Camera improvements
 * WiFi improvements
-* Update touchscreen initialization (kernel)
-* Bluetooth LE
+* Bluetooth improvements
 
 ## Nightly build 201312xx - cm-11.0
 * Latest cm11.0 changes
