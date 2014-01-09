@@ -9,6 +9,11 @@
 * Latest cm11.0 changes
 * Fixed video recording
 * Fixed camera timelapse mode
+* Ported from cm-10.2: Lockscreen button actions
+* Ported from cm-10.2: Camera button actions
+* Testing optimization to keep Dialer in memory for faster launch
+* Enabled Qualcomm bionic optimizations
+* Enabled SD partitioning in CWM recovery
 
 ## Release candidate 4 build 201401xx - cm-10.1
 * Latest cm10.1 changes
