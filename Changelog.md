@@ -20,12 +20,15 @@
  - Updated msm_serial_hs driver (affects bluetooth)
  - Updated mmc code to CAF jb_2.5 branch (affects SD performance)
  - Updated zRAM for better performance
+ - Enabled cleancache
+ - Enabled zcache
  - Updated lowmemorykiller
  - Added exFAT filesystem support
  - Added NTFS rw support
  - Added profiling (oprofile) support
  - Updated ondemand bootspulse frequency
  - Boot with 1GHz instead of 1.2GHz by default
+ - Changed low power mode suspend behaviour
 
 ## Release candidate 4 build 201401xx - cm-10.1
 * Latest cm10.1 changes
