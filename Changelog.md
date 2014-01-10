@@ -7,6 +7,7 @@
 
 ## Nightly build 201401xx - cm-11.0
 * Latest cm11.0 changes
+* Updated kernel to 3.4.76
 * Fixed video recording
 * Fixed camera timelapse mode
 * Ported from cm-10.2: Lockscreen button actions
@@ -14,6 +15,17 @@
 * Testing optimization to keep Dialer in memory for faster launch
 * Enabled Qualcomm bionic optimizations
 * Enabled SD partitioning in CWM recovery
+* Enabled KSM by default
+* Kernel changes:
+ - Updated msm_serial_hs driver (affects bluetooth)
+ - Updated mmc code to CAF jb_2.5 branch (affects SD performance)
+ - Updated zRAM for better performance
+ - Updated lowmemorykiller
+ - Added exFAT filesystem support
+ - Added NTFS rw support
+ - Added profiling (oprofile) support
+ - Updated ondemand bootspulse frequency
+ - Boot with 1GHz instead of 1.2GHz by default
 
 ## Release candidate 4 build 201401xx - cm-10.1
 * Latest cm10.1 changes
