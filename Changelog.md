@@ -40,7 +40,6 @@
  - Added profiling (oprofile) support
  - Updated ondemand bootspulse frequency
  - Boot with 1GHz instead of 1.2GHz by default
- - Changed low power mode suspend behaviour
 
 ## Release candidate 2 build 20140111 - cm-10.2
 * Latest cm10.2 changes
