@@ -14,6 +14,7 @@
 * Removed touchscreen fw loader on coconut/mango/satsuma/smultron/iyokan
 * Removed animated bootlogo
 * Fixed camera timelapse mode
+* Fixed cyrillic hardware keyboard layout on mango/iyokan
 
 ## Nightly build 20140111 - cm-11.0
 * Latest cm11.0 changes
@@ -26,6 +27,7 @@
 * Enabled Qualcomm bionic optimizations
 * Enabled SD partitioning in CWM recovery
 * Enabled KSM by default
+* Fixed cyrillic hardware keyboard layout on mango/iyokan
 * Kernel changes:
  - Updated msm_serial_hs driver (affects bluetooth)
  - Updated mmc code to CAF jb_2.5 branch (affects SD performance)
@@ -50,6 +52,7 @@
 * Enabled Qualcomm bionic optimizations
 * Enabled SD partitioning in CWM recovery
 * Don't overclock on default performance profile
+* Fixed cyrillic hardware keyboard layout on mango/iyokan
 * Kernel changes:
  - Updated msm_serial_hs driver (affects bluetooth)
  - Updated mmc code to CAF jb_2.5 branch (affects SD performance)
