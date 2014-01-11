@@ -5,7 +5,17 @@
 * WiFi improvements
 * Bluetooth improvements
 
-## Nightly build 201401xx - cm-11.0
+## Release candidate 4 build 201401xx - cm-10.1
+* Latest cm10.1 changes
+* Updated kernel to 3.4.74
+* Enable back camera mic
+* Revert: hardware acceleration optimization for low mem devices
+* Revert: Updated zRAM from linux 3.12
+* Removed touchscreen fw loader on coconut/mango/satsuma/smultron/iyokan
+* Removed animated bootlogo
+* Fixed camera timelapse mode
+
+## Nightly build 20140111 - cm-11.0
 * Latest cm11.0 changes
 * Updated kernel to 3.4.76
 * Fixed video recording
@@ -30,17 +40,7 @@
  - Boot with 1GHz instead of 1.2GHz by default
  - Changed low power mode suspend behaviour
 
-## Release candidate 4 build 201401xx - cm-10.1
-* Latest cm10.1 changes
-* Updated kernel to 3.4.74
-* Enable back camera mic
-* Revert: hardware acceleration optimization for low mem devices
-* Revert: Updated zRAM from linux 3.12
-* Removed touchscreen fw loader on coconut/mango/satsuma/smultron/iyokan
-* Removed animated bootlogo
-* Fixed camera timelapse mode
-
-## Release candidate 2 build 201401xx - cm-10.2
+## Release candidate 2 build 20140111 - cm-10.2
 * Latest cm10.2 changes
 * Updated kernel to 3.4.76
 * Build zRAM again
