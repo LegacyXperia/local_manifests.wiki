@@ -42,9 +42,26 @@
 
 ## Release candidate 2 build 201401xx - cm-10.2
 * Latest cm10.2 changes
+* Updated kernel to 3.4.76
 * Build zRAM again
 * Disabled in-call noise suppression
 * Fixed camera timelapse mode
+* Enabled Recovery Performance Profiles
+* Enabled Qualcomm bionic optimizations
+* Enabled SD partitioning in CWM recovery
+* Don't overclock on default performance profile
+* Kernel changes:
+ - Updated msm_serial_hs driver (affects bluetooth)
+ - Updated mmc code to CAF jb_2.5 branch (affects SD performance)
+ - Updated zRAM for better performance
+ - Enabled cleancache
+ - Enabled zcache
+ - Updated lowmemorykiller
+ - Added exFAT filesystem support
+ - Added NTFS rw support
+ - Added profiling (oprofile) support
+ - Updated ondemand bootspulse frequency
+ - Boot with 1GHz instead of 1.2GHz by default
 
 ## Nightly build 20131225 - cm-11.0
 * Latest cm11.0 changes
