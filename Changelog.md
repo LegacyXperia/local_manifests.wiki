@@ -41,7 +41,7 @@
  - Updated ondemand bootspulse frequency
  - Boot with 1GHz instead of 1.2GHz by default
 
-## Release candidate 2 build 20140111 - cm-10.2
+## Release candidate 2 build 20140112 - cm-10.2
 * Latest cm10.2 changes
 * Updated kernel to 3.4.76
 * Build zRAM again
