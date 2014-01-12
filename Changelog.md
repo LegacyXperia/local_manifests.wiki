@@ -18,6 +18,12 @@
 
 ## Nightly build 20140111 - cm-11.0
 * Latest cm11.0 changes
+* Fixed WebView distortion
+* Hack: Fixed WebView lags
+* Removed SmartassH3 governor (It's 100% same as smartassv2)
+
+## Nightly build 20140111 - cm-11.0
+* Latest cm11.0 changes
 * Updated kernel to 3.4.76
 * Fixed video recording
 * Fixed camera timelapse mode
@@ -64,6 +70,7 @@
  - Added profiling (oprofile) support
  - Updated ondemand bootspulse frequency
  - Boot with 1GHz instead of 1.2GHz by default
+ - Removed SmartassH3 governor (It's 100% same as smartassv2)
 
 ## Nightly build 20131225 - cm-11.0
 * Latest cm11.0 changes
