@@ -16,7 +16,7 @@
 * Fixed camera timelapse mode
 * Fixed cyrillic hardware keyboard layout on mango/iyokan
 
-## Nightly build 20140112 - cm-11.0
+## Nightly build 20140113 - cm-11.0
 * Latest cm11.0 changes
 * Fixed WebView distortion
 * Hack: Fixed WebView lags
