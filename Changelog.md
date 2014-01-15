@@ -15,6 +15,15 @@
 * Removed animated bootlogo
 * Fixed camera timelapse mode
 * Fixed cyrillic hardware keyboard layout on mango/iyokan
+* Fixed lockscreen PIN layout on coconut/mango/satsuma/smultron
+
+## Nightly build 201401xx - cm-11.0
+* Latest cm11.0 changes
+* Fixed lockscreen PIN layout on coconut/mango/satsuma/smultron
+
+## Release candidate 3 build 201401xx - cm-10.2
+* Latest cm10.2 changes
+* Fixed lockscreen PIN layout on coconut/mango/satsuma/smultron
 
 ## Nightly build 20140113 - cm-11.0
 * Latest cm11.0 changes
