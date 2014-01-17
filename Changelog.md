@@ -22,6 +22,7 @@
 * Fixed lockscreen PIN layout on coconut/mango/satsuma/smultron
 * Updated wpa_supplicant/hostapd for KitKat from TI
 * Fixed wifi hotspot (untested)
+* Testing change/fix for app2sd applications
 
 ## Release candidate 3 build 201401xx - cm-10.2
 * Latest cm10.2 changes
