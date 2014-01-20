@@ -19,14 +19,22 @@
 
 ## Nightly build 201401xx - cm-11.0
 * Latest cm11.0 changes
+* Updated kernel to 3.4.77
 * Fixed lockscreen PIN layout on coconut/mango/satsuma/smultron
 * Updated wpa_supplicant/hostapd for KitKat from TI
 * Fixed wifi hotspot (untested)
 * Testing change/fix for app2sd applications
+* zRAM updates
+* Updated exFAT kernel driver
+* Performace profiles update: powersave: max 768MHz, balanced: min 122MHz
 
 ## Release candidate 3 build 201401xx - cm-10.2
 * Latest cm10.2 changes
+* Updated kernel to 3.4.77
 * Fixed lockscreen PIN layout on coconut/mango/satsuma/smultron
+* zRAM updates
+* Updated exFAT kernel driver
+* Performace profiles update: powersave: max 768MHz, balanced: min 122MHz
 
 ## Nightly build 20140113 - cm-11.0
 * Latest cm11.0 changes
