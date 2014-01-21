@@ -37,7 +37,7 @@
 * Updated kernel to 3.4.77
 * Fixed lockscreen PIN layout on coconut/mango/satsuma/smultron
 * Updated wpa_supplicant/hostapd for KitKat from TI
-* Fixed wifi hotspot (untested)
+* Fixed wifi hotspot
 * Testing change/fix for app2sd applications
 * zRAM updates
 * Updated exFAT kernel driver
