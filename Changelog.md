@@ -19,7 +19,7 @@
 * Backported extra_free_kbytes from KitKat
 * Enabled Qualcomm bionic optimizations
 * Allow .tar backups in CWM
-* Experimental: Re-enable CWM SD card partitioning settings
+* Re-enable CWM SD card partitioning settings
 * Kernel changes:
  - Updated msm_serial_hs driver (affects bluetooth)
  - Updated mmc code to CAF jb_2.5 branch (affects SD performance)
