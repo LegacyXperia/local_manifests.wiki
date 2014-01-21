@@ -35,6 +35,7 @@
 * zRAM updates
 * Updated exFAT kernel driver
 * Performace profiles update: powersave: max 768MHz, balanced: min 122MHz
+* Backported extra_free_kbytes from KitKat
 
 ## Nightly build 20140113 - cm-11.0
 * Latest cm11.0 changes
