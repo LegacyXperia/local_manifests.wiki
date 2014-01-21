@@ -32,7 +32,7 @@
  - Boot with 1GHz instead of 1.2GHz by default
  - Removed SmartassH3 governor (It's 100% same as smartassv2)
 
-## Nightly build 201401xx - cm-11.0
+## Nightly build 20140121 - cm-11.0
 * Latest cm11.0 changes
 * Updated kernel to 3.4.77
 * Fixed lockscreen PIN layout on coconut/mango/satsuma/smultron
@@ -42,6 +42,10 @@
 * zRAM updates
 * Updated exFAT kernel driver
 * Performace profiles update: powersave: max 768MHz, balanced: min 122MHz
+* Excluded extra LatinIME dictionaries
+* Enabled KSM by default
+* Enabled low_ram prop by default
+* Add option to enable High End graphic effects in performance settings
 
 ## Release candidate 3 build 201401xx - cm-10.2
 * Latest cm10.2 changes
