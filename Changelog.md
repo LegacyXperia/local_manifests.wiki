@@ -7,15 +7,28 @@
 
 ## Release candidate 4 build 201401xx - cm-10.1
 * Latest cm10.1 changes
-* Updated kernel to 3.4.74
+* Updated kernel to 3.4.77
 * Enable back camera mic
 * Revert: hardware acceleration optimization for low mem devices
-* Revert: Updated zRAM from linux 3.12
+* Add option to enable High End graphic effects in performance settings
 * Removed touchscreen fw loader on coconut/mango/satsuma/smultron/iyokan
 * Removed animated bootlogo
 * Fixed camera timelapse mode
 * Fixed cyrillic hardware keyboard layout on mango/iyokan
 * Fixed lockscreen PIN layout on coconut/mango/satsuma/smultron
+* Backported extra_free_kbytes from KitKat
+* Enabled Qualcomm bionic optimizations
+* Kernel changes:
+ - Updated msm_serial_hs driver (affects bluetooth)
+ - Updated mmc code to CAF jb_2.5 branch (affects SD performance)
+ - Updated zRAM for better performance
+ - Updated lowmemorykiller
+ - Added exFAT filesystem support
+ - Added NTFS rw support
+ - Added profiling (oprofile) support
+ - Updated ondemand bootspulse frequency
+ - Boot with 1GHz instead of 1.2GHz by default
+ - Removed SmartassH3 governor (It's 100% same as smartassv2)
 
 ## Nightly build 201401xx - cm-11.0
 * Latest cm11.0 changes
