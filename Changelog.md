@@ -45,7 +45,8 @@
 * Excluded extra LatinIME dictionaries
 * Enabled KSM by default
 * Enabled low_ram prop by default
-* Add option to enable High End graphic effects in performance settings
+* Added option to enable High End graphic effects in performance settings
+* Use new Trebuchet as the default launcher
 
 ## Release candidate 3 build 201401xx - cm-10.2
 * Latest cm10.2 changes
