@@ -32,6 +32,21 @@
  - Boot with 1GHz instead of 1.2GHz by default
  - Removed SmartassH3 governor (It's 100% same as smartassv2)
 
+## Release candidate 3 build 201401xx - cm-10.2
+* Latest cm10.2 changes
+* Updated kernel to 3.4.77
+* Fixed lockscreen PIN layout on coconut/mango/satsuma/smultron
+* zRAM updates
+* Updated exFAT kernel driver
+* Performace profiles update: powersave: max 768MHz, balanced: min 122MHz
+* Backported extra_free_kbytes from KitKat
+* Disable in-call noise suppression (for real this time)
+
+## Nightly build 201401xx - cm-11.0
+* Latest cm11.0 changes
+* Revert: Testing change/fix for app2sd applications
+* Small conservative governor update
+
 ## Nightly build 20140121 - cm-11.0
 * Latest cm11.0 changes
 * Updated kernel to 3.4.77
@@ -47,16 +62,6 @@
 * Enabled low_ram prop by default
 * Added option to enable High End graphic effects in performance settings
 * Use new Trebuchet as the default launcher
-
-## Release candidate 3 build 201401xx - cm-10.2
-* Latest cm10.2 changes
-* Updated kernel to 3.4.77
-* Fixed lockscreen PIN layout on coconut/mango/satsuma/smultron
-* zRAM updates
-* Updated exFAT kernel driver
-* Performace profiles update: powersave: max 768MHz, balanced: min 122MHz
-* Backported extra_free_kbytes from KitKat
-* Disable in-call noise suppression (for real this time)
 
 ## Nightly build 20140113 - cm-11.0
 * Latest cm11.0 changes
