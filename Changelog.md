@@ -48,7 +48,7 @@
 * Small conservative governor update
 * Added LegacyXperia Center
 * Testing updated wl12xx kernel driver & firmware
-* Fix reboot to recovery
+* Fixed reboot to recovery
 
 ## Nightly build 20140121 - cm-11.0
 * Latest cm11.0 changes
