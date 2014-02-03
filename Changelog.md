@@ -5,7 +5,7 @@
 * WiFi improvements
 * Bluetooth improvements
 
-## Release candidate 4 build 201401xx - cm-10.1
+## Release candidate 4 build 201402xx - cm-10.1
 * Latest cm10.1 changes
 * Updated kernel to 3.4.77
 * Enable back camera mic
@@ -32,7 +32,7 @@
  - Boot with 1GHz instead of 1.2GHz by default
  - Removed SmartassH3 governor (It's 100% same as smartassv2)
 
-## Release candidate 3 build 201401xx - cm-10.2
+## Release candidate 3 build 201402xx - cm-10.2
 * Latest cm10.2 changes
 * Updated kernel to 3.4.77
 * Fixed lockscreen PIN layout on coconut/mango/satsuma/smultron
@@ -42,7 +42,7 @@
 * Backported extra_free_kbytes from KitKat
 * Disable in-call noise suppression (for real this time)
 
-## Nightly build 201401xx - cm-11.0
+## Nightly build 20140203 - cm-11.0
 * Latest cm11.0 changes
 * Revert: Testing change/fix for app2sd applications
 * Small conservative governor update
