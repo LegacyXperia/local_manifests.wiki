@@ -47,6 +47,7 @@
 * Revert: Testing change/fix for app2sd applications
 * Small conservative governor update
 * Added LegacyXperia Center
+* Testing updated wl12xx kernel driver & firmware
 
 ## Nightly build 20140121 - cm-11.0
 * Latest cm11.0 changes
