@@ -41,6 +41,12 @@
 * Performace profiles update: powersave: max 768MHz, balanced: min 122MHz
 * Backported extra_free_kbytes from KitKat
 * Disable in-call noise suppression (for real this time)
+* Small conservative governor update
+* Added LegacyXperia Center
+* Testing updated wl12xx kernel driver & firmware
+* Fixed reboot to recovery
+* Disabled kernel NTFS driver (CM uses ntfs-3g userspace driver)
+* Made exfat driver built-in instead of module
 
 ## Nightly build 20140203 - cm-11.0
 * Latest cm11.0 changes
@@ -49,6 +55,8 @@
 * Added LegacyXperia Center
 * Testing updated wl12xx kernel driver & firmware
 * Fixed reboot to recovery
+* Disabled kernel NTFS driver (CM uses ntfs-3g userspace driver)
+* Made exfat driver built-in instead of module
 
 ## Nightly build 20140121 - cm-11.0
 * Latest cm11.0 changes
