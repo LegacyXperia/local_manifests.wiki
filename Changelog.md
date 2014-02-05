@@ -48,7 +48,7 @@
 * Disabled kernel NTFS driver (CM uses ntfs-3g userspace driver)
 * Made exfat driver built-in instead of module
 
-## Nightly build 20140203 - cm-11.0
+## Nightly build 20140205 - cm-11.0
 * Latest cm11.0 changes
 * Revert: Testing change/fix for app2sd applications
 * Small conservative governor update
