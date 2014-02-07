@@ -32,7 +32,7 @@
  - Boot with 1GHz instead of 1.2GHz by default
  - Removed SmartassH3 governor (It's 100% same as smartassv2)
 
-## Release candidate 3 build 201402xx - cm-10.2
+## Release candidate 3 build 20140207 - cm-10.2
 * Latest cm10.2 changes
 * Updated kernel to 3.4.77
 * Fixed lockscreen PIN layout on coconut/mango/satsuma/smultron
@@ -48,7 +48,7 @@
 * Disabled kernel NTFS driver (CM uses ntfs-3g userspace driver)
 * Made exfat driver built-in instead of module
 
-## Nightly build 20140206 - cm-11.0
+## Nightly build 20140203 - cm-11.0
 * Latest cm11.0 changes
 * Revert: Testing change/fix for app2sd applications
 * Small conservative governor update
