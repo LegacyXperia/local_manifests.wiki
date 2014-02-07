@@ -47,6 +47,7 @@
 * Fixed reboot to recovery
 * Disabled kernel NTFS driver (CM uses ntfs-3g userspace driver)
 * Made exfat driver built-in instead of module
+* Testing change to allow .tar backups in CWM
 
 ## Nightly build 20140203 - cm-11.0
 * Latest cm11.0 changes
