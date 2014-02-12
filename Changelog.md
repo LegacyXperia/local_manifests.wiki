@@ -5,9 +5,9 @@
 * WiFi improvements
 * Bluetooth improvements
 
-## Release candidate 4 build 201402xx - cm-10.1
+## Release build 201402xx - cm-10.1
 * Latest cm10.1 changes
-* Updated kernel to 3.4.77
+* Updated kernel to 3.4.79
 * Enable back camera mic
 * Revert: hardware acceleration optimization for low mem devices
 * Add option to enable High End graphic effects in performance settings
@@ -20,6 +20,8 @@
 * Enabled Qualcomm bionic optimizations
 * Allow .tar backups in CWM
 * Re-enable CWM SD card partitioning settings
+* Corrected device name/manufacturer
+* Enabled Sony apps in market
 * Kernel changes:
  - Updated msm_serial_hs driver (affects bluetooth)
  - Updated mmc code to CAF jb_2.5 branch (affects SD performance)
@@ -31,8 +33,9 @@
  - Updated ondemand bootspulse frequency
  - Boot with 1GHz instead of 1.2GHz by default
  - Removed SmartassH3 governor (It's 100% same as smartassv2)
+ - Updated BFQ io scheduler
 
-## Release candidate 4 build 201402xx - cm-10.2
+## Release build 201402xx - cm-10.2
 * Latest cm10.2 changes
 * Updated kernel to 3.4.79
 * Updated BFQ io scheduler
