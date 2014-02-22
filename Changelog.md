@@ -21,7 +21,6 @@
 * Allow .tar backups in CWM
 * Re-enable CWM SD card partitioning settings
 * Corrected device name/manufacturer
-* Enabled Sony apps in market
 * Kernel changes:
  - Updated msm_serial_hs driver (affects bluetooth)
  - Updated mmc code to CAF jb_2.5 branch (affects SD performance)
