@@ -7,7 +7,7 @@
 
 ## Release build 201402xx - cm-10.1
 * Latest cm10.1 changes
-* Updated kernel to 3.4.79
+* Updated kernel to 3.4.81
 * Enable back camera mic
 * Revert: hardware acceleration optimization for low mem devices
 * Add option to enable High End graphic effects in performance settings
@@ -37,7 +37,7 @@
 
 ## Release build 201402xx - cm-10.2
 * Latest cm10.2 changes
-* Updated kernel to 3.4.79
+* Updated kernel to 3.4.81
 * Updated BFQ io scheduler
 * Corrected device name/manufacturer
 * Enabled Sony apps in market
@@ -45,7 +45,7 @@
 
 ## Nightly build 201402xx - cm-11.0
 * Latest cm11.0 changes
-* Updated kernel to 3.4.79
+* Updated kernel to 3.4.81
 * Updated BFQ io scheduler
 * Corrected device name/manufacturer
 * Enabled Sony apps in market
