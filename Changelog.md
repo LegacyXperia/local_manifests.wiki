@@ -5,9 +5,9 @@
 * WiFi improvements
 * Bluetooth improvements
 
-## Release build 201402xx - cm-10.1
+## Release build 201403xx - cm-10.1
 * Latest cm10.1 changes
-* Updated kernel to 3.4.81
+* Updated kernel to 3.4.82
 * Enable back camera mic
 * Revert: hardware acceleration optimization for low mem devices
 * Add option to enable High End graphic effects in performance settings
@@ -34,17 +34,17 @@
  - Removed SmartassH3 governor (It's 100% same as smartassv2)
  - Updated BFQ io scheduler
 
-## Release build 201402xx - cm-10.2
+## Release build 201403xx - cm-10.2
 * Latest cm10.2 changes
-* Updated kernel to 3.4.81
+* Updated kernel to 3.4.82
 * Updated BFQ io scheduler
 * Corrected device name/manufacturer
 * Enabled Sony apps in market
 * Boot 2 seconds faster in CWM
 
-## Nightly build 201402xx - cm-11.0
+## Nightly build 201403xx - cm-11.0
 * Latest cm11.0 changes
-* Updated kernel to 3.4.81
+* Updated kernel to 3.4.82
 * Updated BFQ io scheduler
 * Corrected device name/manufacturer
 * Enabled Sony apps in market
