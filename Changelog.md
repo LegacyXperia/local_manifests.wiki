@@ -34,7 +34,7 @@
  - Removed SmartassH3 governor (It's 100% same as smartassv2)
  - Updated BFQ io scheduler
 
-## Release build 20140301 - cm-10.2
+## Release build 201403xx - cm-10.2
 * Latest cm10.2 changes
 * Updated kernel to 3.4.82
 * Updated BFQ io scheduler
