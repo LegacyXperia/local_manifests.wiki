@@ -5,6 +5,23 @@
 * WiFi improvements
 * Bluetooth improvements
 
+## Nightly build 201403xx - cm-11.0
+* Latest cm11.0 changes
+* Updated kernel to 3.4.82
+* Updated BFQ io scheduler
+* Corrected device name/manufacturer
+* Enabled Sony apps in market
+* Fixed legacy webview
+* Allow .tar backups in CWM
+
+## Release build 201403xx - cm-10.2
+* Latest cm10.2 changes
+* Updated kernel to 3.4.82
+* Updated BFQ io scheduler
+* Corrected device name/manufacturer
+* Enabled Sony apps in market
+* Boot 2 seconds faster in CWM
+
 ## Release build 20140302 - cm-10.1
 * Latest cm10.1 changes
 * Updated kernel to 3.4.82
@@ -33,23 +50,6 @@
  - Boot with 1GHz instead of 1.2GHz by default
  - Removed SmartassH3 governor (It's 100% same as smartassv2)
  - Updated BFQ io scheduler
-
-## Release build 201403xx - cm-10.2
-* Latest cm10.2 changes
-* Updated kernel to 3.4.82
-* Updated BFQ io scheduler
-* Corrected device name/manufacturer
-* Enabled Sony apps in market
-* Boot 2 seconds faster in CWM
-
-## Nightly build 201403xx - cm-11.0
-* Latest cm11.0 changes
-* Updated kernel to 3.4.82
-* Updated BFQ io scheduler
-* Corrected device name/manufacturer
-* Enabled Sony apps in market
-* Fixed legacy webview
-* Allow .tar backups in CWM
 
 ## Release candidate 3 build 20140207 - cm-10.2
 * Latest cm10.2 changes
