@@ -5,7 +5,7 @@
 * WiFi improvements
 * Bluetooth improvements
 
-## Release build 201403xx - cm-10.1
+## Release build 20140302 - cm-10.1
 * Latest cm10.1 changes
 * Updated kernel to 3.4.82
 * Enable back camera mic
