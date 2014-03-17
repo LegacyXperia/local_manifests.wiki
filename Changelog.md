@@ -13,6 +13,7 @@
 * Enabled Sony apps in market
 * Fixed legacy webview
 * Allow .tar backups in CWM
+* Allow disabling video stabilization in camera app
 
 ## Release build 20140303 - cm-10.2
 * Latest cm10.2 changes
