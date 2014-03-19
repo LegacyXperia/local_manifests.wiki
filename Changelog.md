@@ -5,7 +5,7 @@
 * WiFi improvements
 * Bluetooth improvements
 
-## Nightly build 201403xx - cm-11.0
+## Nightly build 20140319 - cm-11.0
 * Latest cm11.0 changes
 * Updated kernel to 3.4.82
 * Updated BFQ io scheduler
