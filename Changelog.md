@@ -5,6 +5,11 @@
 * WiFi improvements
 * Bluetooth improvements
 
+## Nightly build 2014xxxx - cm-11.0
+* Latest cm11.0 changes
+* Updated to Android 4.4.2_r2
+* Enabled 720p video recording
+
 ## Nightly build 20140319 - cm-11.0
 * Latest cm11.0 changes
 * Updated kernel to 3.4.82
