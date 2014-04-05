@@ -11,9 +11,10 @@
 * New kernel based on kk_2.7-stable CAF branch
 * Enabled ION for everything except camera
 * Enabled VSYNC (aka Project Butter)
-* Enabled qcom LPA audio
-* Updated audio HAL
+* Enabled qcom LPA (Low Power Audio)
+* Updated audio HAL (various updates/bugfixes)
 * Use display-caf/media-caf instead of display-legacy/media-legacy
+* Updated adreno GPU libs from Galaxy S3 (d2lte)
 * Disabled KSM by default to improve performance
 
 ## Nightly build 20140319 - cm-11.0
