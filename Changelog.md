@@ -8,7 +8,13 @@
 ## Nightly build 2014xxxx - cm-11.0
 * Latest cm11.0 changes
 * Updated to Android 4.4.2_r2
-* Enabled 720p video recording
+* New kernel based on kk_2.7-stable CAF branch
+* Enabled ION for everything except camera
+* Enabled VSYNC (aka Project Butter)
+* Enabled qcom LPA audio
+* Updated audio HAL
+* Use display-caf/media-caf instead of display-legacy/media-legacy
+* Disabled KSM by default to improve performance
 
 ## Nightly build 20140319 - cm-11.0
 * Latest cm11.0 changes
