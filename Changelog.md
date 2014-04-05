@@ -16,6 +16,7 @@
 * Use display-caf/media-caf instead of display-legacy/media-legacy
 * Updated adreno GPU libs from Galaxy S3 (d2lte)
 * Disabled KSM by default to improve performance
+* Fixed device always booting to recovery after rebooting to bootloader
 
 ## Nightly build 20140319 - cm-11.0
 * Latest cm11.0 changes
