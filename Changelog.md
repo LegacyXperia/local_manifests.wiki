@@ -23,6 +23,7 @@
 * Fixed video recording delay
 * Fixed Google maps glitches
 * Added landscape support in dialer & in-call UI (for Mini Pro/Pro)
+* Fixed custom cpu clocks & governor not persisting after reboot
 
 ## Nightly build 20140319 - cm-11.0
 * Latest cm11.0 changes
