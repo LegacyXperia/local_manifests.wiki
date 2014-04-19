@@ -21,7 +21,7 @@
 * Enabled hid-sony kernel driver for PS3 controller
 * New bootlogo by JovieBrett
 * Fixed video recording delay
-* Fixed Google maps glitches
+* Fixed Google maps flickering
 * Added landscape support in dialer & in-call UI (for Mini Pro/Pro)
 * Fixed custom cpu clocks & governor not persisting after reboot
 
