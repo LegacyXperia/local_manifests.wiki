@@ -20,6 +20,9 @@
 * Updated zRAM from kernel 3.14
 * Enabled hid-sony kernel driver for PS3 controller
 * New bootlogo by JovieBrett
+* Fixed video recording delay
+* Fixed Google maps glitches
+* Added landscape support in dialer & in-call UI (for Mini Pro/Pro)
 
 ## Nightly build 20140319 - cm-11.0
 * Latest cm11.0 changes
