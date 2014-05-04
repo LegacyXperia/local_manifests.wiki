@@ -19,6 +19,7 @@
 * Fixed device always booting to recovery after rebooting to bootloader
 * Updated zRAM from kernel 3.14
 * Enabled hid-sony kernel driver for PS3 controller
+* Enabled hid-wiimote kernel driver for wiimote
 * New bootlogo by JovieBrett
 * Fixed video recording delay
 * Fixed Google maps flickering
