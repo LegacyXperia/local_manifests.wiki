@@ -11,7 +11,6 @@
 * New kernel based on kk_2.7-stable CAF branch
 * Enabled ION for everything except camera
 * Enabled VSYNC (aka Project Butter)
-* Enabled qcom LPA (Low Power Audio)
 * Updated audio HAL (various updates/bugfixes)
 * Use display-caf/media-caf instead of display-legacy/media-legacy
 * Updated adreno GPU libs from Galaxy S3 (d2lte)
@@ -25,6 +24,7 @@
 * Fixed Google maps flickering
 * Added landscape support in dialer & in-call UI (for Mini Pro/Pro)
 * Fixed custom cpu clocks & governor not persisting after reboot
+* Removed some unused SEMC audio code from kernel
 
 ## Nightly build 20140319 - cm-11.0
 * Latest cm11.0 changes
