@@ -5,7 +5,7 @@
 * WiFi improvements
 * Bluetooth improvements
 
-## Nightly build 2014xxxx - cm-11.0
+## Nightly build 20140511 - cm-11.0
 * Latest cm11.0 changes
 * Updated to Android 4.4.2_r2
 * New kernel based on kk_2.7-stable CAF branch
