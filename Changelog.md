@@ -9,6 +9,8 @@
 * Latest cm11.0 changes
 * Fixed SystemUI crashes, lockups & soft reboots
 * Updated kitkat adreno GPU libs from Galaxy S3 (d2lte) (Tag AU_LINUX_ANDROID_KK_2.7_RB1.04.04.00.007.018)
+* Updated BFQ IO scheduler to v7r3
+* Fixed several kernel security vulnerabilities (CVE-2014-0196, CVE-2014-3145, CVE-2014-3144, CVE-2014-3122, CVE-2014-2851, CVE-2014-2523)
 
 ## Nightly build 20140512 - cm-11.0
 * Latest cm11.0 changes
