@@ -5,6 +5,11 @@
 * WiFi improvements
 * Bluetooth improvements
 
+## Nightly build 201405xx - cm-11.0
+* Latest cm11.0 changes
+* Fixed SystemUI crashes, lockups & soft reboots
+* Updated kitkat adreno GPU libs from Galaxy S3 (d2lte) (Tag AU_LINUX_ANDROID_KK_2.7_RB1.04.04.00.007.018)
+
 ## Nightly build 20140512 - cm-11.0
 * Latest cm11.0 changes
 * Updated to Android 4.4.2_r2
