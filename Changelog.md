@@ -14,6 +14,7 @@
 * Bumped mic & speaker volumes to nAa kernel level
 * Make ION MM heap use CMA: makes ~26MB of RAM available to userspace when not used by video encoder/decoder
 * Make PMEM_ADSP heap use fmem: makes ~47MB on devices with 8MP camera or ~31MB on devices with 5MP camera available to userspace when not used by camcorder
+* Rebased kernel on top of latest CAF kk_2.7-stable changes
 
 ## Nightly build 20140512 - cm-11.0
 * Latest cm11.0 changes
