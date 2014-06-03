@@ -7,8 +7,11 @@
 
 ## Nightly build 201406xx - cm-11.0
 * Latest cm11.0 changes
-* Increased pmem_adsp size by 0.2MB to fix booting after the fmem changes
-* Testing changes for Bluetooth battery drain
+* Kernel:
+ * Increased pmem_adsp size by 0.2MB to fix booting after the fmem changes
+ * Testing changes for Bluetooth battery drain
+ * Fixed null pointer exception which lead to kernel panic
+ * Various SELinux bugfixes
 
 ## Nightly build 20140531 - cm-11.0
 * Latest cm11.0 changes
