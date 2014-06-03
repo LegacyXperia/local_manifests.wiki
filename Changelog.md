@@ -5,7 +5,7 @@
 * WiFi improvements
 * Bluetooth improvements
 
-## Nightly build 201406xx - cm-11.0
+## Nightly build 20140603 - cm-11.0
 * Latest cm11.0 changes
 * Kernel:
  * Increased pmem_adsp size by 0.2MB to fix booting after the fmem changes
