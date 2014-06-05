@@ -5,6 +5,11 @@
 * WiFi improvements
 * Bluetooth improvements
 
+## Nightly build 201406xx - cm-11.0
+* Latest cm11.0 changes
+* Updated to Android 4.4.3
+* Fixed futex local privilege escalation (CVE-2014-3153)
+
 ## Nightly build 20140603 - cm-11.0
 * Latest cm11.0 changes
 * Kernel:
