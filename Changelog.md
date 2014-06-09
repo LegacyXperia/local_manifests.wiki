@@ -12,6 +12,7 @@
 * Fixed offline charing animation
 * Fixed Privagy Guard settings for apps moved to SD reset to default on reboot
 * Ability to use Android device as USB keyboard/mouse (requires https://play.google.com/store/apps/details?id=remote.hid.keyboard.client)
+
   Steps:
   * Start ADB Debugging
   * Start app
