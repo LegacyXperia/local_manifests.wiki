@@ -9,9 +9,13 @@
 * Latest cm11.0 changes
 * Updated to Android 4.4.3
 * Fixed futex local privilege escalation (CVE-2014-3153)
-* Use Android device as USB keyboard/mouse
 * Fixed offline charing animation
 * Fixed Privagy Guard settings for apps moved to SD reset to default on reboot
+* Ability to use Android device as USB keyboard/mouse (requires https://play.google.com/store/apps/details?id=remote.hid.keyboard.client)
+  Steps:
+  * Start ADB Debugging
+  * Start app
+  * Connect device to system via USB cable
 
 ## Nightly build 20140603 - cm-11.0
 * Latest cm11.0 changes
