@@ -5,10 +5,11 @@
 * WiFi improvements
 * Bluetooth improvements
 
-## Nightly build 201406xx - cm-11.0
+## Nightly build 20140611 - cm-11.0
 * Latest cm11.0 changes
 * Updated to Android 4.4.3
 * Fixed futex local privilege escalation (CVE-2014-3153)
+* Fixed a bunch of OpenSSL vulnerabilities (http://www.openssl.org/news/secadv_20140605.txt)
 * Fixed offline charing animation
 * Fixed Privagy Guard settings for apps moved to SD reset to default on reboot
 * Updated BFQ IO scheduler to v7r4
