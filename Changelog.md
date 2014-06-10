@@ -14,6 +14,7 @@
 * Updated BFQ IO scheduler to v7r4
 * Enabled deadline IO scheduler
 * Various audio HAL updates
+* Fixed FFMPEG plugin not being included in previous builds
 * Ability to use Android device as USB keyboard/mouse (requires https://play.google.com/store/apps/details?id=remote.hid.keyboard.client)
 -- Steps:
   * Start ADB Debugging
