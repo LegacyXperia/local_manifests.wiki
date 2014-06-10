@@ -11,6 +11,8 @@
 * Fixed futex local privilege escalation (CVE-2014-3153)
 * Fixed offline charing animation
 * Fixed Privagy Guard settings for apps moved to SD reset to default on reboot
+* Updated BFQ to v7r4
+* Various audio HAL updates
 * Ability to use Android device as USB keyboard/mouse (requires https://play.google.com/store/apps/details?id=remote.hid.keyboard.client)
 -- Steps:
   * Start ADB Debugging
