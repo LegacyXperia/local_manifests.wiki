@@ -5,6 +5,12 @@
 * WiFi improvements
 * Bluetooth improvements
 
+## Nightly build 201406xx - cm-11.0
+* Latest cm11.0 changes
+* Reverted PMEM_ADSP fmem changes - fixed camcorder & video playback
+* Disabled qcom AAC encoder - fixed camcorder
+* Fixed Trebuchet crashes
+
 ## Nightly build 20140611 - cm-11.0
 * Latest cm11.0 changes
 * Updated to Android 4.4.3
