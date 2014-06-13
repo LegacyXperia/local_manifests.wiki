@@ -7,7 +7,7 @@
 
 ## Nightly build 201406xx - cm-11.0
 * Latest cm11.0 changes
-* Reverted PMEM_ADSP fmem changes - fixed camcorder & video playback
+* Reverted PMEM_ADSP fmem changes - fixed camcorder
 * Disabled qcom AAC encoder - fixed camcorder
 * Fixed Trebuchet crashes
 
