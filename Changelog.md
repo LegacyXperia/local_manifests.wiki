@@ -10,6 +10,8 @@
 * Reverted PMEM_ADSP fmem changes - fixed camcorder
 * Disabled qcom AAC encoder - fixed camcorder
 * Fixed Trebuchet crashes
+* Enabled true 720p camcorder
+* Enabled stereo camcorder recording
 
 ## Nightly build 20140611 - cm-11.0
 * Latest cm11.0 changes
