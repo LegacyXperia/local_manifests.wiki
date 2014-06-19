@@ -5,13 +5,17 @@
 * WiFi improvements
 * Bluetooth improvements
 
-## Nightly build 201406xx - cm-11.0
+## Nightly build 20140619 - cm-11.0
 * Latest cm11.0 changes
 * Reverted PMEM_ADSP fmem changes - fixed camcorder
 * Disabled qcom AAC encoder - fixed camcorder
 * Fixed Trebuchet crashes
-* Enabled true 720p camcorder
+* Enabled true 720p camcorder @30fps
 * Enabled stereo camcorder recording
+* Testing:
+ * Updated BT serial driver
+ * Apply IO scheduler to all partitions
+ * Alternative way to solve the crashes after hot reboot 
 
 ## Nightly build 20140611 - cm-11.0
 * Latest cm11.0 changes
