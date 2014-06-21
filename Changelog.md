@@ -9,6 +9,7 @@
 * Latest cm11.0 changes
 * Updated to Android 4.4.4
 * Re-enabled high brightness mode in Torch (all except urushi)
+* Fixed ADB sideload
 
 ## Nightly build 20140619 - cm-11.0
 * Latest cm11.0 changes
