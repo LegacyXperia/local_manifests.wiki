@@ -12,6 +12,9 @@
 * Fixed ADB sideload
 * Make PMEM_ADSP heap use CMA: makes ~47MB on devices with 8MP camera or ~31MB on devices with 5MP camera available to userspace when not used by camcorder
 * Updated BFQ from BFQ-v7r4 to BFQ-v7r5
+* Updated interactive CPU governor
+* Various CMA bugfixes
+* Various kernel bug & security fixes
 
 ## Nightly build 20140619 - cm-11.0
 * Latest cm11.0 changes
