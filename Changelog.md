@@ -15,6 +15,7 @@
 * Updated interactive CPU governor
 * Various CMA bugfixes
 * Various kernel bug & security fixes
+* Readded boostpulse interface to ondemand
 
 ## Nightly build 20140619 - cm-11.0
 * Latest cm11.0 changes
