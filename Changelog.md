@@ -1,9 +1,8 @@
-## ToDo
-* SELinux bringup
-* OTA updates
-* Camera improvements
-* WiFi improvements
-* Bluetooth improvements
+## Won't fix unless some miracle happens:
+* FM Radio
+* HDMI
+* Wifi drops
+* BT battery drain
 
 ## Nightly build 20140702 - cm-11.0
 * Latest cm11.0 changes
