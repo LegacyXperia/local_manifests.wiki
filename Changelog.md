@@ -8,6 +8,7 @@
 * Latest cm11.0 changes
 * Updated power HAL & fixed frequencies
 * Updated partition mount procedure (might reduce long boot times)
+* Removed some ffmpeg codecs to use google's equivalents
 
 ## Nightly build 20140702 - cm-11.0
 * Latest cm11.0 changes
