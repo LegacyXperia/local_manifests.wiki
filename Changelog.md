@@ -9,6 +9,8 @@
 * Updated power HAL & fixed frequencies
 * Updated partition mount procedure (might reduce long boot times)
 * Removed some ffmpeg codecs to use google's equivalents
+* Added 5MB of RAM to SF heap (reduces free RAM by 5MB)
+* Increased MM CMA heap to 48MB to fix potential issues with video encoder/decoder
 
 ## Nightly build 20140702 - cm-11.0
 * Latest cm11.0 changes
