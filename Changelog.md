@@ -12,6 +12,7 @@
 * Added 5MB of RAM to SF heap (reduces free RAM by 5MB)
 * Increased MM CMA heap to 48MB to fix potential issues with video encoder/decoder
 * Disabled KSM in kernel since it's incompatible with the latest CMA changes
+* Fixed smartassV2 boostpulse interface (it never worked)
 
 ## Nightly build 20140702 - cm-11.0
 * Latest cm11.0 changes
