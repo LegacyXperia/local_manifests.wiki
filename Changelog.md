@@ -13,6 +13,7 @@
 * Increased MM CMA heap to 48MB to fix potential issues with video encoder/decoder
 * Disabled KSM in kernel since it's incompatible with the latest CMA changes
 * Fixed smartassV2 boostpulse interface (it never worked)
+* Fixed Trebuchet blurry/oversized icons after 4.4.3 merge
 
 ## Nightly build 20140702 - cm-11.0
 * Latest cm11.0 changes
