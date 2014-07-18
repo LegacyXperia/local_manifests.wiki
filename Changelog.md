@@ -15,6 +15,7 @@
 * Fixed smartassV2 boostpulse interface (it never worked)
 * Fixed Trebuchet blurry/oversized icons after 4.4.3 merge
 * Enabled swipe feature in CWM
+* Disabled broken in-call noise suppression
 
 ## Nightly build 20140702 - cm-11.0
 * Latest cm11.0 changes
