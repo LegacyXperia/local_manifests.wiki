@@ -4,7 +4,7 @@
 * Wifi drops
 * BT battery drain
 
-## Nightly build 201407xx - cm-11.0
+## Nightly build 20140718 - cm-11.0
 * Latest cm11.0 changes
 * Updated power HAL & fixed frequencies
 * Updated partition mount procedure (might reduce long boot times)
