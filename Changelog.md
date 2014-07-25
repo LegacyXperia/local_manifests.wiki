@@ -1,5 +1,6 @@
 ## Won't fix unless some miracle happens:
 * FM Radio
+* ANT+
 * HDMI
 * Wifi drops
 * BT battery drain
