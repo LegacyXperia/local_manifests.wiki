@@ -5,6 +5,10 @@
 * Wifi drops
 * BT battery drain
 
+## Nightly build 201408xx - cm-11.0
+* Latest cm11.0 changes
+* Updates to WiFi & BT from omapzoom d-kitkat-mr2.1-release branch
+
 ## Nightly build 20140718 - cm-11.0
 * Latest cm11.0 changes
 * Updated power HAL & fixed frequencies
