@@ -8,6 +8,8 @@
 ## Nightly build 201408xx - cm-11.0
 * Latest cm11.0 changes
 * Updates to WiFi & BT from omapzoom d-kitkat-mr2.1-release branch
+* Fixed support for screen casting (eg. Chromecast) - untested
+* Fixed default IO scheduler not being set to row after clean install
 
 ## Nightly build 20140718 - cm-11.0
 * Latest cm11.0 changes
