@@ -11,7 +11,6 @@
 * Fixed support for screen casting (eg. Chromecast) - untested
 * Fixed default IO scheduler not being set to row after clean install
 * Experimental pmem->ion wrapper
-* Temporarily disabled 720p camcorder
 
 ## Nightly build 20140718 - cm-11.0
 * Latest cm11.0 changes
