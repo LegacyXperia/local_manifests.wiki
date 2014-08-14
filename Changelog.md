@@ -5,7 +5,7 @@
 * Wifi drops
 * BT battery drain
 
-## Nightly build 20140813 - cm-11.0
+## Nightly build 20140814 - cm-11.0
 * Latest cm11.0 changes
 * Updates to WiFi & BT from omapzoom d-kitkat-mr2.1-release branch
 * Fixed support for screen casting (eg. Chromecast) - untested
