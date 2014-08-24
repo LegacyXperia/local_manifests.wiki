@@ -5,6 +5,11 @@
 * Wifi drops
 * BT battery drain
 
+## Nightly build 201408xx - cm-11.0
+* Latest cm11.0 changes
+* Enabled qcom hardware mp3 decoder - Fixes cuts/stutters
+* Testing patch for GPS staying on when turned off
+
 ## Nightly build 20140814 - cm-11.0
 * Latest cm11.0 changes
 * Updates to WiFi & BT from omapzoom d-kitkat-mr2.1-release branch
