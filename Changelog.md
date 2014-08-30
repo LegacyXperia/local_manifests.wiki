@@ -10,6 +10,7 @@
 * Enabled qcom hardware mp3 decoder - Fixes cuts/stutters
 * Testing patch for GPS staying on when turned off
 * Security fix for CVE-2014-4943
+* Readded touchscreen fw loader on coconut/mango/satsuma/smultron/iyokan
 
 ## Nightly build 20140814 - cm-11.0
 * Latest cm11.0 changes
