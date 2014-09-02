@@ -12,6 +12,7 @@
 * Security fix for CVE-2014-4943
 * Readded touchscreen fw loader on coconut/mango/satsuma/smultron/iyokan
 * Re-enabled BLE for testing
+* Testing kernel changes that might fix the suspend_backoff issues
 
 ## Nightly build 20140814 - cm-11.0
 * Latest cm11.0 changes
