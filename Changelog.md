@@ -3,7 +3,6 @@
 * ANT+
 * HDMI
 * Wifi drops
-* BT battery drain
 
 ## Nightly build 201408xx - cm-11.0
 * Latest cm11.0 changes
@@ -12,7 +11,9 @@
 * Security fix for CVE-2014-4943
 * Readded touchscreen fw loader on coconut/mango/satsuma/smultron/iyokan
 * Re-enabled BLE for testing
-* Testing kernel changes that might fix the suspend_backoff issues
+* Testing kernel changes that might fix the suspend_backoff & BT battery drain issues
+* Use FFMPEG codec for WMA playback
+* Clear splash screen a bit later to prevent blank screen between bootlogo & bootanimation
 
 ## Nightly build 20140814 - cm-11.0
 * Latest cm11.0 changes
