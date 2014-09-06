@@ -4,9 +4,9 @@
 * HDMI
 * Wifi drops
 
-## Nightly build 201408xx - cm-11.0
+## Nightly build 201409xx - cm-11.0
 * Latest cm11.0 changes
-* Enabled qcom hardware mp3 decoder - Fixes cuts/stutters
+* Enabled qcom hardware mp3 decoder - Fixes music cuts/stutters
 * Testing patch for GPS staying on when turned off
 * Security fix for CVE-2014-4943
 * Readded touchscreen fw loader on coconut/mango/satsuma/smultron/iyokan
@@ -14,7 +14,15 @@
 * Testing kernel changes that might fix the suspend_backoff & BT battery drain issues
 * Use FFMPEG codec for WMA playback
 * Clear splash screen a bit later to prevent blank screen between bootlogo & bootanimation
-* Disabled low memory flag & prop to improve user experience
+* Disabled low memory dalvik flag to improve user experience
+* Added support for fast charge in kernel (detects USB charging as AC) - disabled by default
+* Added experimental patches for WiFi Direct support on wl12xx
+* Cherry picks:
+- Camera: Take pictures with headset button
+- Camera: Stop cancelling autofocus every KEY_FOCUS_TIME seconds - prevents loss of focus in camcorder
+- Added Screen Off option for buttons double-tap/long press
+- a2dp: disable music autoplay on connect based on settings
+- Show devices connected to the WiFi hotspot
 
 ## Nightly build 20140814 - cm-11.0
 * Latest cm11.0 changes
