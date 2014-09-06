@@ -4,7 +4,7 @@
 * HDMI
 * Wifi drops
 
-## Nightly build 201409xx - cm-11.0
+## Nightly build 20140906 - cm-11.0
 * Latest cm11.0 changes
 * Enabled qcom hardware mp3 decoder - Fixes music cuts/stutters
 * Testing patch for GPS staying on when turned off
