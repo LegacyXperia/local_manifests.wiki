@@ -4,6 +4,19 @@
 * HDMI
 * Wifi drops
 
+## Nightly build 201409xx - cm-11.0
+* Latest cm11.0 changes
+* Testing kernel change/hack that could get rid of msm_serial_hs_dma wakelock while BT is enabled
+* Replace kernel as3676 LED driver with the stock ICS one. Includes the following bugfixes:
+- Torch not blinking together with notifications on urushi
+- Keyboard not blinking together with notifications on mango/iyokan
+- Music light should be working again on coconut
+- Users are able to tweak the LED max current again, like in previous android versions and early nAa kernel versions
+- Fading led effect is removed since the old driver doesn't support it (at least not yet)
+- Removed ugly camera hacks for urushi that fixed torch when using the newer led driver
+* Removed button backlight indication while booting in recovery - only the notification LED is used now
+* Removed solid blue notification LED while in recovery
+
 ## Nightly build 20140906 - cm-11.0
 * Latest cm11.0 changes
 * Enabled qcom hardware mp3 decoder - Fixes music cuts/stutters
