@@ -16,6 +16,7 @@
 - Removed ugly camera hacks for urushi that fixed torch when using the newer led driver
 * Removed button backlight indication while booting in recovery - only the notification LED is used now
 * Removed solid blue notification LED while in recovery
+* Disabled WiFi Direct support on mogami devices
 
 ## Nightly build 20140906 - cm-11.0
 * Latest cm11.0 changes
