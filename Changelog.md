@@ -19,6 +19,7 @@
 * Fixed WiFi hotspot
 * Testing SDIO changes from stock kernel that could improve WiFi
 * Included nAa spi_qsd workarounds for cy8ctma300_touch used on zeus devices
+* Testing fix for qdsp5v2 crashes on certain operations (like using Viber)
 
 ## Nightly build 20140906 - cm-11.0
 * Latest cm11.0 changes
