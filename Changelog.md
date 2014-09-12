@@ -15,10 +15,10 @@
 - Removed ugly camera hacks for urushi that fixed torch when using the newer led driver
 * Removed button backlight indication while booting in recovery - only the notification LED is used now
 * Removed solid blue notification LED while in recovery
-* Disabled WiFi Direct support on mogami devices
-* Fixed WiFi hotspot
-* Testing SDIO changes from stock kernel that could improve WiFi
-* Included nAa spi_qsd workarounds for cy8ctma300_touch used on zeus devices
+* Disabled WiFi Direct support - mogami
+* Fixed WiFi hotspot - mogami
+* Testing SDIO changes from stock kernel that could improve WiFi - mogami
+* Included nAa spi_qsd workarounds for cy8ctma300_touch - zeus
 * Testing fix for qdsp5v2 crashes on certain operations (like using Viber)
 
 ## Nightly build 20140906 - cm-11.0
