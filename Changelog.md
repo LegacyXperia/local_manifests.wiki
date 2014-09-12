@@ -6,7 +6,6 @@
 
 ## Nightly build 201409xx - cm-11.0
 * Latest cm11.0 changes
-* Testing kernel change/hack that could get rid of msm_serial_hs_dma wakelock while BT is enabled
 * Replace kernel as3676 LED driver with the stock ICS one. Includes the following bugfixes:
 - Torch not blinking together with notifications on urushi
 - Keyboard not blinking together with notifications on mango/iyokan
@@ -19,6 +18,7 @@
 * Disabled WiFi Direct support on mogami devices
 * Fixed WiFi hotspot
 * Testing SDIO changes from stock kernel that could improve WiFi
+* Included nAa spi_qsd workarounds for cy8ctma300_touch used on zeus devices
 
 ## Nightly build 20140906 - cm-11.0
 * Latest cm11.0 changes
