@@ -21,6 +21,9 @@
 * Included nAa spi_qsd workarounds for cy8ctma300_touch - zeus
 * Testing fix for qdsp5v2 crashes on certain operations (like using Viber)
 * Security fix for CVE-2012-6657
+* Increased ZRAM swap size to 192MB
+* Set background app limit to 16
+* Set background services limit to 8
 
 ## Nightly build 20140906 - cm-11.0
 * Latest cm11.0 changes
