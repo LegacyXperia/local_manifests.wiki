@@ -24,6 +24,7 @@
 * Increased ZRAM swap size to 192MB
 * Set background app limit to 16
 * Set background services limit to 8
+* Disabled stereo recording flag again on coconut to fix speaker issues
 
 ## Nightly build 20140906 - cm-11.0
 * Latest cm11.0 changes
