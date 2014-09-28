@@ -25,6 +25,7 @@
 * Set background app limit to 16
 * Set background services limit to 8
 * Disabled stereo recording flag again on coconut to fix speaker issues
+* Updated MMC kernel drivers
 
 ## Nightly build 20140906 - cm-11.0
 * Latest cm11.0 changes
