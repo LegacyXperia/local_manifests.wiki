@@ -4,7 +4,7 @@
 * HDMI
 * Wifi drops
 
-## Nightly build 201409xx - cm-11.0
+## Nightly build 201410xx - cm-11.0
 * Latest cm11.0 changes
 * Replace kernel as3676 LED driver with the stock ICS one. Includes the following bugfixes:
 - Torch not blinking together with notifications on urushi
@@ -26,6 +26,7 @@
 * Set background services limit to 8
 * Disabled stereo recording flag again on coconut to fix speaker issues
 * Updated MMC kernel drivers
+* Camera: set semc-focus-area correctly
 
 ## Nightly build 20140906 - cm-11.0
 * Latest cm11.0 changes
