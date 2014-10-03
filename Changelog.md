@@ -27,6 +27,7 @@
 * Disabled stereo recording flag again on coconut to fix speaker issues
 * Updated MMC kernel drivers
 * Camera: set semc-focus-area correctly
+* Added scrolling to the light picker dialog to fix issues on mdpi devices
 
 ## Nightly build 20140906 - cm-11.0
 * Latest cm11.0 changes
