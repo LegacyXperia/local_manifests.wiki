@@ -4,6 +4,10 @@
 * HDMI
 * Wifi drops
 
+## Nightly build 201410xx - cm-11.0
+* Latest cm11.0 changes
+* Included extra firmware to fix touchscreen on some mango devices
+
 ## Nightly build 20141006 - cm-11.0
 * Latest cm11.0 changes
 * Replace kernel as3676 LED driver with the stock ICS one. Includes the following bugfixes:
