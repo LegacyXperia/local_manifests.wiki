@@ -10,6 +10,8 @@
 * Backported f2fs from kernel 3.17
 * Backported ext4 bugfixes from kernel 3.4.104
 * Backported zram from kernel 3.17
+* Backported lz4 from kernel 3.17
+* Use lz4 compression for zram
 
 ## Nightly build 20141006 - cm-11.0
 * Latest cm11.0 changes
