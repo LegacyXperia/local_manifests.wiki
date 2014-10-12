@@ -9,6 +9,7 @@
 * Included extra firmware to fix touchscreen on some mango devices
 * Backported f2fs from kernel 3.17
 * Backported ext4 bugfixes from kernel 3.4.104
+* Backported zram from kernel 3.17
 
 ## Nightly build 20141006 - cm-11.0
 * Latest cm11.0 changes
