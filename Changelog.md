@@ -13,6 +13,7 @@
 * Backported lz4 from kernel 3.17
 * Backported slub from kernel 3.4.104
 * Use lz4 compression for zram
+* Removed deprecated pmem code from kgsl, rotator, mdp & mogami board
 
 ## Nightly build 20141006 - cm-11.0
 * Latest cm11.0 changes
