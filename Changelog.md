@@ -15,6 +15,7 @@
 * Backported slub from kernel 3.4.104
 * Use lz4 compression for zram
 * Removed deprecated pmem code from kgsl, rotator, mdp & mogami board
+* Improved lowmemorykiller values for low-ram devices from CAF
 
 ## Nightly build 20141006 - cm-11.0
 * Latest cm11.0 changes
