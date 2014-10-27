@@ -4,6 +4,7 @@
 * HDMI
 * Wifi drops
 * Battery drain when BT is enabled
+* OTA updates
 
 ## Nightly build 201410xx - cm-11.0
 * Latest cm11.0 changes
