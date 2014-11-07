@@ -18,6 +18,7 @@
 * Removed deprecated pmem code from kgsl, rotator, mdp & mogami board
 * Improved lowmemorykiller values for low-ram devices from CAF
 * Merge branch 'kk_2.7_rb1.43' from CAF kernel
+* Security fixes for CVE-2014-7825 & CVE-2014-7826
 
 ## Nightly build 20141006 - cm-11.0
 * Latest cm11.0 changes
