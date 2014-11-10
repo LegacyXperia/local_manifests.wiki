@@ -6,7 +6,7 @@
 * Battery drain when BT is enabled
 * OTA updates
 
-## Nightly build 201410xx - cm-11.0
+## Nightly build 201411xx - cm-11.0
 * Latest cm11.0 changes
 * Included extra firmware to fix touchscreen on some mango devices
 * Backported f2fs from kernel 3.17
