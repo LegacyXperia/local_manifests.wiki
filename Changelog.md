@@ -6,7 +6,7 @@
 * Battery drain when BT is enabled
 * OTA updates
 
-## Nightly build 201411xx - cm-11.0
+## Nightly build 20141113 - cm-11.0
 * Latest cm11.0 changes
 * Included extra firmware to fix touchscreen on some mango devices
 * Backported f2fs from kernel 3.17
@@ -19,6 +19,7 @@
 * Improved lowmemorykiller values for low-ram devices from CAF
 * Merge branch 'kk_2.7_rb1.43' from CAF kernel
 * Security fixes for CVE-2014-7825 & CVE-2014-7826
+* Removed default live wallpapers (not recommended for low-ram devices)
 * Initial bcmdhd configuration for zeus Wi-Fi (MAC address not implemented yet)
 * Initial bluetooth configuration for zeus (MAC address not implemented yet)
 * Testing fix for landscape lockscreen layout
