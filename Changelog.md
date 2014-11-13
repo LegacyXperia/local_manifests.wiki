@@ -20,7 +20,7 @@
 * Merge branch 'kk_2.7_rb1.43' from CAF kernel
 * Security fixes for CVE-2014-7825 & CVE-2014-7826
 * Initial bcmdhd configuration for zeus Wi-Fi (MAC address not implemented yet)
-* Initial bluetooth configuration for zeus
+* Initial bluetooth configuration for zeus (MAC address not implemented yet)
 
 ## Nightly build 20141006 - cm-11.0
 * Latest cm11.0 changes
