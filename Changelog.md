@@ -6,11 +6,9 @@
 * Battery drain when BT is enabled
 * OTA updates
 
-## Testing
-* Updated adreno GPU libs from Xiaomi MI2 (CAF branch: kk_2.7_rb1.41)
-* Updated bootlogo
-* Enabled MDP composition to improve performance
-* Fixed default USB mode
+## Nightly build 201412xx - cm-11.0
+* Latest cm11.0 changes
+* Updated bootlogo (removed cyngn logo)
 
 ## Nightly build 20141113 - cm-11.0
 * Latest cm11.0 changes
