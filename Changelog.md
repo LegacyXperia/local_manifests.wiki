@@ -10,6 +10,7 @@
 * Latest cm11.0 changes
 * Updated bootlogo (removed cyngn logo)
 * All partitions are mounted on fstab (android standard way) instead of init
+* Enabled SD eject option on zeus
 
 ## Nightly build 20141113 - cm-11.0
 * Latest cm11.0 changes
