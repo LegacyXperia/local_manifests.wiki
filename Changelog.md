@@ -6,7 +6,7 @@
 * Battery drain when BT is enabled
 * OTA updates
 
-## Nightly build 201412xx - cm-11.0
+## Nightly build 20141224 - cm-11.0
 * Latest cm11.0 changes
 * Updated bootlogo (removed cyngn logo)
 * All partitions are mounted on fstab (android standard way) instead of init
