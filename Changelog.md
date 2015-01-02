@@ -6,6 +6,12 @@
 * Battery drain when BT is enabled
 * OTA updates
 
+## Nightly build 201501xx - cm-11.0
+* Latest cm11.0 changes
+* Enabled MDP composition to improve graphics performance
+* Updated zeus wifi memory preallocation code (should fix power on/off issues)
+* Set max background services to 4 (previously 8)
+
 ## Nightly build 20141224 - cm-11.0
 * Latest cm11.0 changes
 * Updated bootlogo (removed cyngn logo)
