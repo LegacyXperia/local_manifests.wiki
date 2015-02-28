@@ -15,7 +15,7 @@
 * Imported latest f2fs source from official 3.4 backport branch
 * Security fixes for CVE-2014-4323, CVE-2014-9529, CVE-2014-9683, CVE-2014-5206, CVE-2014-7970, CVE-2014-9683, CVE-2014-8160, CVE-2015-1465
 * Enabled NEON optimized AES and SHA1 crypto routines
-* Changed all memory heaps to CMA (more free RAM)
+* Changed all memory heaps to CMA (~26MB more free RAM)
 * Removed ability to use Android device as USB keyboard/mouse (unstable)
 
 ## Nightly build 20141224 - cm-11.0
