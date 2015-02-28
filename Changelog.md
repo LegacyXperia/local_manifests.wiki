@@ -6,12 +6,17 @@
 * Battery drain when BT is enabled
 * OTA updates
 
-## Nightly build 201501xx - cm-11.0
+## Nightly build 201503xx - cm-11.0
 * Latest cm11.0 changes
 * Updated zeus WiFi memory preallocation code (should fix power on/off issues)
 * Set max background services to 4 (previously 8)
 * Fixed zeus BT MAC address
 * Fixed zeus WiFi MAC address
+* Imported latest f2fs source from official 3.4 backport branch
+* Security fixes for CVE-2014-4323, CVE-2014-9529, CVE-2014-9683, CVE-2014-5206, CVE-2014-7970, CVE-2014-9683, CVE-2014-8160, CVE-2015-1465
+* Enabled NEON optimized AES and SHA1 crypto routines
+* Changed all memory heaps to CMA (more free RAM)
+* Removed ability to use Android device as USB keyboard/mouse (unstable)
 
 ## Nightly build 20141224 - cm-11.0
 * Latest cm11.0 changes
