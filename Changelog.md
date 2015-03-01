@@ -17,7 +17,7 @@
 * Enabled NEON optimized AES and SHA1 crypto routines
 * Changed all memory heaps to CMA (~26MB more free RAM)
 * Removed ability to use Android device as USB keyboard/mouse (unstable)
-* Use opensource libril
+* Use opensource libril (thanks to Blefish)
 
 ## Nightly build 20141224 - cm-11.0
 * Latest cm11.0 changes
