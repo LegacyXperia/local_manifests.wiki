@@ -2,7 +2,6 @@
 * FM Radio
 * ANT+
 * HDMI
-* Wifi drops
 * Battery drain when BT is enabled
 * OTA updates
 
@@ -18,7 +17,7 @@
 * Changed all memory heaps to CMA (~25-30MB more available RAM) (thanks to Blefish)
 * Removed ability to use Android device as USB keyboard/mouse (unstable)
 * Use opensource libril (thanks to Blefish)
-* Testing fix for Wi-Fi drops (thanks to Kirill Antonik)
+* Fix Wi-Fi drops on mogami devices (thanks to Kirill Antonik)
 
 ## Nightly build 20141224 - cm-11.0
 * Latest cm11.0 changes
