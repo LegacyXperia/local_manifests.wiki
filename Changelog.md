@@ -18,6 +18,7 @@
 * Removed ability to use Android device as USB keyboard/mouse (unstable)
 * Use opensource libril (thanks to Blefish)
 * Fix Wi-Fi drops on mogami devices (thanks to Kirill Antonik)
+* Testing enlarged lockpattern on MDPI screens
 
 ## Nightly build 20141224 - cm-11.0
 * Latest cm11.0 changes
