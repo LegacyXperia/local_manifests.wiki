@@ -5,7 +5,7 @@
 * Battery drain when BT is enabled
 * OTA updates
 
-## Nightly build 201503xx - cm-11.0
+## Nightly build 20150309 - cm-11.0
 * Latest cm11.0 changes
 * Updated zeus WiFi memory preallocation code (should fix power on/off issues)
 * Set max background services to 4 (previously 8)
