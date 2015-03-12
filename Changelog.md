@@ -5,7 +5,7 @@
 * Battery drain when BT is enabled
 * OTA updates cm
 
-## Nightly/alpha1 build 20150312 - LegacyXperiaAOSP 5.0.2
+## Nightly/alpha1 build 2015031x - LegacyXperiaAOSP 5.0.2
 * Latest changes from AOSP - android_5.0.2_r1
 * Initial support for msm7x30 in AOSP
 * All device and kernel features are up to date with cm11 and cm12 sources. Platform manifest for AOSP can be found on https://github.com/LegacyXperiaAOSP
