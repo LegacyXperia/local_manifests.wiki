@@ -3,7 +3,39 @@
 * ANT+
 * HDMI
 * Battery drain when BT is enabled
-* OTA updates
+* OTA updates cm
+
+## Nightly/alpha1 build 20150312 - LegacyXperiaAOSP 5.0.2
+* Latest changes from AOSP - android_5.0.2_r1
+* Initial support for msm7x30 in AOSP
+* All device and kernel features are up to date with cm11 and cm12 sources. Platform manifest for AOSP can be found on https://github.com/LegacyXperiaAOSP
+
+## Nightly build 20150309 - cm-11.0
+* Latest cm11.0 changes
+* Updated zeus WiFi memory preallocation code (should fix power on/off issues)
+* Set max background services to 4 (previously 8)
+* Fixed zeus BT MAC address
+* Fixed zeus WiFi MAC address
+* Imported latest f2fs source from official 3.4 backport branch
+* Security fixes for CVE-2014-4323, CVE-2014-9529, CVE-2014-9683, CVE-2014-5206, CVE-2014-7970, CVE-2014-9683, CVE-2014-8160, CVE-2015-1465
+* Enabled NEON optimized AES and SHA1 crypto routines
+* Changed all memory heaps to CMA (~25-30MB more available RAM) (thanks to Blefish)
+* Removed ability to use Android device as USB keyboard/mouse (unstable)
+* Use opensource libril (thanks to Blefish)
+* Fix Wi-Fi drops on mogami devices (thanks to Kirill Antonik)
+* Testing enlarged lockpattern on MDPI screens11.0 changes
+* Updated zeus WiFi memory preallocation code (should fix power on/off issues)
+* Set max background services to 4 (previously 8)
+* Fixed zeus BT MAC address
+* Fixed zeus WiFi MAC address
+* Imported latest f2fs source from official 3.4 backport branch
+* Security fixes for CVE-2014-4323, CVE-2014-9529, CVE-2014-9683, CVE-2014-5206, CVE-2014-7970, CVE-2014-9683, CVE-2014-8160, CVE-2015-1465
+* Enabled NEON optimized AES and SHA1 crypto routines
+* Changed all memory heaps to CMA (~25-30MB more available RAM) (thanks to Blefish)
+* Removed ability to use Android device as USB keyboard/mouse (unstable)
+* Use opensource libril (thanks to Blefish)
+* Fix Wi-Fi drops on mogami devices (thanks to Kirill Antonik)
+* Testing enlarged lockpattern on MDPI screens
 
 ## Nightly build 20150309 - cm-11.0
 * Latest cm11.0 changes
