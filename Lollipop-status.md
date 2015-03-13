@@ -26,6 +26,7 @@
 * GPS
 * Camera
 * Video recording
+* Bluetooth calling
 * Bluetooth music
 * Bluetooth tethering
 * Wifi
@@ -33,9 +34,6 @@
 * Offline charging
 * Overclocking (up to 1.4GHz)
 * CM recovery
-
-### Buggy:
-* Bluetooth calling
 
 ### Not working:
 * FM radio (audio is not working)
