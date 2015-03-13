@@ -11,6 +11,7 @@
 ## Nightly build 201503xx - cm-11.0
 * Latest cm11.0 changes
 * Fix incall audio on BT headset
+* Fix offline charging
 
 ## Nightly/alpha1 build 20150313 - LegacyXperiaAOSP 5.0.2
 * Latest changes from AOSP - android_5.0.2_r1
