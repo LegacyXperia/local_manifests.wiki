@@ -5,6 +5,12 @@
 * Battery drain when BT is enabled
 * OTA updates cm
 
+## Nightly build 201503xx - cm-12.0
+* Latest cm12.0 changes
+
+## Nightly build 201503xx - cm-11.0
+* Latest cm11.0 changes
+
 ## Nightly/alpha1 build 20150313 - LegacyXperiaAOSP 5.0.2
 * Latest changes from AOSP - android_5.0.2_r1
 * Initial support for msm7x30 in AOSP
