@@ -13,6 +13,7 @@
 * Add missing apn.xml 
 * Add CPU Voltage Control
 * Add material Calendar app
+* Testing updated yaffs2 kernel driver 
 
 ## Nightly build 201503xx - cm-11.0
 * Latest cm11.0 changes
