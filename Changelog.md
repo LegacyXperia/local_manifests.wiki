@@ -5,7 +5,7 @@
 * Battery drain when BT is enabled
 * OTA updates cm
 
-Nightly/alpha1 build 201503xx - LegacyXperiaAOSP 5.0.2
+## Nightly/alpha1 build 201503xx - LegacyXperiaAOSP 5.0.2
 * Fix CPU governor being always set to performance - clean leftovers from CM's performance profiles
 * Change the amount of background services from 4 back to 8
 * Use HWUI_COMPILE_FOR_PERF from AOSP for some extra performance 
