@@ -6,14 +6,15 @@
 * OTA updates cm
 
 ## Nightly/alpha2 build 201503xx - LegacyXperiaAOSP 5.0.2
-* Fix CPU governor being always set to performance - clean leftovers from CM's performance profiles
+* Fix CPU governor being always set to performance, makes battery drain lower - clean leftovers from CM's performance profiles
 * Change the amount of background services from 4 back to 8
 * Use HWUI_COMPILE_FOR_PERF and config_sf_limitedAlpha from AOSP for some extra performance 
 * LMK related changes in frameworks/base
-* Add missing apn.xml 
+* Add missing apns.xml 
 * Add CPU Voltage Control
 * Add material Calendar app
 * Testing updated yaffs2 kernel driver 
+* Testing new LegacyXperia kernel splash
 
 ## Nightly build 201503xx - cm-11.0
 * Latest cm11.0 changes
