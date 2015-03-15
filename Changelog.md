@@ -11,6 +11,7 @@
 * Use HWUI_COMPILE_FOR_PERF from AOSP for some extra performance 
 * LMK related changes in frameworks/base
 * Add missing apn.xml 
+* Add CPU Voltage Control
 
 ## Nightly build 201503xx - cm-11.0
 * Latest cm11.0 changes
