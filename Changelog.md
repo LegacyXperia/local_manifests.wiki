@@ -5,20 +5,24 @@
 * Battery drain when BT is enabled
 * OTA updates cm
 
-## Nightly/alpha2 build 20150316 - LegacyXperiaAOSP 5.0.2
-* Fix CPU governor being always set to performance, makes battery drain lower - clean leftovers from CM's performance profiles
-* Change the amount of background services from 4 back to 8
-* Use HWUI_COMPILE_FOR_PERF and config_sf_limitedAlpha from AOSP for some extra performance 
-* LMK related changes in frameworks/base
-* Add missing apns.xml 
-* Add CPU Voltage Control
-* Add material Calendar app
-* Testing updated yaffs2 kernel driver 
-
 ## Nightly build 201503xx - cm-11.0
 * Latest cm11.0 changes
 * Fix incall audio on BT headset
 * Fix offline charging
+* Set max background services to 8 again (previously 4)
+* Use HWUI_COMPILE_FOR_PERF and config_sf_limitedAlpha from AOSP for some extra performance
+* Add CPU Voltage Control support in kernel
+* Add support for display color calibration (KCAL)
+
+## Nightly/alpha2 build 20150316 - LegacyXperiaAOSP 5.0.2
+* Fix CPU governor being always set to performance, makes battery drain lower - clean leftovers from CM's performance profiles
+* Change the amount of background services from 4 back to 8
+* Use HWUI_COMPILE_FOR_PERF and config_sf_limitedAlpha from AOSP for some extra performance
+* LMK related changes in frameworks/base
+* Add missing apns.xml
+* Add CPU Voltage Control support in kernel
+* Add material Calendar app
+* Testing updated yaffs2 kernel driver
 
 ## Nightly build 20150313 - cm-12.0
 * Latest cm12.0 changes
