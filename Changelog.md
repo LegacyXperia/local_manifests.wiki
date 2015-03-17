@@ -5,11 +5,21 @@
 * Battery drain when BT is enabled
 * OTA updates cm
 
+## Nightly build 201503xx - cm-12.0
+* Latest cm12.0 changes
+* Fix incall audio on BT headset
+* Fix FREAK SSL/TLS vulnerability
+* Fix CVE-2014-8173 & CVE-2015-1420
+* Set max background services to 8 again (previously 4)
+* Use HWUI_COMPILE_FOR_PERF and config_sf_limitedAlpha from AOSP for some extra performance
+* Add CPU Voltage Control support in kernel
+
 ## Nightly build 201503xx - cm-11.0
 * Latest cm11.0 changes
 * Fix incall audio on BT headset
 * Fix offline charging
 * Fix FREAK SSL/TLS vulnerability
+* Fix CVE-2014-8173 & CVE-2015-1420
 * Fix wakelocks introduced by opensource libril
 * Set max background services to 8 again (previously 4)
 * Use HWUI_COMPILE_FOR_PERF and config_sf_limitedAlpha from AOSP for some extra performance
