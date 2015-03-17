@@ -13,6 +13,7 @@
 * Set max background services to 8 again (previously 4)
 * Use HWUI_COMPILE_FOR_PERF and config_sf_limitedAlpha from AOSP for some extra performance
 * Add CPU Voltage Control support in kernel
+* Add support for display color calibration (KCAL)
 
 ## Nightly build 201503xx - cm-11.0
 * Latest cm11.0 changes
