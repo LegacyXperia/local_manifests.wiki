@@ -9,6 +9,8 @@
 * Latest cm11.0 changes
 * Fix incall audio on BT headset
 * Fix offline charging
+* Fix FREAK SSL/TLS vulnerability
+* Fix wakelocks introduced by opensource libril
 * Set max background services to 8 again (previously 4)
 * Use HWUI_COMPILE_FOR_PERF and config_sf_limitedAlpha from AOSP for some extra performance
 * Add CPU Voltage Control support in kernel
