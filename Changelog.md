@@ -15,7 +15,7 @@
 * Add CPU Voltage Control support in kernel
 * Add support for display color calibration (KCAL)
 
-## Nightly build 201503xx - cm-11.0
+## Nightly build 20150318 - cm-11.0
 * Latest cm11.0 changes
 * Fix incall audio on BT headset
 * Fix offline charging
