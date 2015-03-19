@@ -5,6 +5,11 @@
 * Battery drain when BT is enabled
 * OTA updates cm
 
+## Nightly/alpha2 build 201503xx - LegacyXperiaAOSP 5.0.2
+* Fix FREAK SSL/TLS vulnerability
+* Fix CVE-2014-8173 & CVE-2015-1420
+* Track improved LatinIME with gesture support
+
 ## Nightly build 201503xx - cm-12.0
 * Latest cm12.0 changes
 * Fix incall audio on BT headset
