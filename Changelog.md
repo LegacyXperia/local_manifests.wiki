@@ -9,8 +9,8 @@
 * Fix FREAK SSL/TLS vulnerability
 * Fix CVE-2014-8173 & CVE-2015-1420
 * Track improved LatinIME with gesture support
-* Support f2fs on /data
-* Add DeviceSettigs -> button backlight, vibrator intensity etc. 
+* Add support for f2fs formatted /data partition
+* Add DeviceSettings -> button backlight, vibrator intensity etc. 
 * Enable home button wake by default
 
 ## Nightly build 201503xx - cm-12.0
@@ -18,10 +18,16 @@
 * Fix incall audio on BT headset
 * Fix FREAK SSL/TLS vulnerability
 * Fix CVE-2014-8173 & CVE-2015-1420
+* Fix Google Play Services wakelocks
 * Set max background services to 8 again (previously 4)
 * Use HWUI_COMPILE_FOR_PERF and config_sf_limitedAlpha from AOSP for some extra performance
 * Add CPU Voltage Control support in kernel
 * Add support for display color calibration (KCAL)
+* Add support for f2fs formatted /data partition
+
+## Nightly build 201503xx - cm-11.0
+* Latest cm11.0 changes
+* Fix Google Play Services wakelocks
 
 ## Nightly build 20150318 - cm-11.0
 * Latest cm11.0 changes
