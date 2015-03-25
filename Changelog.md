@@ -29,6 +29,8 @@
 ## Nightly build 201503xx - cm-11.0
 * Latest cm11.0 changes
 * Fix Google Play Services wakelocks
+* Remove config_sf_limitedAlpha overlay
+* Remove qcom hardware mp3 decoder
 
 ## Nightly build 20150318 - cm-11.0
 * Latest cm11.0 changes
