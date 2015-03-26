@@ -27,6 +27,10 @@
 * Add support for f2fs formatted /data partition
 * Disable dialer lookup by default, speed up dialer/incall UI
 
+## Nightly build 201503xx - cm-11.0
+* Latest cm11.0 changes
+* Disable fading text edges (like in lollipop - increases performance)
+
 ## Nightly build 20150326 - cm-11.0
 * Latest cm11.0 changes
 * Fix Google Play Services wakelocks
