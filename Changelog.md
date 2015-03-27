@@ -5,14 +5,19 @@
 * Battery drain when BT is enabled
 * OTA updates cm
 
-## Nightly/alpha3 build 201503xx - LegacyXperiaAOSP 5.1
+## Nightly/beta1 build 201503xx - LegacyXperiaAOSP 5.1
 * Update from 5.0.2 to 5.1 AOSP base
+* LMK settings rolled back to AOSP
 * Fix FREAK SSL/TLS vulnerability
 * Fix CVE-2014-8173 & CVE-2015-1420
 * Track improved LatinIME with gesture support
-* Add support for f2fs formatted /data partition
-* Add DeviceSettings -> button backlight, vibrator intensity etc. 
+* Added support for f2fs formatted /data partition
+* Added LegacyXperiaAOSP tab in settings -> button backlight, vibrator intensity etc
+* Added current build version info to about phone
 * Enable home button wake by default
+* New material LegacyXperia kernel splash
+* Testing BOARD_EGL_WORKAROUND_BUG_10194508 flag
+
 
 ## Nightly build 201503xx - cm-12.0
 * Latest cm12.0 changes
