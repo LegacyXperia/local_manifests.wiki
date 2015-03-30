@@ -5,7 +5,7 @@
 * Battery drain when BT is enabled
 * OTA updates cm
 
-## Nightly/beta1 build 201503xx - LegacyXperiaAOSP 5.1
+## Nightly/beta1 build 20150330 - LegacyXperiaAOSP 5.1
 * Update from 5.0.2 to 5.1 AOSP base
 * LMK settings rolled back to AOSP
 * Fix FREAK SSL/TLS vulnerability
