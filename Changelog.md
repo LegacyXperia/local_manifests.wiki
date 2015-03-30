@@ -17,7 +17,6 @@
 * Enable home button wake by default
 * New material LegacyXperia kernel splash
 * Testing BOARD_EGL_WORKAROUND_BUG_10194508 flag
-* NOTICE: Audio hal is not 100% ready for mr1, there might be some small interruptions
 
 
 ## Nightly build 201503xx - cm-12.0
