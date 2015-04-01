@@ -5,7 +5,7 @@
 * Battery drain when BT is enabled
 * OTA updates cm
 
-## Nightly build 201503xx - cm-12.0
+## Nightly build 20150301 - cm-12.0
 * Latest cm12.0 changes
 * Fix incall audio on BT headset
 * Fix FREAK SSL/TLS vulnerability
