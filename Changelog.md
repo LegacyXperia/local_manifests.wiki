@@ -18,6 +18,7 @@
 * Add support for f2fs formatted /data partition
 * Disable dialer lookup by default, speed up dialer/incall UI
 * Testing fix for bluetooth deep sleep
+* Revolutionary feature of revolution
 
 ## Nightly build 201503xx - cm-11.0
 * Latest cm11.0 changes
