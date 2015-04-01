@@ -18,7 +18,6 @@
 * New material LegacyXperia kernel splash
 * Testing BOARD_EGL_WORKAROUND_BUG_10194508 flag
 
-
 ## Nightly build 201503xx - cm-12.0
 * Latest cm12.0 changes
 * Fix incall audio on BT headset
@@ -31,11 +30,13 @@
 * Add support for display color calibration (KCAL)
 * Add support for f2fs formatted /data partition
 * Disable dialer lookup by default, speed up dialer/incall UI
+* Testing fix for bluetooth deep sleep
 
 ## Nightly build 201503xx - cm-11.0
 * Latest cm11.0 changes
 * Disable fading text edges (like in lollipop - increases performance)
 * Disable dialer lookup by default, speed up dialer/incall UI
+* Testing fix for bluetooth deep sleep
 
 ## Nightly build 20150326 - cm-11.0
 * Latest cm11.0 changes
