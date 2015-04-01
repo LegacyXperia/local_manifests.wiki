@@ -5,19 +5,6 @@
 * Battery drain when BT is enabled
 * OTA updates cm
 
-## Nightly/beta1 build 20150330 - LegacyXperiaAOSP 5.1
-* Update from 5.0.2 to 5.1 AOSP base
-* LMK settings rolled back to AOSP
-* Fix FREAK SSL/TLS vulnerability
-* Fix CVE-2014-8173 & CVE-2015-1420
-* Track improved LatinIME with gesture support
-* Added support for f2fs formatted /data partition
-* Added LegacyXperiaAOSP tab in settings -> button backlight, vibrator intensity etc
-* Added current build version info to about phone
-* Enable home button wake by default
-* New material LegacyXperia kernel splash
-* Testing BOARD_EGL_WORKAROUND_BUG_10194508 flag
-
 ## Nightly build 201503xx - cm-12.0
 * Latest cm12.0 changes
 * Fix incall audio on BT headset
@@ -37,6 +24,19 @@
 * Disable fading text edges (like in lollipop - increases performance)
 * Disable dialer lookup by default, speed up dialer/incall UI
 * Testing fix for bluetooth deep sleep
+
+## Nightly/beta1 build 20150330 - LegacyXperiaAOSP 5.1
+* Update from 5.0.2 to 5.1 AOSP base
+* LMK settings rolled back to AOSP
+* Fix FREAK SSL/TLS vulnerability
+* Fix CVE-2014-8173 & CVE-2015-1420
+* Track improved LatinIME with gesture support
+* Added support for f2fs formatted /data partition
+* Added LegacyXperiaAOSP tab in settings -> button backlight, vibrator intensity etc
+* Added current build version info to about phone
+* Enable home button wake by default
+* New material LegacyXperia kernel splash
+* Testing BOARD_EGL_WORKAROUND_BUG_10194508 flag
 
 ## Nightly build 20150326 - cm-11.0
 * Latest cm11.0 changes
