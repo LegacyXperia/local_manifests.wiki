@@ -3,9 +3,16 @@
 * ANT+
 * HDMI
 * Battery drain when BT is enabled
-* OTA updates cm
+* Mp3 skipping
+* OTA updates
 
-## Nightly build 20150301 - cm-12.0
+## Nightly build 201504xx - cm-11.0
+* Latest cm11.0 changes
+* Disable fading text edges (like in lollipop - increases performance)
+* Disable dialer lookup by default, speed up dialer/incall UI
+* Testing fix for bluetooth deep sleep
+
+## Nightly build 20150401 - cm-12.0
 * Latest cm12.0 changes
 * Fix incall audio on BT headset
 * Fix FREAK SSL/TLS vulnerability
@@ -19,12 +26,6 @@
 * Disable dialer lookup by default, speed up dialer/incall UI
 * Testing fix for bluetooth deep sleep
 * Revolutionary feature of revolution
-
-## Nightly build 201503xx - cm-11.0
-* Latest cm11.0 changes
-* Disable fading text edges (like in lollipop - increases performance)
-* Disable dialer lookup by default, speed up dialer/incall UI
-* Testing fix for bluetooth deep sleep
 
 ## Nightly/beta1 build 20150330 - LegacyXperiaAOSP 5.1
 * Update from 5.0.2 to 5.1 AOSP base
