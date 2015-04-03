@@ -2,15 +2,18 @@
 * FM Radio
 * ANT+
 * HDMI
-* Battery drain when BT is enabled
 * Mp3 skipping
 * OTA updates
+
+## Nightly build 201504xx - cm-12.1
+* Latest cm12.1 changes
+* Initial public build
 
 ## Nightly build 201504xx - cm-11.0
 * Latest cm11.0 changes
 * Disable fading text edges (like in lollipop - increases performance)
 * Disable dialer lookup by default, speed up dialer/incall UI
-* Testing fix for bluetooth deep sleep
+* Fix deep sleep when Bluetooth is on (thanks to Kirill Antonik)
 
 ## Nightly build 20150401 - cm-12.0
 * Latest cm12.0 changes
@@ -24,7 +27,7 @@
 * Add support for display color calibration (KCAL)
 * Add support for f2fs formatted /data partition
 * Disable dialer lookup by default, speed up dialer/incall UI
-* Testing fix for bluetooth deep sleep
+* Fix deep sleep when Bluetooth is on (thanks to Kirill Antonik)
 * Revolutionary feature of revolution
 
 ## Nightly/beta1 build 20150330 - LegacyXperiaAOSP 5.1
