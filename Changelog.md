@@ -9,7 +9,7 @@
 * Latest cm12.1 changes
 * Initial public build
 
-## Nightly build 201504xx - cm-11.0
+## Nightly build 20150406 - cm-11.0
 * Latest cm11.0 changes
 * Disable fading text edges (like in lollipop - increases performance)
 * Disable dialer lookup by default, speed up dialer/incall UI
