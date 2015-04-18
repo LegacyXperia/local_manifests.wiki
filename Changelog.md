@@ -8,6 +8,7 @@
 ## Nightly build 201504xx - cm-12.1
 * Latest cm12.1 changes
 * Initial public build
+* Rebased kernel on top of CAF LA.AF.1.1-02510-8064.0
 
 ## Nightly build 20150406 - cm-11.0
 * Latest cm11.0 changes
