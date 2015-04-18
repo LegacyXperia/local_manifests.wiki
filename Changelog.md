@@ -10,10 +10,12 @@
 * Initial public build
 * Rebased kernel on top of CAF LA.AF.1.1-02510-8064.0
 * Fix CVE-2014-9715 & CVE-2015-2922
+* Use -O2 instead of -Os for faster zram and disk performance
 
 ## Nightly build 201504xx - cm-11.0
 * Latest cm11.0 changes
 * Fix CVE-2014-9715 & CVE-2015-2922
+* Use -O2 instead of -Os for faster zram and disk performance
 
 ## Nightly build 20150406 - cm-11.0
 * Latest cm11.0 changes
