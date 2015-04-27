@@ -14,10 +14,11 @@
 * Updated libril to v11 (for 5.1)
 * Re-enabled MDP composition
 
-## Nightly build 201504xx - cm-11.0
+## Nightly build 20150427 - cm-11.0
 * Latest cm11.0 changes
 * Fix CVE-2014-9715, CVE-2015-2922, CVE-2015-2041 & CVE-2015-1863
 * Use -O2 instead of -Os for faster zram and disk performance
+* Re-enabled MDP composition
 
 ## Nightly build 20150406 - cm-11.0
 * Latest cm11.0 changes
