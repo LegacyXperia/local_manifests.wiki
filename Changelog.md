@@ -20,10 +20,10 @@
 * Use -O2 instead of -Os for faster zram and disk performance
 * Re-enabled MDP composition
 * Testing hardware key layout changes for mango/iyokan:
-- Map globe key to language switcher instead of caps lock
-- Use correct default qwerty map
-- Fix SYM key mapping & quote escaping in keyboard layouts
-- Cleanup cyrillic2 layout
+ - Map globe key to language switcher instead of caps lock
+ - Use correct default qwerty map
+ - Fix SYM key mapping & quote escaping in keyboard layouts
+ - Cleanup cyrillic2 layout
 
 ## Nightly build 20150406 - cm-11.0
 * Latest cm11.0 changes
