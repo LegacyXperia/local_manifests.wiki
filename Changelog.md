@@ -15,7 +15,7 @@
 
 ## Nightly build 201505xx - cm-11.0
 * Latest cm11.0 changes
-* Fix CVE-2015-3636
+* Fix CVE-2015-3636 & CVE-2015-0973
 * Reverted keyboard layout changes until further testing
 
 ## Nightly build 201505xx - cm-12.1
