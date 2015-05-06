@@ -5,7 +5,7 @@
 * Mp3 skipping
 * OTA updates
 
-## Nightly/beta2 build 2015050X - LegacyXperiaAOSP 5.1.1
+## Nightly/beta2 build 20150506 - LegacyXperiaAOSP 5.1.1
 * Updated base to 5.1.1
 * Rebased kernel on top of CAF LA.AF.1.1-02510-8064.0
 * Fix CVE-2014-9715, CVE-2015-2922, CVE-2015-2041, CVE-2015-1863 & CVE-2015-3636
