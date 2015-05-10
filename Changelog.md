@@ -5,22 +5,22 @@
 * Mp3 skipping
 * OTA updates
 
-## Nightly/beta2 build 20150506 - LegacyXperiaAOSP 5.1.1
-* Updated base to 5.1.1
+## Nightly build 201505xx - cm-12.1
+* Latest cm12.1 changes
+* Initial public build
 * Rebased kernel on top of CAF LA.AF.1.1-02510-8064.0
 * Fix CVE-2014-9715, CVE-2015-2922, CVE-2015-2041, CVE-2015-1863 & CVE-2015-3636
 * Use -O2 instead of -Os for faster zram and disk performance
 * Updated libril to v11 (for 5.1)
 * Re-enabled MDP composition
 
-## Nightly build 201505xx - cm-11.0
+## Nightly build 20150510 - cm-11.0
 * Latest cm11.0 changes
 * Fix CVE-2015-3636 & CVE-2015-0973
 * Reverted keyboard layout changes until further testing
 
-## Nightly build 201505xx - cm-12.1
-* Latest cm12.1 changes
-* Initial public build
+## Nightly/beta2 build 20150506 - LegacyXperiaAOSP 5.1.1
+* Updated base to 5.1.1
 * Rebased kernel on top of CAF LA.AF.1.1-02510-8064.0
 * Fix CVE-2014-9715, CVE-2015-2922, CVE-2015-2041, CVE-2015-1863 & CVE-2015-3636
 * Use -O2 instead of -Os for faster zram and disk performance
