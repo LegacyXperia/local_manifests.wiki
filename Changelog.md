@@ -5,7 +5,7 @@
 * Mp3 skipping
 * OTA updates
 
-## Nightly build 201505xx - cm-12.1
+## Nightly build 20150513 - cm-12.1
 * Latest cm12.1 changes
 * Initial public build
 * Rebased kernel on top of CAF LA.AF.1.1-02510-8064.0
@@ -13,6 +13,8 @@
 * Use -O2 instead of -Os for faster zram and disk performance
 * Updated libril to v11 (for 5.1)
 * Re-enabled MDP composition
+* Enabled ART small mode
+* Disabled dex2oat watchdog
 
 ## Nightly build 20150510 - cm-11.0
 * Latest cm11.0 changes
