@@ -5,6 +5,14 @@
 * Mp3 skipping
 * OTA updates
 
+## Nightly build 201505xx - cm-12.1
+* Latest cm12.1 changes
+* Updated yaffs2 to latest upstream version
+
+## Nightly build 201505xx - cm-11.0
+* Latest cm11.0 changes
+* Updated yaffs2 to latest upstream version
+
 ## Nightly build 20150513 - cm-12.1
 * Latest cm12.1 changes
 * Initial public build
