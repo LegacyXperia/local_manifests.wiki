@@ -13,6 +13,8 @@
 * Disabled spammy logs of some kernel drivers
 * Compressed kernel with gzip instead of lzo (saves about 500KB on boot.img)
 * Reverted opensource offline charging since it causes boot issues
+* Set dalvik.vm.dex2oat-filter=balanced
+* Applied android recommended configs in kernel
 
 ## Nightly build 201505xx - cm-11.0
 * Latest cm11.0 changes
