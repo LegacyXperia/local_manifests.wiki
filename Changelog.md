@@ -16,6 +16,8 @@
 * Set dalvik.vm.dex2oat-filter=balanced
 * Applied android recommended configs in kernel
 * Added USB ethernet support on mogami devices
+* Fixed CVE-2015-3339
+* Readded wake flags to keyboard layout for iyokan/mango
 
 ## Nightly build 201505xx - cm-11.0
 * Latest cm11.0 changes
