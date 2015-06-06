@@ -5,7 +5,7 @@
 * Mp3 skipping
 * OTA updates
 
-## Nightly build 201505xx - cm-12.1
+## Nightly build 20150606 - cm-12.1
 * Latest cm12.1 changes
 * Updated yaffs2 to latest upstream version
 * Disabled SPARSEMEM
@@ -19,7 +19,7 @@
 * Fixed CVE-2015-3339
 * Readded wake flags to keyboard layout for iyokan/mango
 
-## Nightly build 201505xx - cm-11.0
+## Nightly build 201506xx - cm-11.0
 * Latest cm11.0 changes
 * Updated yaffs2 to latest upstream version
 * Disabled SPARSEMEM
