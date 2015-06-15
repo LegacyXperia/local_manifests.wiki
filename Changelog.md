@@ -5,6 +5,18 @@
 * Mp3 skipping
 * OTA updates
 
+## Nightly build 201506xx - cm-12.1
+* Latest cm12.1 changes
+* Use upstream gp2a proximity sensor kernel driver (zeus)
+
+## Nightly build 201506xx - cm-11.0
+* Latest cm11.0 changes
+* Updated yaffs2 to latest upstream version
+* Disabled SPARSEMEM
+* Cleaned up unused kernel configs
+* Disabled spammy logs of some kernel drivers
+* Compressed kernel with gzip instead of lzo (saves about 500KB on boot.img)
+
 ## Nightly build 20150606 - cm-12.1
 * Latest cm12.1 changes
 * Updated yaffs2 to latest upstream version
@@ -18,14 +30,6 @@
 * Added USB ethernet support on mogami devices
 * Fixed CVE-2015-3339
 * Readded wake flags to keyboard layout for iyokan/mango
-
-## Nightly build 201506xx - cm-11.0
-* Latest cm11.0 changes
-* Updated yaffs2 to latest upstream version
-* Disabled SPARSEMEM
-* Cleaned up unused kernel configs
-* Disabled spammy logs of some kernel drivers
-* Compressed kernel with gzip instead of lzo (saves about 500KB on boot.img)
 
 ## Nightly build 20150513 - cm-12.1
 * Latest cm12.1 changes
