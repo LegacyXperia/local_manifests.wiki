@@ -5,11 +5,12 @@
 * Mp3 skipping
 * OTA updates
 
-## Nightly build 201506xx - cm-12.1
+## Nightly build 201507xx - cm-12.1
 * Latest cm12.1 changes
 * Use upstream gp2a proximity sensor kernel driver (zeus)
+* Testing camera button settings
 
-## Nightly build 201506xx - cm-11.0
+## Nightly build 201507xx - cm-11.0
 * Latest cm11.0 changes
 * Updated yaffs2 to latest upstream version
 * Disabled SPARSEMEM
