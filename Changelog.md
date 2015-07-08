@@ -9,6 +9,8 @@
 * Latest cm12.1 changes
 * Use upstream gp2a proximity sensor kernel driver (zeus)
 * Testing camera button settings
+* Fixed CVE-2015-5366
+* Decreased zRAM size to 128MB
 
 ## Nightly build 201507xx - cm-11.0
 * Latest cm11.0 changes
@@ -17,6 +19,8 @@
 * Cleaned up unused kernel configs
 * Disabled spammy logs of some kernel drivers
 * Compressed kernel with gzip instead of lzo (saves about 500KB on boot.img)
+* Fixed CVE-2015-5366
+* Decreased zRAM size to 128MB
 
 ## Nightly build 20150606 - cm-12.1
 * Latest cm12.1 changes
