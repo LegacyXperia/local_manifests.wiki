@@ -10,6 +10,7 @@
 * Use upstream gp2a proximity sensor kernel driver (zeus)
 * Fixed CVE-2015-5366
 * Decreased zRAM size to 128MB
+* Added support for DM9601 based USB ethernet
 
 ## Nightly build 201507xx - cm-11.0
 * Latest cm11.0 changes
@@ -22,6 +23,7 @@
 * Added USB ethernet support on mogami devices
 * Fixed CVE-2015-5366
 * Decreased zRAM size to 128MB
+* Added support for DM9601 based USB ethernet
 
 ## Nightly build 20150606 - cm-12.1
 * Latest cm12.1 changes
