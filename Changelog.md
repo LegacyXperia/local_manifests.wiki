@@ -24,6 +24,7 @@
 * Fixed CVE-2015-5366
 * Decreased zRAM size to 128MB
 * Added support for DM9601 based USB ethernet
+* Readded TARGET_ARCH_LOWMEM
 
 ## Nightly build 20150606 - cm-12.1
 * Latest cm12.1 changes
