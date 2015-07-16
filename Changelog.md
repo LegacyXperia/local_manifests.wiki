@@ -11,6 +11,7 @@
 * Fixed CVE-2015-5366
 * Decreased zRAM size to 128MB
 * Added support for DM9601 based USB ethernet
+* Fixed mounting of non-FAT formatted SD cards
 
 ## Nightly build 201507xx - cm-11.0
 * Latest cm11.0 changes
