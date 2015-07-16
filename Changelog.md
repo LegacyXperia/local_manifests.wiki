@@ -12,6 +12,7 @@
 * Decreased zRAM size to 128MB
 * Added support for DM9601 based USB ethernet
 * Fixed mounting of non-FAT formatted SD cards
+* Set FIOPS as default IO scheduler instead of ROW
 
 ## Nightly build 201507xx - cm-11.0
 * Latest cm11.0 changes
@@ -26,6 +27,7 @@
 * Decreased zRAM size to 128MB
 * Added support for DM9601 based USB ethernet
 * Readded TARGET_ARCH_LOWMEM
+* Set FIOPS as default IO scheduler instead of ROW
 
 ## Nightly build 20150606 - cm-12.1
 * Latest cm12.1 changes
