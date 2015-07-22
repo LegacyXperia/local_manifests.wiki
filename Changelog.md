@@ -5,7 +5,7 @@
 * Mp3 skipping
 * OTA updates
 
-## Nightly build 201507xx - cm-12.1
+## Nightly build 20150723 - cm-12.1
 * Latest cm12.1 changes
 * Use upstream gp2a proximity sensor kernel driver (zeus)
 * Fixed CVE-2015-5366
@@ -16,7 +16,7 @@
 * Updates & fixes for LPA
 * Testing lowmemorykiller changes to improve zRAM OOM issues
 
-## Nightly build 201507xx - cm-11.0
+## Nightly build 20150722 - cm-11.0
 * Latest cm11.0 changes
 * Updated yaffs2 to latest upstream version
 * Disabled SPARSEMEM
