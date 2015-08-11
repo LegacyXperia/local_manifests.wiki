@@ -5,6 +5,9 @@
 * Mp3 skipping
 * OTA updates
 
+## Nightly build 20150810 - cm-11.0
+* Fixed libstagefright vulnerabilities
+
 ## Nightly build 20150723 - cm-12.1
 * Latest cm12.1 changes
 * Use upstream gp2a proximity sensor kernel driver (zeus)
