@@ -23,16 +23,13 @@
 * GPS
 * Camera
 * Video recording
-* Torch
+* Bluetooth a2dp
+* Bluetooth tethering
+* Wifi
+* Wifi hotspot
 * Offline charging
 * Overclocking (up to 1.4GHz)
 * CM recovery
-
-## Untested:
-* Wifi
-* Wifi hotspot
-* Bluetooth
-* Bluetooth tethering
 
 ### Not working:
 * Touchpads
