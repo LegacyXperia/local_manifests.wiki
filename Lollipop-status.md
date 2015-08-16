@@ -26,8 +26,7 @@
 * GPS
 * Camera
 * Video recording
-* Bluetooth calling
-* Bluetooth music
+* Bluetooth a2dp
 * Bluetooth tethering
 * Wifi
 * Wifi hotspot
