@@ -5,6 +5,15 @@
 * Mp3 skipping
 * OTA updates
 
+## Nightly build 201508xx - cm-11.0
+* Fixed more libstagefright vulnerabilities
+* Fixed CVE-2015-1534
+
+## Nightly build 201508xx - cm-12.1
+* Latest cm12.1 changes
+* Fixed more libstagefright vulnerabilities
+* Fixed CVE-2015-1534
+
 ## Nightly build 20150810 - cm-11.0
 * Fixed libstagefright vulnerabilities
 
