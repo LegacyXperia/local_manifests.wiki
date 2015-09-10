@@ -5,6 +5,21 @@
 * Mp3 skipping
 * OTA updates
 
+## Nightly build 201509xx - cm-11.0
+* Fixed a2dp issues with LPA
+* Enabled LPA by default
+* Fixed interactive governor above_hispeed_delay
+* Updated BFQ from BFQ-v7r5 to BFQ-v7r8
+* Tuned CFQ IO scheduler for non-rotational storage
+
+## Nightly build 201509xx - cm-12.1
+* Latest cm12.1 changes
+* Fixed a2dp issues with LPA
+* Enabled LPA by default
+* Fixed interactive governor above_hispeed_delay
+* Updated BFQ from BFQ-v7r5 to BFQ-v7r8
+* Tuned CFQ IO scheduler for non-rotational storage
+
 ## Nightly build 20150830 - cm-11.0
 * Fixed more libstagefright vulnerabilities
 * Fixed CVE-2015-1534
