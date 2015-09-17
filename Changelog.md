@@ -12,7 +12,7 @@
 * Updated BFQ from BFQ-v7r5 to BFQ-v7r8
 * Tuned CFQ IO scheduler for non-rotational storage
 * Updated LMK
-* Enabled IPv6 tethering
+* Added support for IPv6 tethering
 
 ## Nightly build 201509xx - cm-12.1
 * Latest cm12.1 changes
@@ -23,7 +23,7 @@
 * Tuned CFQ IO scheduler for non-rotational storage
 * Updated LMK
 * Set default IO scheduler to BFQ
-* Enabled IPv6 tethering
+* Added support for IPv6 tethering
 
 ## Nightly build 20150830 - cm-11.0
 * Fixed more libstagefright vulnerabilities
