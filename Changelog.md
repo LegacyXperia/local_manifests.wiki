@@ -22,6 +22,7 @@
 * Tuned CFQ IO scheduler for non-rotational storage
 * Updated LMK
 * Set default IO scheduler to BFQ
+* Enabled IPv6 tethering
 
 ## Nightly build 20150830 - cm-11.0
 * Fixed more libstagefright vulnerabilities
