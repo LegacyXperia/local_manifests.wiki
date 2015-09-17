@@ -12,6 +12,7 @@
 * Updated BFQ from BFQ-v7r5 to BFQ-v7r8
 * Tuned CFQ IO scheduler for non-rotational storage
 * Updated LMK
+* Enabled IPv6 tethering
 
 ## Nightly build 201509xx - cm-12.1
 * Latest cm12.1 changes
