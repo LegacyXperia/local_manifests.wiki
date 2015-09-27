@@ -2,7 +2,6 @@
 * FM Radio
 * ANT+
 * HDMI
-* Mp3 skipping
 * OTA updates
 
 ## Nightly build 201509xx - cm-11.0
