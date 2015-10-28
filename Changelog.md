@@ -4,7 +4,7 @@
 * HDMI
 * OTA updates
 
-## Nightly build 201509xx - cm-11.0
+## Nightly build 201510xx - cm-11.0
 * Fixed a2dp issues with LPA
 * Enabled LPA by default
 * Fixed interactive governor above_hispeed_delay
@@ -14,7 +14,7 @@
 * Set default IO scheduler to BFQ
 * Added support for IPv6 tethering
 
-## Nightly build 201509xx - cm-12.1
+## Nightly build 201510xx - cm-12.1
 * Latest cm12.1 changes
 * Fixed a2dp issues with LPA
 * Enabled LPA by default
@@ -24,6 +24,8 @@
 * Updated LMK
 * Set default IO scheduler to BFQ
 * Added support for IPv6 tethering
+* Materialized LegacyXperia Center
+* Added cpu boost hint when launching apps
 
 ## Nightly build 20150830 - cm-11.0
 * Fixed more libstagefright vulnerabilities
