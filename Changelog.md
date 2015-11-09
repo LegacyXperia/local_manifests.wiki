@@ -5,6 +5,7 @@
 * OTA updates
 
 ## Nightly build 201511xx - cm-11.0
+* Included Google's November 1 security bulletin
 * Fixed a2dp issues with LPA
 * Enabled LPA by default
 * Fixed interactive governor above_hispeed_delay
@@ -13,10 +14,11 @@
 * Updated LMK
 * Set default IO scheduler to BFQ
 * Added support for IPv6 tethering
+* Fixed CVE-2015-8019
 
 ## Nightly build 201511xx - cm-12.1
 * Latest cm12.1 changes
-* Included Google's November security update
+* Included Google's November 1 security bulletin
 * Fixed a2dp issues with LPA
 * Enabled LPA by default
 * Fixed interactive governor above_hispeed_delay
@@ -27,6 +29,7 @@
 * Added support for IPv6 tethering
 * Materialized LegacyXperia Center
 * Added cpu boost hint when launching apps
+* Fixed CVE-2015-8019
 
 ## Nightly build 20150830 - cm-11.0
 * Fixed more libstagefright vulnerabilities
