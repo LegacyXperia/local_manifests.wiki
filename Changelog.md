@@ -4,8 +4,10 @@
 * HDMI
 * OTA updates
 
-## Nightly build 201511xx - cm-11.0
-* Included Google's November 1 security bulletin
+## Nightly build 20151116 - cm-11.0
+* Included Google's security bulletins up to November 1
+* Included latest wpa_supplicant vulnerability fixes
+* Included missing vulnerability fixes for CVE-2015-1474 & CVE-2015-3845
 * Fixed a2dp issues with LPA
 * Enabled LPA by default
 * Fixed interactive governor above_hispeed_delay
@@ -13,12 +15,14 @@
 * Tuned CFQ IO scheduler for non-rotational storage
 * Updated LMK
 * Set default IO scheduler to BFQ
+* Backported ioprio tuning from cm-12.1
 * Added support for IPv6 tethering
 * Fixed CVE-2015-8019
 
 ## Nightly build 201511xx - cm-12.1
 * Latest cm12.1 changes
-* Included Google's November 1 security bulletin
+* Included Google's security bulletins up to November 1
+* Included latest wpa_supplicant vulnerability fixes
 * Fixed a2dp issues with LPA
 * Enabled LPA by default
 * Fixed interactive governor above_hispeed_delay
