@@ -4,7 +4,7 @@
 * HDMI
 * OTA updates
 
-## Nightly build 201511xx - cm-12.1
+## Nightly build 20151206 - cm-12.1
 * Latest cm12.1 changes
 * Included Google's security bulletins up to November 1
 * Included latest wpa_supplicant vulnerability fixes
