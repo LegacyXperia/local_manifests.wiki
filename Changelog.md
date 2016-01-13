@@ -4,6 +4,27 @@
 * HDMI
 * OTA updates
 
+## Nightly build 201601xx - cm-13.0
+* Latest cm13.0 changes
+* Initial public build
+* WARNING: Switched to emulated storage (will be explained later)
+* Marked SD as nonremovable in kernel: Reduces time spent in mmc1_detect wakelock
+* Removed SD eject option from settings
+* Fixed charger led staying always on
+* Replaced aosp Camera2 with Snap camera app
+
+## Nightly build 201601xx - cm-12.1
+* Latest cm12.1 changes
+* Included Google's security bulletins up to January 1
+* Marked SD as nonremovable in kernel: Reduces time spent in mmc1_detect wakelock
+* Removed SD eject option from settings
+* Fixed charger led staying always on
+
+## Nightly build 201601xx - cm-11.0
+* Included Google's security bulletins up to January 1
+* Enabled high-end graphic effects by default
+* Redesigned LegacyXperia Center
+
 ## Nightly build 20151206 - cm-12.1
 * Latest cm12.1 changes
 * Included Google's security bulletins up to November 1
