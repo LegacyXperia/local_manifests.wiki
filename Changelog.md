@@ -4,27 +4,36 @@
 * HDMI
 * OTA updates
 
-## Nightly build 201601xx - cm-13.0
+## Nightly build 201602xx - cm-13.0
 * Latest cm13.0 changes
 * Initial public build
-* Included Google's security bulletins up to January 1
+* Included Google's security bulletins up to February 1
 * WARNING: Switched to emulated storage (will be explained later)
 * Marked SD as nonremovable in kernel: Reduces time spent in mmc1_detect wakelock
 * Removed SD eject option from settings
 * Fixed charger led staying always on
 * Replaced aosp Camera2 with Snap camera app
+* Changed to half-resolution boot animation to reduce boot time
+* Actually using lz4 to compress zRAM
+* Updated yaffs to latest upstream code
 
-## Nightly build 201601xx - cm-12.1
+## Nightly build 201602xx - cm-12.1
 * Latest cm12.1 changes
-* Included Google's security bulletins up to January 1
+* Included Google's security bulletins up to February 1
 * Marked SD as nonremovable in kernel: Reduces time spent in mmc1_detect wakelock
 * Removed SD eject option from settings
 * Fixed charger led staying always on
+* Changed to half-resolution boot animation to reduce boot time
+* Actually using lz4 to compress zRAM
+* Updated yaffs to latest upstream code
 
-## Nightly build 201601xx - cm-11.0
-* Included Google's security bulletins up to January 1
+## Nightly build 201602xx - cm-11.0
+* Included Google's security bulletins up to February 1
 * Enabled high-end graphic effects by default
 * Redesigned LegacyXperia Center
+* Changed to half-resolution boot animation to reduce boot time
+* Actually using lz4 to compress zRAM
+* Updated yaffs to latest upstream code
 
 ## Nightly build 20151206 - cm-12.1
 * Latest cm12.1 changes
