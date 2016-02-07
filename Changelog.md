@@ -26,6 +26,7 @@
 * Changed to half-resolution boot animation to reduce boot time
 * Actually using lz4 to compress zRAM
 * Updated yaffs to latest upstream code
+* Removed deprecated WhisperPush & CMAccount
 
 ## Nightly build 201602xx - cm-11.0
 * Included Google's security bulletins up to February 1
@@ -34,6 +35,7 @@
 * Changed to half-resolution boot animation to reduce boot time
 * Actually using lz4 to compress zRAM
 * Updated yaffs to latest upstream code
+* Removed deprecated WhisperPush & CMAccount
 
 ## Nightly build 20151206 - cm-12.1
 * Latest cm12.1 changes
