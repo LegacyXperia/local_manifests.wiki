@@ -8,7 +8,7 @@
 * Latest cm13.0 changes
 * Initial public build
 * Included Google's security bulletins up to February 1
-* WARNING: Switched to emulated storage (will be explained later)
+* WARNING: Switched to emulated storage. More info [here](https://github.com/LegacyXperia/Wiki/wiki/Installing-Marshmallow)
 * Marked SD as nonremovable in kernel: Reduces time spent in mmc1_detect wakelock
 * Removed SD eject option from settings
 * Fixed charger led staying always on
