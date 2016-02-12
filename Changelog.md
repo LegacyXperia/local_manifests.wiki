@@ -17,8 +17,9 @@
 * Actually using lz4 to compress zRAM
 * Updated yaffs to latest upstream code
 * Added workaround for urushi flash. More info [here](http://review.msm7x30.org/1119)
+* Added low resource fake material progress spinner to improve dex2oat time
 
-## Nightly build 201602xx - cm-12.1
+## Nightly build 20160212 - cm-12.1
 * Latest cm12.1 changes
 * Included Google's security bulletins up to February 1
 * Marked SD as nonremovable in kernel: Reduces time spent in mmc1_detect wakelock
