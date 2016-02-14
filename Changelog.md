@@ -22,6 +22,7 @@
 ## Nightly build 20160212 - cm-12.1
 * Latest cm12.1 changes
 * Included Google's security bulletins up to February 1
+* Final build of cm-12.1 (End Of Life)
 * Marked SD as nonremovable in kernel: Reduces time spent in mmc1_detect wakelock
 * Removed SD eject option from settings
 * Fixed charger led staying always on
