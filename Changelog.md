@@ -19,7 +19,7 @@
 * Added workaround for urushi flash. More info [here](http://review.msm7x30.org/1119)
 * Added low resource fake material progress spinner to improve dex2oat time
 
-## Nightly build 201602xx - cm-12.1
+## Nightly build 20160216 - cm-12.1
 * Latest cm12.1 changes
 * Final build of cm-12.1 (End Of Life)
 * Fixed Yahoo weather in LockClock
