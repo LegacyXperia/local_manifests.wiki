@@ -21,8 +21,6 @@
 * USB: ADB
 * USB tethering
 * GPS
-* Camera
-* Video recording
 * Bluetooth
 * Bluetooth a2dp
 * Bluetooth tethering
@@ -31,6 +29,10 @@
 * Offline charging
 * Overclocking (up to 1.4GHz)
 * CM recovery
+
+### Buggy
+* Camera
+* Video recording
 
 ### Not working:
 * Touchpads
