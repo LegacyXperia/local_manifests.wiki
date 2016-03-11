@@ -24,8 +24,8 @@
 * Final build of cm-12.1 (End Of Life)
 * Fixed Yahoo weather in LockClock
 
-## Nightly build 201602xx - cm-11.0
-* Included Google's security bulletins up to February 1
+## Nightly build 201603xx - cm-11.0
+* Included Google's security bulletins up to March 1
 * Enabled high-end graphic effects by default
 * Redesigned LegacyXperia Center
 * Changed to half-resolution boot animation to reduce boot time
