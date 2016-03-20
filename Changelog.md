@@ -4,6 +4,22 @@
 * HDMI
 * OTA updates
 
+## Nightly build 201603xx - cm-13.0
+* Latest cm13.0 changes
+* Fixed CVE-2015-5697, CVE-2015-8539, CVE-2015-8215, CVE-2015-7509, CVE-2015-8785, CVE-2015-7550, CVE-2016-0723, CVE-2015-1805, CVE-2016-0728, CVE-2015-7872
+
+## Nightly build 201603xx - cm-11.0
+* Included Google's security bulletins up to March 1
+* Enabled high-end graphic effects by default
+* Redesigned LegacyXperia Center
+* Changed to half-resolution boot animation to reduce boot time
+* Actually using lz4 to compress zRAM
+* Updated yaffs to latest upstream code
+* Removed deprecated WhisperPush & CMAccount
+* Added workaround for urushi flash. More info [here](http://review.msm7x30.org/1119)
+* Fixed Yahoo weather in LockClock
+* Fixed CVE-2015-5697, CVE-2015-8539, CVE-2015-8215, CVE-2015-7509, CVE-2015-8785, CVE-2015-7550, CVE-2016-0723, CVE-2015-1805, CVE-2016-0728, CVE-2015-7872
+
 ## Nightly build 20160227 - cm-13.0
 * Latest cm13.0 changes
 * Initial public build
@@ -22,17 +38,6 @@
 ## Nightly build 20160216 - cm-12.1
 * Latest cm12.1 changes
 * Final build of cm-12.1 (End Of Life)
-* Fixed Yahoo weather in LockClock
-
-## Nightly build 201603xx - cm-11.0
-* Included Google's security bulletins up to March 1
-* Enabled high-end graphic effects by default
-* Redesigned LegacyXperia Center
-* Changed to half-resolution boot animation to reduce boot time
-* Actually using lz4 to compress zRAM
-* Updated yaffs to latest upstream code
-* Removed deprecated WhisperPush & CMAccount
-* Added workaround for urushi flash. More info [here](http://review.msm7x30.org/1119)
 * Fixed Yahoo weather in LockClock
 
 ## Nightly build 20160212 - cm-12.1
