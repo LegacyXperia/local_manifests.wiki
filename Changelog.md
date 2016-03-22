@@ -7,6 +7,7 @@
 ## Nightly build 201603xx - cm-13.0
 * Latest cm13.0 changes
 * Fixed CVE-2015-5697, CVE-2015-8539, CVE-2015-8215, CVE-2015-7509, CVE-2015-8785, CVE-2015-7550, CVE-2016-0723, CVE-2015-1805, CVE-2016-0728, CVE-2015-7872
+* Updated f2fs to latest f2fs-stable linux-3.4.y code
 
 ## Nightly build 201603xx - cm-11.0
 * Included Google's security bulletins up to March 1
