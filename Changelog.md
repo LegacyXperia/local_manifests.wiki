@@ -5,8 +5,8 @@
 * OTA updates
 
 ## Nightly build 20160326 - cm-13.0
-* Included Google's security bulletins up to March 1
 * Latest cm13.0 changes
+* Included Google's security bulletins up to March 1
 * Fixed CVE-2015-5697, CVE-2015-8539, CVE-2015-8215, CVE-2015-7509, CVE-2015-8785, CVE-2015-7550, CVE-2016-0723, CVE-2015-1805, CVE-2016-0728, CVE-2015-7872, CVE-2016-0821
 * Updated f2fs to latest f2fs-stable linux-3.4.y code
 * Replaced low resource fake material progress spinner with simple boot dialog
