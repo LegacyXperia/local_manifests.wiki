@@ -9,7 +9,7 @@
 * Included Google's security bulletins up to April 1
 * Fixed CVE-2016-0774
 
-## Nightly build 201604xx - cm-11.0
+## Nightly build 20160417 - cm-11.0
 * Included Google's security bulletins up to April 1
 * Enabled high-end graphic effects by default
 * Redesigned LegacyXperia Center
