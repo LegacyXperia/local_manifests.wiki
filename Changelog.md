@@ -4,7 +4,7 @@
 * HDMI
 * OTA updates
 
-## Nightly build 201604xx - cm-13.0
+## Nightly build 20160417 - cm-13.0
 * Latest cm13.0 changes
 * Included Google's security bulletins up to April 1
 * Fixed CVE-2016-0774
