@@ -4,6 +4,13 @@
 * HDMI
 * OTA updates
 
+## Nightly build 201605xx - cm-13.0
+* Latest cm13.0 changes
+* Included Google's security bulletins up to May 1
+
+## Nightly build 201605xx - cm-11.0
+* Included Google's security bulletins up to May 1
+
 ## Nightly build 20160417 - cm-13.0
 * Latest cm13.0 changes
 * Included Google's security bulletins up to April 1
