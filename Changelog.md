@@ -15,8 +15,8 @@
 * Updated f2fs to latest f2fs-stable linux-3.4.y code
 * Added lzma compression for kernel and ramdisk, possibly allowing devices with bad blocks to flash the smaller boot.img
 
-## Nightly build 201610xx - cm-11.0
-* Included Google's security bulletins up to October 1st 2016
+## Nightly build 20161025 - cm-11.0
+* Included Google's security bulletins up to October 1st 2016 (except libpng patches from July bulletin)
 * Fixed CVE-2014-4655, CVE-2015-2686, CVE-2015-4177, CVE-2015-7515, CVE-2015-8830, CVE-2015-8839, CVE-2016-0819, CVE-2016-2059, CVE-2016-2384, CVE-2016-2468, CVE-2016-2475, CVE-2016-2504, CVE-2016-2545, CVE-2016-2546, CVE-2016-2547, CVE-2016-2549, CVE-2016-2847, CVE-2016-3134, CVE-2016-3135, CVE-2016-3138, CVE-2016-3156, CVE-2016-3768, CVE-2016-3809, CVE-2016-3951, CVE-2016-4470, CVE-2016-4482, CVE-2016-4486, CVE-2016-4569, CVE-2016-4578, CVE-2016-4805, CVE-2016-4998, CVE-2016-5342, CVE-2016-5829, CVE-2016-6683, CVE-2016-6828, CVE-2016-7042, CVE-2016-7117
 * Marked SD as nonremovable in kernel: Reduces time spent in mmc1_detect wakelock
 * Removed SD eject option from settings
