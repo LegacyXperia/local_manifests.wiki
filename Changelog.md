@@ -7,12 +7,13 @@
 ## Alpha build 201611xx - cm-14.1
 * Latest cm14.1 changes
 
-## Nightly build 201611xx - cm-13.0
+## Nightly build 20161109 - cm-13.0
 * Latest cm13.0 changes
 * Included Google's security bulletins up to October 1st 2016
 * Fixed CVE-2014-4655, CVE-2015-2686, CVE-2015-4177, CVE-2015-7515, CVE-2015-8830, CVE-2015-8839, CVE-2016-0819, CVE-2016-2059, CVE-2016-2384, CVE-2016-2468, CVE-2016-2475, CVE-2016-2504, CVE-2016-2545, CVE-2016-2546, CVE-2016-2547, CVE-2016-2549, CVE-2016-2847, CVE-2016-3134, CVE-2016-3135, CVE-2016-3138, CVE-2016-3156, CVE-2016-3768, CVE-2016-3809, CVE-2016-3951, CVE-2016-4470, CVE-2016-4482, CVE-2016-4486, CVE-2016-4569, CVE-2016-4578, CVE-2016-4805, CVE-2016-4998, CVE-2016-5342, CVE-2016-5829, CVE-2016-6683, CVE-2016-6828, CVE-2016-7042, CVE-2016-7117, CVE-2016-7910, CVE-2016-7911, CVE-2015-8962, CVE-2016-2184, CVE-2015-8963, CVE-2016-6136, CVE-2016-6738, CVE-2015-8964, CVE-2016-7915
 * Updated f2fs to latest f2fs-stable linux-3.4.y code
 * Added lzma compression for kernel and ramdisk, possibly allowing devices with bad blocks to flash the smaller boot.img
+* disabled signature checking in recovery to allow flashing the growing LX zips more reliably
 
 ## Nightly build 20161025 - cm-11.0
 * Included Google's security bulletins up to October 1st 2016 (except libpng patches from July bulletin)
